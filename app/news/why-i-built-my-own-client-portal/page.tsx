@@ -13,7 +13,7 @@ import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 export const metadata = pageMetadata({
   title: "Why I Built My Own Client Portal | Jorvik Web Dev",
   description:
-    "Why I built the JWD Client Portal — one calm place for every project, designed around how my brain actually works — and what it means for you as a client.",
+    "Why I built the JWD Client Portal: one calm place for every project, designed around how my brain actually works, and what it means for you as a client.",
   path: "/news/why-i-built-my-own-client-portal",
   ogImage: "/images/client-portal-cover.png",
 });

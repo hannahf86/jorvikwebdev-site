@@ -14,7 +14,7 @@ import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 export const metadata = pageMetadata({
   title: "UX Design for Small Business Owners | Jorvik Web Dev",
   description:
-    "A plain-English guide to UX design for small business owners — the simple principles that turn website visitors into customers.",
+    "A plain-English guide to UX design for small business owners: the simple principles that turn website visitors into customers.",
   path: "/blog/ux-design-for-small-business-owners",
 });
 
@@ -25,7 +25,7 @@ export default function UxDesignForSmallBusinessOwnersPage() {
         <div className="tt-wrap">
           <div id="w-node-_32283c19-dfab-8616-ccd6-f5909a2809b1-76d8ccd9" className="tt-eyebrow">Tips &amp; Tricks</div>
           <h1 id="w-node-_32283c19-dfab-8616-ccd6-f5909a2809b5-76d8ccd9" className="tt-hero-title"><span className="tt-hw tt-hw-w">UX Design</span><span className="tt-hw tt-hw-g">For Small</span><span className="tt-hw tt-hw-t">Business </span><span className="text-span-65">Owners</span></h1>
-          <p id="w-node-_32283c19-dfab-8616-ccd6-f5909a2809be-76d8ccd9" className="tt-hero-sub">No &quot;leverage synergies&quot;. No &quot;disruptive paradigm shifts&quot;. Just straightforward answers to the questions small business owners actually ask — usually at 11pm on a Sunday.</p>
+          <p id="w-node-_32283c19-dfab-8616-ccd6-f5909a2809be-76d8ccd9" className="tt-hero-sub">No &quot;leverage synergies&quot;. No &quot;disruptive paradigm shifts&quot;. Just straightforward answers to the questions small business owners actually ask, usually at 11pm on a Sunday.</p>
           <div id="w-node-_32283c19-dfab-8616-ccd6-f5909a2809cb-76d8ccd9" className="tt-hero-visual"><img src="/images/ux-design---no-bg.webp" alt="JWD illustrated computer" sizes="(max-width: 2048px) 100vw, 2048px" srcSet="/images/ux-design---no-bg-p-500.webp 500w, /images/ux-design---no-bg-p-800.webp 800w, /images/ux-design---no-bg-p-1080.webp 1080w, /images/ux-design---no-bg-p-1600.webp 1600w, /images/ux-design---no-bg-p-2000.webp 2000w, /images/ux-design---no-bg.webp 2048w" className="tt-computer" /></div>
         </div>
       </section>

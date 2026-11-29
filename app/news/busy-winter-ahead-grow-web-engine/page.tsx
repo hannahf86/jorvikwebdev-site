@@ -16,7 +16,7 @@ import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 export const metadata = pageMetadata({
   title: "Busy Winter Ahead: GROW, the Web Engine Webcast & More | Jorvik Web Dev",
   description:
-    "Where to find me this winter — the Get Set GROW launch, the Web Engine webcast, the GROW voucher scheme for website help, and Productivity through Digital Adoption days across North Yorkshire.",
+    "Where to find me this winter: the Get Set GROW launch, the Web Engine webcast, the GROW voucher scheme for website help, and Productivity through Digital Adoption days across North Yorkshire.",
   path: "/news/busy-winter-ahead-grow-web-engine",
   ogImage: "/images/IMG_0045.webp",
 });
