@@ -22,7 +22,7 @@ export const NEWS_POSTS: NewsPost[] = [
   {
     title: "Busy Winter Ahead: Get Set GROW, the Web Engine Webcast and More",
     excerpt:
-      "I'm out and about a lot this winter with the York and North Yorkshire Growth Hub's new GROW programme — the Get Set GROW launch, the Web Engine webcast, a voucher scheme for one-to-one website help, and more. Here's where to find me.",
+      "I'm out and about a lot this winter with the York and North Yorkshire Growth Hub's new GROW programme: the Get Set GROW launch, the Web Engine webcast, a voucher scheme for one-to-one website help, and more. Here's where to find me.",
     href: "/news/busy-winter-ahead-grow-web-engine",
     date: "Fri 27th Nov '26",
     dateISO: "2026-11-27",
@@ -37,7 +37,7 @@ export const NEWS_POSTS: NewsPost[] = [
   {
     title: "Mirian: Building a Debt Tracker for the Worst Day",
     excerpt:
-      "Mirian is my own app under Sael North — a calm, shame-free debt tracker for neurodivergent people, designed for your worst day, not your best. Here's how it came about, and what that thinking means for your website too.",
+      "Mirian is my own app under Sael North. A calm, shame-free debt tracker for neurodivergent people, designed for your worst day, not your best. Here's how it came about, and what that thinking means for your website too.",
     href: "/news/mirian-building-a-debt-tracker-for-the-worst-day",
     date: "Mon 28th Sep '26",
     dateISO: "2026-09-28",
@@ -47,7 +47,7 @@ export const NEWS_POSTS: NewsPost[] = [
   {
     title: "Why I Built My Own Client Portal",
     excerpt:
-      "For years my client projects lived across four tools, a busy inbox and a worrying amount of my own memory. So I built the JWD Client Portal — one calm place for every project. Here's why, and what it means for you.",
+      "For years my client projects lived across four tools, a busy inbox and a worrying amount of my own memory. So I built the JWD Client Portal, one calm place for every project. Here's why, and what it means for you.",
     href: "/news/why-i-built-my-own-client-portal",
     date: "Sat 12th Sep '26",
     dateISO: "2026-09-12",

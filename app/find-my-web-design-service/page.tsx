@@ -18,7 +18,7 @@ export default function FindMyWebDesignServicePage() {
         <div className="tt-wrap">
           <div id="w-node-_0bb0fe83-912f-dd65-3858-a028a1abd5b0-0f36746b" className="tt-eyebrow">Tips &amp; Tricks</div>
           <h1 id="w-node-_0bb0fe83-912f-dd65-3858-a028a1abd5b4-0f36746b" className="tt-hero-title"><span className="tt-hw tt-hw-w">Plain English</span><span className="tt-hw tt-hw-g">advice for</span><span className="tt-hw tt-hw-t">real </span><span className="text-span-65">businesses.</span></h1>
-          <p id="w-node-_0bb0fe83-912f-dd65-3858-a028a1abd5bd-0f36746b" className="tt-hero-sub">No &quot;leverage synergies&quot;. No &quot;disruptive paradigm shifts&quot;. Just straightforward answers to the questions small business owners actually ask — usually at 11pm on a Sunday.</p>
+          <p id="w-node-_0bb0fe83-912f-dd65-3858-a028a1abd5bd-0f36746b" className="tt-hero-sub">No &quot;leverage synergies&quot;. No &quot;disruptive paradigm shifts&quot;. Just straightforward answers to the questions small business owners actually ask, usually at 11pm on a Sunday.</p>
           <div id="w-node-_0bb0fe83-912f-dd65-3858-a028a1abd5bf-0f36746b" className="tt-cats">
             <a href="#" className="tt-cat tt-cat-all">All posts</a>
             <a href="#" className="tt-cat tt-cat-web">Web design</a>

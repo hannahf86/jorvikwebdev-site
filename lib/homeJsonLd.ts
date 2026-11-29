@@ -42,7 +42,7 @@ export const homeJsonLd = {
         { "@type": "Offer", itemOffered: { "@type": "Service", name: "Eco Hosting", description: "Green, reliable hosting at a price that's fixed forever." }, price: "12", priceCurrency: "GBP" },
         { "@type": "Offer", itemOffered: { "@type": "Service", name: "Webflow Tutorial", description: "Learn to run your own Webflow site with confidence. Free when you choose a Brochure package or above." }, price: "79", priceCurrency: "GBP" },
         { "@type": "Offer", itemOffered: { "@type": "Service", name: "Web Design Basics", description: "Four hands-on hours for small businesses who want to design and tweak their own pages." }, price: "360", priceCurrency: "GBP" },
-        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Shopify Setup & Launch", description: "Two four-hour sessions to get your shop built, stocked and live — with you driving by the end." }, price: "650", priceCurrency: "GBP" },
+        { "@type": "Offer", itemOffered: { "@type": "Service", name: "Shopify Setup & Launch", description: "Two four-hour sessions to get your shop built, stocked and live, with you driving by the end." }, price: "650", priceCurrency: "GBP" },
       ],
     },
     aggregateRating: { "@type": "AggregateRating", ratingValue: "5", reviewCount: "4" },

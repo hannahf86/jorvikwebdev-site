@@ -70,7 +70,7 @@ export default function ResourcesPage() {
                 <div className="res-card-notion-tag">Notion Template</div><img src="/images/template.svg" loading="lazy" alt="" className="workbook-icon" />
               </div>
               <h3 className="res-card-title">Website Content Hub</h3>
-              <p className="res-card-desc">The fill-in-the-blanks workbook that stops you from staring at a blank page when it&#x27;s time to write your website.No more &quot;I&#x27;ll do the content later&quot; — gather your brand bits, map out your pages, and know exactly what to say before you build (or before you hire someone like me).</p>
+              <p className="res-card-desc">The fill-in-the-blanks workbook that stops you from staring at a blank page when it&#x27;s time to write your website. No more &quot;I&#x27;ll do the content later&quot;. Gather your brand bits, map out your pages, and know exactly what to say before you build (or before you hire someone like me).</p>
               <ul role="list" className="res-card-includes">
                 <li className="res-card-li"><span className="res-card-tick">✓</span>Dashboard for your keywords, colours, logins and brand assets</li>
                 <li className="res-card-li"><span className="res-card-tick">✓</span>Image dump sections so photos don&#x27;t end up scattered</li>
@@ -91,7 +91,7 @@ export default function ResourcesPage() {
               <div className="tt-coming-copy">
                 <div className="tt-coming-eyebrow">Also on YouTube</div>
                 <h2 className="tt-coming-title">Watch it if reading<br />isn&#x27;t your thing</h2>
-                <p className="tt-coming-p">Same advice, less scrolling. Hannah covers web design, SEO, and growing a small business online — with the same zero-nonsense energy you&#x27;d expect from someone who bills by the hour and doesn&#x27;t like wasting yours.</p>
+                <p className="tt-coming-p">Same advice, less scrolling. Hannah covers web design, SEO, and growing a small business online, with the same zero-nonsense energy you&#x27;d expect from someone who bills by the hour and doesn&#x27;t like wasting yours.</p>
                 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@jorvikwebdev" className="tt-coming-yt">▶ Watch on YouTube</a>
               </div><img src="/images/Steps-into-Digital-17-1024x576.png" loading="lazy" sizes="(max-width: 1024px) 100vw, 1024px" srcSet="/images/Steps-into-Digital-17-1024x576-p-500.png 500w, /images/Steps-into-Digital-17-1024x576-p-800.png 800w, /images/Steps-into-Digital-17-1024x576.png 1024w" alt="Image of Hannah Feehan delivering a webinar on web design for York Growth HUb" />
             </div>

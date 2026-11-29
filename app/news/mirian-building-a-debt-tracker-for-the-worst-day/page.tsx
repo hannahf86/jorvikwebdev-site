@@ -156,7 +156,7 @@ export default function MirianPostPage() {
         <div className="tt-wrap-copy">
           <div className="tt-sec-inner">
             <div className="tt-coming">
-              <div className="tt-eyebrow-lg">06 — Why this is on a web design blog</div>
+              <div className="tt-eyebrow-lg">06: Why this is on a web design blog</div>
               <h2 className="blog-title"><strong>What this has to do with your website</strong></h2>
               <div>
                 <div className="blog-sub-text">
