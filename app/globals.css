@@ -613,3 +613,64 @@ summary:focus-visible {
     font-size: 1.35rem;
   }
 }
+
+/* Comparison tables inside Tips & Tricks articles. Scoped to .tip-table so it
+   never touches other markup. Light content sections, so a single light theme. */
+.tip-table-wrap {
+  overflow-x: auto;
+  margin: 1.75rem 0 0;
+}
+.tip-table {
+  border-collapse: collapse;
+  width: 100%;
+  min-width: 34rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.tip-table caption {
+  text-align: left;
+  font-weight: 700;
+  color: #262626;
+  margin-bottom: 0.75rem;
+}
+.tip-table th,
+.tip-table td {
+  border: 0.0625rem solid #26262626;
+  padding: 0.7rem 0.85rem;
+  text-align: left;
+  vertical-align: top;
+  color: #262626;
+}
+.tip-table thead th {
+  background-color: #26262610;
+  font-weight: 700;
+}
+.tip-table tbody th {
+  font-weight: 700;
+  background-color: #26262608;
+}
+.tip-table tbody tr:nth-child(2n) td,
+.tip-table tbody tr:nth-child(2n) th {
+  background-color: #26262605;
+}
+
+/* Article sub-headings and bulleted lists inside Tips & Tricks posts. */
+.tip-h3 {
+  color: #262626;
+  font-size: 1.4rem;
+  line-height: 1.3;
+  font-weight: 700;
+  margin: 2.25rem 0 0.5rem;
+}
+.post-list {
+  margin: 1rem 0 0;
+  padding-left: 1.3rem;
+  color: #262626;
+}
+.post-list li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+.post-list li::marker {
+  color: var(--color-orange, #f7931e);
+}
