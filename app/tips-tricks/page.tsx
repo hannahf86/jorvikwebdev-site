@@ -36,6 +36,51 @@ export default function TipsTricksPage() {
           <h2 className="tt-sec-title">Latest <span className="tt-hl-g">posts</span></h2>
           <div className="div-block-15">
             <div className="tt-blog-card">
+              <div className="tt-blog-thumb"><img src="/images/JWD---Tips.svg" loading="lazy" alt="" className="image-16" /></div>
+              <div className="tt-blog-body">
+                <div className="tt-blog-meta">UX</div>
+                <h3 className="tt-blog-title">Is your website accessible? A 10-point checklist</h3>
+                <p className="tt-blog-excerpt">Accessibility sounds like a big, scary compliance thing. It isn&#x27;t. Here are 10 checks you can do in an afternoon, and most of them are free.</p>
+                <Link href="/blog/website-accessibility-checklist" className="tt-blog-footer"><span>Read more →</span></Link>
+              </div>
+            </div>
+            <div className="tt-blog-card">
+              <div className="tt-blog-thumb"><img src="/images/ux-design---no-bg.webp" loading="lazy" sizes="(max-width: 2048px) 100vw, 2048px" srcSet="/images/ux-design---no-bg-p-500.webp 500w, /images/ux-design---no-bg-p-800.webp 800w, /images/ux-design---no-bg-p-1080.webp 1080w, /images/ux-design---no-bg-p-1600.webp 1600w, /images/ux-design---no-bg-p-2000.webp 2000w, /images/ux-design---no-bg.webp 2048w" alt="" className="image-16" /></div>
+              <div className="tt-blog-body">
+                <div className="tt-blog-meta">Web design</div>
+                <h3 className="tt-blog-title">Can people actually read your website?</h3>
+                <p className="tt-blog-excerpt">That trendy pale grey text might look gorgeous on your designer&#x27;s screen. On a customer&#x27;s phone, outside, it&#x27;s practically invisible. Let&#x27;s fix that.</p>
+                <Link href="/blog/website-colour-contrast-readable-text" className="tt-blog-footer"><span>Read more →</span></Link>
+              </div>
+            </div>
+            <div className="tt-blog-card">
+              <div className="tt-blog-thumb"><img src="/images/JWD---Computer.png" loading="lazy" sizes="(max-width: 2000px) 100vw, 2000px" srcSet="/images/JWD---Computer-p-500.png 500w, /images/JWD---Computer-p-800.png 800w, /images/JWD---Computer-p-1080.png 1080w, /images/JWD---Computer-p-1600.png 1600w, /images/JWD---Computer.png 2000w" alt="" className="image-16" /></div>
+              <div className="tt-blog-body">
+                <div className="tt-blog-meta">UX</div>
+                <h3 className="tt-blog-title">Your website on a phone: the thumb test</h3>
+                <p className="tt-blog-excerpt">&quot;It works on mobile&quot; and &quot;it&#x27;s nice to use on mobile&quot; are two very different things. Grab your phone and try the thumb test.</p>
+                <Link href="/blog/mobile-friendly-website-tips" className="tt-blog-footer"><span>Read more →</span></Link>
+              </div>
+            </div>
+            <div className="tt-blog-card">
+              <div className="tt-blog-thumb"><img src="/images/news-web-design.png" loading="lazy" sizes="(max-width: 2048px) 100vw, 2048px" srcSet="/images/news-web-design-p-500.png 500w, /images/news-web-design-p-800.png 800w, /images/news-web-design-p-1080.png 1080w, /images/news-web-design-p-1600.png 1600w, /images/news-web-design-p-2000.png 2000w, /images/news-web-design.png 2048w" alt="" className="image-16" /></div>
+              <div className="tt-blog-body">
+                <div className="tt-blog-meta">Business</div>
+                <h3 className="tt-blog-title">Why nobody finishes your contact form</h3>
+                <p className="tt-blog-excerpt">People found you, liked you, and clicked &quot;Contact&quot;... then gave up halfway through your form. Here&#x27;s how to stop losing enquiries at the very last step.</p>
+                <Link href="/blog/contact-form-best-practices" className="tt-blog-footer"><span>Read more →</span></Link>
+              </div>
+            </div>
+            <div className="tt-blog-card">
+              <div className="tt-blog-thumb"><img src="/images/JWD---Tips.svg" loading="lazy" alt="" className="image-16" /></div>
+              <div className="tt-blog-body">
+                <div className="tt-blog-meta">Business</div>
+                <h3 className="tt-blog-title">Do you need an app, or just a better website?</h3>
+                <p className="tt-blog-excerpt">&quot;We should have an app!&quot; Maybe. But maybe you need a better website, or a clever in-between called a PWA. Here&#x27;s how to tell, from someone who builds all three.</p>
+                <Link href="/blog/app-vs-website-small-business" className="tt-blog-footer"><span>Read more →</span></Link>
+              </div>
+            </div>
+            <div className="tt-blog-card">
               <div className="tt-blog-thumb"><img src="/images/ux-design---no-bg.webp" loading="lazy" sizes="(max-width: 2048px) 100vw, 2048px" srcSet="/images/ux-design---no-bg-p-500.webp 500w, /images/ux-design---no-bg-p-800.webp 800w, /images/ux-design---no-bg-p-1080.webp 1080w, /images/ux-design---no-bg-p-1600.webp 1600w, /images/ux-design---no-bg-p-2000.webp 2000w, /images/ux-design---no-bg.webp 2048w" alt="" className="image-16" /></div>
               <div className="tt-blog-body">
                 <div className="tt-blog-meta">UX Design</div>
