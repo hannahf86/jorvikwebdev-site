@@ -20,7 +20,7 @@ export default function TipsTricksPage() {
         <div className="tt-wrap">
           <div id="w-node-d6233641-cea8-3d85-f5a7-b1b8540deb9a-320dbded" className="tt-eyebrow">Tips &amp; Tricks</div>
           <h1 id="w-node-d6233641-cea8-3d85-f5a7-b1b8540deba1-320dbded" className="tt-hero-title"><span className="tt-hw tt-hw-w">Plain English</span><span className="tt-hw tt-hw-g">advice for</span><span className="tt-hw tt-hw-t">real </span><span className="text-span-65">businesses.</span></h1>
-          <p id="w-node-d6233641-cea8-3d85-f5a7-b1b8540deba3-320dbded" className="tt-hero-sub">No &quot;leverage synergies&quot;. No &quot;disruptive paradigm shifts&quot;. Just straightforward answers to the questions small business owners actually ask — usually at 11pm on a Sunday.</p>
+          <p id="w-node-d6233641-cea8-3d85-f5a7-b1b8540deba3-320dbded" className="tt-hero-sub">No &quot;leverage synergies&quot;. No &quot;disruptive paradigm shifts&quot;. Just straightforward answers to the questions small business owners actually ask, usually at 11pm on a Sunday.</p>
           <div id="w-node-d6233641-cea8-3d85-f5a7-b1b8540debae-320dbded" className="tt-cats">
             <a href="#" className="tt-cat tt-cat-all">All posts</a>
             <a href="#" className="tt-cat tt-cat-web">Web design</a>
@@ -29,20 +29,6 @@ export default function TipsTricksPage() {
             <a href="#" className="tt-cat tt-cat-biz">Business</a>
           </div>
           <div id="w-node-_1e16198f-97ec-a0dc-1253-5f45b64037cb-320dbded" className="tt-hero-visual"><img src="/images/JWD---Tips.svg" alt="JWD illustrated computer" className="tt-computer" /></div>
-        </div>
-      </section>
-      <section className="tt-sec">
-        <div className="tt-wrap-copy">
-          <div className="tt-sec-inner">
-            <div className="tt-coming-youtube">
-              <div className="tt-coming-copy">
-                <div className="tt-coming-eyebrow">Also on YouTube</div>
-                <h2 className="tt-coming-title">Watch it if reading<br />isn&#x27;t your thing</h2>
-                <p className="tt-coming-p">Same advice, less scrolling. Hannah covers web design, SEO, and growing a small business online — with the same zero-nonsense energy you&#x27;d expect from someone who bills by the hour and doesn&#x27;t like wasting yours.</p>
-                <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@jorvikwebdev" className="tt-coming-yt">▶ Watch on YouTube</a>
-              </div><img src="/images/Steps-into-Digital-17-1024x576.png" loading="lazy" sizes="(max-width: 1024px) 100vw, 1024px" srcSet="/images/Steps-into-Digital-17-1024x576-p-500.png 500w, /images/Steps-into-Digital-17-1024x576-p-800.png 800w, /images/Steps-into-Digital-17-1024x576.png 1024w" alt="Image of Hannah Feehan delivering a webinar on web design for York Growth HUb" />
-            </div>
-          </div>
         </div>
       </section>
       <section className="section-2">
@@ -57,6 +43,20 @@ export default function TipsTricksPage() {
                 <p className="tt-blog-excerpt">Think your website is &quot;fine&quot;? <br /><br />These 10 no-fluff UX rules explain why your visitors are leaving confused (and empty-handed). <br /><br />Grab a cuppa and let&#x27;s fix it.</p>
                 <Link href="/blog/ux-design-for-small-business-owners" className="tt-blog-footer"><span>Read more →</span></Link>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="tt-sec">
+        <div className="tt-wrap-copy">
+          <div className="tt-sec-inner">
+            <div className="tt-coming-youtube">
+              <div className="tt-coming-copy">
+                <div className="tt-coming-eyebrow">Also on YouTube</div>
+                <h2 className="tt-coming-title">Watch it if reading<br />isn&#x27;t your thing</h2>
+                <p className="tt-coming-p">Same advice, less scrolling. Hannah covers web design, SEO, and growing a small business online, with the same zero-nonsense energy you&#x27;d expect from someone who bills by the hour and doesn&#x27;t like wasting yours.</p>
+                <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@jorvikwebdev" className="tt-coming-yt">▶ Watch on YouTube</a>
+              </div><img src="/images/Steps-into-Digital-17-1024x576.png" loading="lazy" sizes="(max-width: 1024px) 100vw, 1024px" srcSet="/images/Steps-into-Digital-17-1024x576-p-500.png 500w, /images/Steps-into-Digital-17-1024x576-p-800.png 800w, /images/Steps-into-Digital-17-1024x576.png 1024w" alt="Image of Hannah Feehan delivering a webinar on web design for York Growth HUb" />
             </div>
           </div>
         </div>

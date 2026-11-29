@@ -72,7 +72,7 @@ export function NewsletterForm() {
 
       {status === "error" && (
         <div className="w-form-fail" style={{ display: "block" }}>
-          <div>Oops! Something went wrong — please try again.</div>
+          <div>Oops! Something went wrong. Please try again.</div>
         </div>
       )}
     </div>

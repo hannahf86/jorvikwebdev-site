@@ -366,7 +366,11 @@ summary:focus-visible {
 }
 .pf-thumb-img {
   width: 100%;
-  height: auto;
+  /* Uniform thumbnails: crop every image to Marginalia's shape (557x2000),
+     anchored to the top. The lightbox shows the full, uncropped image. */
+  aspect-ratio: 557 / 2000;
+  object-fit: cover;
+  object-position: top;
   display: block;
 }
 .pf-thumb-overlay {

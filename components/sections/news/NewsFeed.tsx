@@ -58,7 +58,7 @@ export function NewsFeed({ posts }: { posts: NewsPost[] }) {
       </div>
 
       {filtered.length === 0 ? (
-        <p className="news-empty">No posts match that search or category just yet — try another.</p>
+        <p className="news-empty">No posts match that search or category just yet. Try another.</p>
       ) : (
         <div className="div-block-15">
           {filtered.map((p) => (
