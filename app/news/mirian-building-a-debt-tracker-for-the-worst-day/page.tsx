@@ -1,10 +1,10 @@
 /* =============================================================================
-   PAGE: Mirian — building a debt tracker for the worst day
+   PAGE: Mirian - building a debt tracker for the worst day
          (route: /news/mirian-building-a-debt-tracker-for-the-worst-day)
    Blog post (dated 28 Sep 2026). Kept in the author's original structure:
    intro, numbered sections 01–07, a "Want to help shape it?" CTA, and a source
    citation. Uses the shared article styling.
-   NOTE: the Mirian beta signup link is a placeholder (MIRIAN_BETA_URL) — swap in
+   NOTE: the Mirian beta signup link is a placeholder (MIRIAN_BETA_URL) - swap in
    the real URL when available.
    ============================================================================= */
 
@@ -151,7 +151,7 @@ export default function MirianPostPage() {
         </div>
       </section>
 
-      {/* --- 06 — the lesson for you (highlighted) --- */}
+      {/* --- 06 - the lesson for you (highlighted) --- */}
       <section className="blog-sec-01">
         <div className="tt-wrap-copy">
           <div className="tt-sec-inner">

@@ -1,5 +1,5 @@
 /* =============================================================================
-   COMPONENT: Footer  (shared — every page)
+   COMPONENT: Footer  (shared - every page)
    Two columns pushed to the far left and right: a main column (contact + site)
    and a legal column, each a vertical list, under the copyright line.
    ============================================================================= */

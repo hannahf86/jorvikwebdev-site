@@ -1,5 +1,5 @@
 /* =============================================================================
-   Content library — reads local content files (frontmatter + HTML body) from
+   Content library - reads local content files (frontmatter + HTML body) from
    /content. Currently drives the Policies pages; the Tips files are extracted
    and ready here too, for when they're published.
    ============================================================================= */

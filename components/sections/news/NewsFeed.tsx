@@ -4,7 +4,7 @@
    COMPONENT: NewsFeed  (Latest News page)
    Client-side search + category filter over the news posts. Takes the posts as
    data and renders the same `tt-blog-card` markup the page used before, so the
-   visual design is unchanged — just filterable. Posts are sorted newest-first.
+   visual design is unchanged - just filterable. Posts are sorted newest-first.
    ============================================================================= */
 
 import { useMemo, useState } from "react";

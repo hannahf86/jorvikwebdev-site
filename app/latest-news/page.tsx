@@ -1,6 +1,6 @@
 import "@/styles/vendor/pages/latest-news.css";
 
-/* ===== PAGE: Latest News (/latest-news) — port of latest-news.html,
+/* ===== PAGE: Latest News (/latest-news) - port of latest-news.html,
    with a client-side search + category filter (see NewsFeed). ===== */
 
 import Link from "next/link";

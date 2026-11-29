@@ -1,7 +1,7 @@
 "use client";
 
 /* =============================================================================
-   PAGE TRANSITION — app/template.tsx re-mounts on every navigation, so this is
+   PAGE TRANSITION - app/template.tsx re-mounts on every navigation, so this is
    where the per-page "enter" animation lives. The page content fades + rises in
    with GSAP. Uses a layout effect so the start state is set before paint (no
    flash); skipped entirely under prefers-reduced-motion (content just shows).

@@ -1,6 +1,6 @@
 import "@/styles/vendor/pages/tips-tricks.css";
 
-/* ===== PAGE: Tips & Tricks (/tips-tricks) — port of tips-tricks.html ===== */
+/* ===== PAGE: Tips & Tricks (/tips-tricks) - port of tips-tricks.html ===== */
 
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";

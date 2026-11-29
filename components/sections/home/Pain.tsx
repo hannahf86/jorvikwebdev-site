@@ -1,4 +1,4 @@
-/* ===== COMPONENT: Pain (home) — port of index.html <section class="sec-pain"> ===== */
+/* ===== COMPONENT: Pain (home) - port of index.html <section class="sec-pain"> ===== */
 
 export function Pain() {
   return (

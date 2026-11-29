@@ -1,11 +1,11 @@
 /* =============================================================================
-   PAGE: Busy winter ahead — Get Set GROW, the Web Engine webcast and more
+   PAGE: Busy winter ahead - Get Set GROW, the Web Engine webcast and more
          (route: /news/busy-winter-ahead-grow-web-engine)
    News/events post (dated 27 Nov 2026). Same structure as the other articles:
    hero + intro, numbered sections 01–04, a closing CTA, newsletter + final CTA.
    Uses the shared article styling.
    NOTE: the hero/cover image (york-minster-cathedral-view.webp) is a placeholder
-   — swap in a GROW / event image when available.
+   - swap in a GROW / event image when available.
    ============================================================================= */
 
 import "@/styles/vendor/pages/news__webflow-editor-changes.css";

@@ -3,10 +3,10 @@
 /* =============================================================================
    COMPONENT: ContactModal  (home)
    Faithful port of index.html <div class="jwd-modal-overlay"> popup.
-   Opened by any pricing-card CTA (.btn-card-primary) — the original used a
+   Opened by any pricing-card CTA (.btn-card-primary) - the original used a
    delegated document click + a global openModal(); reimplemented here as React
    state. The service is pre-selected from the clicked panel, matching the
-   original behaviour. Submits to /api/contact (Resend) — the old markup pointed
+   original behaviour. Submits to /api/contact (Resend) - the old markup pointed
    at web3forms with a placeholder key that was never configured.
    ============================================================================= */
 

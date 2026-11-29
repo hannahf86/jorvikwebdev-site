@@ -1,6 +1,6 @@
 /* =============================================================================
    PAGE: Privacy Policy  (route: /legal/privacy-policy)
-   Faithful port of legal/privacy-policy.html. Main content only — the shared
+   Faithful port of legal/privacy-policy.html. Main content only - the shared
    layout supplies the navbar and footer. Includes the page's JSON-LD.
    ============================================================================= */
 

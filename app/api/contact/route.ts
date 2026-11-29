@@ -19,7 +19,7 @@ export async function POST(request: Request) {
     const data = await request.json().catch(() => ({}));
     const { name, email, website, service, message, company, subject, turnstileToken } = data ?? {};
 
-    // Honeypot — pretend success, send nothing.
+    // Honeypot - pretend success, send nothing.
     if (company) return Response.json({ ok: true });
 
     if (!name || !email) {

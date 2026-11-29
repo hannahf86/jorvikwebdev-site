@@ -1,7 +1,7 @@
 /* =============================================================================
    PAGE: Terms & Conditions  (route: /legal/terms-conditions-jorvik-web-dev)
    Faithful port of legal/terms-conditions-jorvik-web-dev.html. Main content only
-   — the shared layout supplies the navbar and footer. Includes the page's
+   - the shared layout supplies the navbar and footer. Includes the page's
    JSON-LD.
    ============================================================================= */
 

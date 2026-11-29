@@ -1,4 +1,4 @@
-/* ===== COMPONENT: Why (home) — port of index.html <section id="why" class="sec-why"> ===== */
+/* ===== COMPONENT: Why (home) - port of index.html <section id="why" class="sec-why"> ===== */
 
 export function Why() {
   return (

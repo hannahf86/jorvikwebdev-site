@@ -1,5 +1,5 @@
 /* =============================================================================
-   COMPONENT: Cta (home) — port of index.html <section id="contact" class="sec-cta">
+   COMPONENT: Cta (home) - port of index.html <section id="contact" class="sec-cta">
    The final "Ready for a website that pulls its weight?" contact section.
    Left column = copy + Calendly CTA; right column = <ContactForm /> (Resend).
    ============================================================================= */

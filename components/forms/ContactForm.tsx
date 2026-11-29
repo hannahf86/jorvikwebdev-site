@@ -23,7 +23,7 @@ export function ContactForm() {
     e.preventDefault();
     const form = e.currentTarget;
     const payload = Object.fromEntries(new FormData(form).entries());
-    // Honeypot: bots fill this hidden field — silently succeed without sending.
+    // Honeypot: bots fill this hidden field - silently succeed without sending.
     if (payload.company) {
       setStatus("success");
       return;
@@ -92,7 +92,7 @@ export function ContactForm() {
             <textarea placeholder="What does your business do? What's bugging you about your current setup?" maxLength={5000} id="contact-message" name="message" className="form-textarea-1 w-input" />
           </div>
 
-          {/* Honeypot — hidden from real users, catches bots. */}
+          {/* Honeypot - hidden from real users, catches bots. */}
           <input type="text" name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
 
           {TURNSTILE_SITE_KEY && (

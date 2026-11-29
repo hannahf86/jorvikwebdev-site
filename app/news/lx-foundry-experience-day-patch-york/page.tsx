@@ -2,7 +2,7 @@
    PAGE: LX Foundry Experience Day at Patch, York
          (route: /news/lx-foundry-experience-day-patch-york)
    Faithful port of news/lx-foundry-experience-day-patch-york.html. Main content
-   only — the shared layout supplies the navbar and footer. The MailerLite
+   only - the shared layout supplies the navbar and footer. The MailerLite
    newsletter band is replaced with the shared <NewsletterCta />.
    ============================================================================= */
 

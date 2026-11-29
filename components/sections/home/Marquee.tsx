@@ -1,4 +1,4 @@
-/* ===== COMPONENT: Marquee (home) — port of index.html <div class="marquee"> ===== */
+/* ===== COMPONENT: Marquee (home) - port of index.html <div class="marquee"> ===== */
 
 export function Marquee() {
   return (

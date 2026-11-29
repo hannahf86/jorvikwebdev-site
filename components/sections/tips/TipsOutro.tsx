@@ -1,5 +1,5 @@
 /* =============================================================================
-   COMPONENT: TipsOutro — shared closing band for Tips & Tricks articles.
+   COMPONENT: TipsOutro - shared closing band for Tips & Tricks articles.
    Renders the newsletter CTA plus the "do it for you?" call to action, so every
    article ends the same way. `sub` overrides the CTA sub-line per article.
    ============================================================================= */

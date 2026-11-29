@@ -1,4 +1,4 @@
-/* ===== COMPONENT: Services (home) — port of index.html <section id="services" class="sec-services"> ===== */
+/* ===== COMPONENT: Services (home) - port of index.html <section id="services" class="sec-services"> ===== */
 
 export function Services() {
   return (

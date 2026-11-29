@@ -1,4 +1,4 @@
-/* ===== COMPONENT: Faq (home) — port of index.html <section class="sec-faq"> ===== */
+/* ===== COMPONENT: Faq (home) - port of index.html <section class="sec-faq"> ===== */
 
 export function Faq() {
   return (

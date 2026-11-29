@@ -1,8 +1,8 @@
 /* =============================================================================
-   COMPONENT: CookieBanner  (shared — root layout)
+   COMPONENT: CookieBanner  (shared - root layout)
    Loads the same third-party cookie-consent widget the Webflow site used.
    NOTE: this widget is configured by domain on the provider's side, so it may
-   need re-pointing to the new domain before go-live — flagged for review.
+   need re-pointing to the new domain before go-live - flagged for review.
    ============================================================================= */
 
 import Script from "next/script";
