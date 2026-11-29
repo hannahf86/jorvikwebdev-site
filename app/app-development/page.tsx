@@ -30,6 +30,15 @@ const APPS: {
   external?: boolean;
 }[] = [
   {
+    name: "Lindon",
+    purpose: "Studio software for music teachers",
+    intro:
+      "A subscription app for independent music teachers. Manage your lesson schedule, students and parent contacts, send reminders, and email invoices to families, who get their own login to see lessons and message you.",
+    image: "/images/app-lindon.webp",
+    href: "https://www.lindonmusic.app",
+    external: true,
+  },
+  {
     name: "Mirian",
     purpose: "Shame-free debt tracker",
     intro:
@@ -37,23 +46,6 @@ const APPS: {
     image: "/images/app-mirian.webp",
     href: "https://www.mirian-debt-tracker.app/",
     external: true,
-  },
-  {
-    name: "Lindon",
-    purpose: "Music practice journal",
-    intro:
-      "A calm home for music lessons and practice. Track lessons, pieces and exams, and keep progress building between sessions.",
-    image: "/images/app-lindon.webp",
-    href: "https://www.musicpracticejournal.app/",
-    external: true,
-  },
-  {
-    name: "Enyn",
-    purpose: "Client dashboard for web designers",
-    intro:
-      "A client and project dashboard for solo web designers. Projects, clients, tasks, invoices and time, all in one calm overview.",
-    image: "/images/app-enyn.webp",
-    href: null,
   },
   {
     name: "Tiro",
@@ -64,11 +56,11 @@ const APPS: {
     href: null,
   },
   {
-    name: "Wise Mind",
-    purpose: "DBT skills app",
+    name: "Enyn",
+    purpose: "Client dashboard for web designers",
     intro:
-      "A warm DBT skills app under Sael North. Learn skills at your own pace, build a personal toolkit, and reflect without pressure.",
-    image: "/images/app-wise-mind.webp",
+      "A client and project dashboard for solo web designers. Projects, clients, tasks, invoices and time, all in one calm overview.",
+    image: "/images/app-enyn.webp",
     href: null,
   },
   {

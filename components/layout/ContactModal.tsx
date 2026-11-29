@@ -123,7 +123,7 @@ export function ContactModal() {
               <input type="submit" className="form-submit w-button" value={status === "submitting" ? "Please wait…" : "Submit"} disabled={status === "submitting"} />
               {status === "error" && (
                 <div className="w-form-fail" style={{ display: "block", marginTop: 12 }}>
-                  <div>Something went wrong — please email hello@jorvikweb.dev.</div>
+                  <div>Something went wrong. Please email hello@jorvikweb.dev.</div>
                 </div>
               )}
             </form>

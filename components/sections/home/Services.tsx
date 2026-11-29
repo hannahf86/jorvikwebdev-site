@@ -62,7 +62,7 @@ export function Services() {
             </div>
           </div>
           <div className="tab-panel panel-ux">
-            <p className="panel-strap">Understand what your visitors really do — and make it easier for them to say yes.</p>
+            <p className="panel-strap">Understand what your visitors really do, and make it easier for them to say yes.</p>
             <div className="price-grid-2">
               <div className="price-card">
                 <h3 className="price-name">UX Snapshot</h3>
@@ -71,7 +71,7 @@ export function Services() {
                 <ul role="list" className="price-list">
                   <li className="price-li"><span className="tick-1">✓</span>Personalised report you can actually action</li>
                   <li className="price-li"><span className="tick-1">✓</span>Clear, prioritised fixes</li>
-                  <li className="price-li"><span className="tick-1">✓</span>Honest advice — never a sales pitch</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Honest advice, never a sales pitch</li>
                 </ul>
                 <a href="#contact" className="btn-outline-ink svc-ux">Choose UX Snapshot</a>
               </div>
@@ -84,18 +84,18 @@ export function Services() {
                   <li className="price-li"><span className="tick-1">✓</span>User research, journeys &amp; empathy maps</li>
                   <li className="price-li"><span className="tick-1">✓</span>User flows &amp; pain-point mapping</li>
                   <li className="price-li"><span className="tick-1">✓</span>Personalised report with next steps</li>
-                  <li className="price-li"><span className="tick-1">✓</span>Advice only — no upsell</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Advice only, no upsell</li>
                 </ul>
                 <a href="#contact" className="btn-outline-ink svc-ux">Choose UX Deep Dive</a>
               </div>
             </div>
           </div>
           <div className="tab-panel panel-seo">
-            <p className="panel-strap">Get found by the people already looking for you — with honest fixes, not jargon.</p>
+            <p className="panel-strap">Get found by the people already looking for you, with honest fixes, not jargon.</p>
             <div className="price-grid-2">
               <div className="price-card">
                 <h3 className="price-name">SEO Repair</h3>
-                <p className="price-blurb">Find out why it&#x27;s not ranking — then fix it.</p>
+                <p className="price-blurb">Find out why it&#x27;s not ranking, then fix it.</p>
                 <div className="price-row"><span className="price-from">From</span><span className="price-value">£345</span></div>
                 <ul role="list" className="price-list">
                   <li className="price-li"><span className="tick-1">✓</span>On &amp; off-page SEO repaired</li>

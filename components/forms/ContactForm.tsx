@@ -81,7 +81,7 @@ export function ContactForm() {
               <option value="hosting">Hosting </option>
               <option value="training">Training</option>
               <option value="combo">A bit of everything</option>
-              <option value="unsure">Not sure yet — help me figure it out</option>
+              <option value="unsure">Not sure yet, help me figure it out</option>
               <option value="Maintenance">Maintenance</option>
             </select>
           </div>
@@ -107,7 +107,7 @@ export function ContactForm() {
 
       {status === "error" && (
         <div className="w-form-fail" style={{ display: "block" }}>
-          <div>Oops! Something went wrong — please email hello@jorvikweb.dev and we&apos;ll sort it.</div>
+          <div>Oops! Something went wrong. Please email hello@jorvikweb.dev and I&apos;ll sort it.</div>
         </div>
       )}
     </div>
