@@ -1,6 +1,6 @@
 import "@/styles/vendor/pages/resources.css";
 
-/* ===== PAGE: Resources (/resources) — port of resources.html ===== */
+/* ===== PAGE: Resources (/resources) - port of resources.html ===== */
 
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";

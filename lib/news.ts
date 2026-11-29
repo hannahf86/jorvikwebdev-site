@@ -1,5 +1,5 @@
 /* =============================================================================
-   News posts — single source of truth for the Latest News page feed AND the
+   News posts - single source of truth for the Latest News page feed AND the
    homepage "Latest news" band. Add/retag posts here; `category` must be one of
    NEWS_CATEGORIES (see NewsFeed) for the filter chips to match. You still create
    the article page itself under app/news/<slug>/ or app/blog/<slug>/.

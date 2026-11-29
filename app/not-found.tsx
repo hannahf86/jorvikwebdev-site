@@ -1,4 +1,4 @@
-/* ===== PAGE: 404 Not Found — port of 404.html main content ===== */
+/* ===== PAGE: 404 Not Found - port of 404.html main content ===== */
 
 import Link from "next/link";
 

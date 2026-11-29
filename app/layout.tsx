@@ -1,5 +1,5 @@
 /* =============================================================================
-   ROOT LAYOUT — wraps every page.
+   ROOT LAYOUT - wraps every page.
    - Self-hosts Anton (headings) + Lato (body) via next/font (no external
      Google request; matches the "fast, eco-friendly" brand ethos).
    - Provides the shared Navbar + Footer + CookieBanner shell, plus Vercel
@@ -17,7 +17,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { SITE } from "@/lib/site";
 
-// Anton — display/headings (single weight 400).
+// Anton - display/headings (single weight 400).
 const anton = Anton({
   subsets: ["latin"],
   weight: "400",
@@ -25,7 +25,7 @@ const anton = Anton({
   display: "swap",
 });
 
-// Lato — body (weights + italics used across the site).
+// Lato - body (weights + italics used across the site).
 const lato = Lato({
   subsets: ["latin"],
   weight: ["100", "300", "400", "700", "900"],

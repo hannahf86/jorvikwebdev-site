@@ -1,13 +1,13 @@
 "use client";
 
 /* =============================================================================
-   COMPONENT: Navbar  (shared — every page)
+   COMPONENT: Navbar  (shared - every page)
    -----------------------------------------------------------------------------
    Faithful port of the Webflow "spark" mega-menu takeover nav
    (original: index.html <div class="hannah-s-nav-bar-2 w-nav">).
    The menu is collapsed at ALL breakpoints and opened by the hamburger button
    as a full-screen takeover. Webflow's runtime did this by toggling
-   `data-nav-menu-open` on the menu + `w--open` on the button — reimplemented
+   `data-nav-menu-open` on the menu + `w--open` on the button - reimplemented
    here as React state so we don't need Webflow's 1.5MB webflow.js.
    ============================================================================= */
 
@@ -41,8 +41,8 @@ export function Navbar() {
   }, [open]);
 
   // Animate the takeover menu IN when it opens, with GSAP. Show/hide (display)
-  // is driven by React via the `data-nav-menu-open` attribute below — reliable
-  // and impossible to leave stuck — while GSAP just layers a fade + slide + a
+  // is driven by React via the `data-nav-menu-open` attribute below - reliable
+  // and impossible to leave stuck - while GSAP just layers a fade + slide + a
   // staggered reveal of the links on top. Closing is immediate (React removes
   // the attribute). prefers-reduced-motion skips the animation entirely.
   useEffect(() => {

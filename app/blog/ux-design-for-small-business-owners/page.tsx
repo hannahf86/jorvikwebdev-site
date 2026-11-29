@@ -2,7 +2,7 @@
    PAGE: UX Design for Small Business Owners
          (route: /blog/ux-design-for-small-business-owners)
    Faithful port of blog/ux-design-for-small-business-owners.html. Main content
-   only — the shared layout supplies the navbar and footer. The MailerLite
+   only - the shared layout supplies the navbar and footer. The MailerLite
    newsletter band is replaced with the shared <NewsletterCta />.
    ============================================================================= */
 

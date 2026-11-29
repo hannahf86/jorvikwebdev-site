@@ -1,5 +1,5 @@
 /* =============================================================================
-   GLOBAL STYLES — Jorvik Web Dev (Next.js rebuild)
+   GLOBAL STYLES - Jorvik Web Dev (Next.js rebuild)
    -----------------------------------------------------------------------------
    Styling strategy (agreed): vendor the original Webflow CSS as the source of
    visual truth for a pixel-identical port, with Tailwind v4 utilities + the
@@ -26,7 +26,7 @@
        Use these (e.g. `bg-green`, `text-neutral-darkest`, `font-display`) for
        all NEW components so we stop repeating raw hex values. --- */
 @theme {
-  /* Brand — green (apple) */
+  /* Brand - green (apple) */
   --color-green: #4ca244;
   --color-green-dark: #3c8136;
   --color-green-light: #81bd7c;
@@ -35,7 +35,7 @@
   --color-green-darker: #1e401b;
   --color-green-darkest: #163014;
 
-  /* Secondary — teal (jelly-bean) */
+  /* Secondary - teal (jelly-bean) */
   --color-teal: #2a9a9e;
   --color-teal-light: #69b8bb;
   --color-teal-lighter: #d4eaeb;
@@ -44,7 +44,7 @@
   --color-teal-darker: #103d3f;
   --color-teal-darkest: #0c2e2f;
 
-  /* Tertiary — orange (tree-poppy) */
+  /* Tertiary - orange (tree-poppy) */
   --color-orange: #f7931e;
   --color-orange-light: #f9b361;
   --color-orange-lighter: #fde9d2;
@@ -135,7 +135,7 @@ h1, h2, h3, h4, h5, h6,
 /* --- Accessibility: visible keyboard focus indicator.
        The vendored Webflow CSS strips the focus outline from some interactive
        elements (e.g. .w-nav-button, the hamburger) without a replacement.
-       Restore a clear focus ring for keyboard users only — :focus-visible keeps
+       Restore a clear focus ring for keyboard users only - :focus-visible keeps
        it from appearing on mouse click. The 2px offset lifts the ring off
        coloured buttons onto the page background for reliable contrast. --- */
 a:focus-visible,
@@ -155,7 +155,7 @@ summary:focus-visible {
        DARKER shades of the SAME brand hues, scoped to elements verified to be
        on #fff. Brand colours on the dark (#262626) sections, large display
        text (which already passes at large sizes), buttons and logos are left
-       unchanged — those either pass or are a separate brand decision. --- */
+       unchanged - those either pass or are a separate brand decision. --- */
 .tt-blog-meta,          /* teal on white card: 3.38 -> 5.00 */
 .price-name {
   color: #217b7e;       /* teal-dark */
@@ -305,7 +305,7 @@ summary:focus-visible {
 }
 
 /* =============================================================================
-   Portfolio page — grouped thumbnail grid + click-to-enlarge lightbox.
+   Portfolio page - grouped thumbnail grid + click-to-enlarge lightbox.
    ============================================================================= */
 .pf-section {
   padding: 4.5rem 0;
@@ -494,7 +494,7 @@ summary:focus-visible {
   color: var(--color-orange);
 }
 
-/* FastTrack "you provide it" note — orange, aligned under the ticked items */
+/* FastTrack "you provide it" note - orange, aligned under the ticked items */
 .price-li-note {
   color: var(--color-orange);
   font-weight: 700;
@@ -532,7 +532,7 @@ summary:focus-visible {
   color: #555;
 }
 
-/* About portrait caption — more breathing room between lines */
+/* About portrait caption - more breathing room between lines */
 .sticker-caption {
   line-height: 1.95;
   padding-top: 1rem;
@@ -598,7 +598,7 @@ summary:focus-visible {
   color: #0c0702;
 }
 
-/* Mobile nav (<=479px): match desktop — white labels + chevrons, and size the
+/* Mobile nav (<=479px): match desktop - white labels + chevrons, and size the
    Resources/Tips card links like the main nav items (vendor makes them green
    and smaller under this breakpoint) */
 @media screen and (max-width: 479px) {

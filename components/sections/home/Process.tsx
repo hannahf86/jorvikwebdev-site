@@ -1,4 +1,4 @@
-/* ===== COMPONENT: Process (home) — port of index.html <section id="process" class="sec-process"> ===== */
+/* ===== COMPONENT: Process (home) - port of index.html <section id="process" class="sec-process"> ===== */
 
 export function Process() {
   return (

@@ -1,5 +1,5 @@
 /* =============================================================================
-   COMPONENT: NewsletterCta (home) — port of index.html
+   COMPONENT: NewsletterCta (home) - port of index.html
              <section id="contact" class="newsletter-cta-2">
    The "Want our best Tips, Tricks & Offers?" band. The original right column
    held a MailerLite embed; it's replaced here with our <NewsletterForm />.

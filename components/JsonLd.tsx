@@ -1,5 +1,5 @@
 /* =============================================================================
-   COMPONENT: JsonLd — renders a JSON-LD structured-data <script>.
+   COMPONENT: JsonLd - renders a JSON-LD structured-data <script>.
    ============================================================================= */
 
 export function JsonLd({ data }: { data: unknown }) {

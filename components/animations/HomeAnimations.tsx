@@ -3,7 +3,7 @@
 /* =============================================================================
    COMPONENT: HomeAnimations  (home)
    Faithful port of the homepage's hand-written GSAP code (index.html inline
-   <script>, lines 2356–2600). Renders nothing — it wires up, on mount:
+   <script>, lines 2356–2600). Renders nothing - it wires up, on mount:
      1. Lucide icon injection      8. FAQ accordion
      2. Client logo marquee        9. Service-select flash (svc + #contact)
      3. (hover slow-down)         10. Hand-drawn underline on links/buttons
@@ -238,7 +238,7 @@ export function HomeAnimations() {
     }
     $$(".nav-link,.btn-primary,.btn-ghost,.btn-teal,.btn-card-primary,.btn-outline-ink,.btn-outline-light").forEach(addUnderline);
 
-    // 10b. "How it works" step arrows — hand-drawn draw-in on scroll
+    // 10b. "How it works" step arrows - hand-drawn draw-in on scroll
     //      (same GSAP stroke-draw as the button underline)
     const stepArrowPaths = $$(".step-arrow path");
     if (stepArrowPaths.length) {

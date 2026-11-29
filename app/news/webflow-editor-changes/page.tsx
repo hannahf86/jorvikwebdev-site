@@ -1,6 +1,6 @@
 /* =============================================================================
    PAGE: Webflow Editor Changes  (route: /news/webflow-editor-changes)
-   Faithful port of news/webflow-editor-changes.html. Main content only — the
+   Faithful port of news/webflow-editor-changes.html. Main content only - the
    shared layout supplies the navbar and footer. The MailerLite newsletter band
    is replaced with the shared <NewsletterCta />.
    ============================================================================= */

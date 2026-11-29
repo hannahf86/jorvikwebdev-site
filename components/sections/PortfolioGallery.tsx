@@ -5,7 +5,7 @@
    Renders grouped thumbnails of full-length design screenshots. Clicking a
    thumbnail opens a lightbox showing the image larger (scrollable for tall
    images); Escape, the close button or a click on the backdrop closes it.
-   Images do not link anywhere — the only interaction is enlarge/close.
+   Images do not link anywhere - the only interaction is enlarge/close.
    ============================================================================= */
 
 import { useCallback, useEffect, useState } from "react";

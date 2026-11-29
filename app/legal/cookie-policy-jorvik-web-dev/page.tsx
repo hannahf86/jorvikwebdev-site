@@ -1,6 +1,6 @@
 /* =============================================================================
    PAGE: Cookie Policy  (route: /legal/cookie-policy-jorvik-web-dev)
-   Faithful port of legal/cookie-policy-jorvik-web-dev.html. Main content only —
+   Faithful port of legal/cookie-policy-jorvik-web-dev.html. Main content only -
    the shared layout supplies the navbar and footer. Includes the page's JSON-LD.
    ============================================================================= */
 

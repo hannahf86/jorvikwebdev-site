@@ -1,8 +1,8 @@
 /* =============================================================================
-   SEO helper — builds a consistent Next.js Metadata object per page.
+   SEO helper - builds a consistent Next.js Metadata object per page.
    Handles canonical URL, Open Graph and Twitter cards from a few inputs, so
    every page gets complete, correct social/SEO tags (the Webflow site was
-   missing canonical + og:image site-wide — fixed here).
+   missing canonical + og:image site-wide - fixed here).
    ============================================================================= */
 
 import type { Metadata } from "next";

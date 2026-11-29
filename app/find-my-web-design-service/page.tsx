@@ -1,6 +1,6 @@
 import "@/styles/vendor/pages/find-my-web-design-service.css";
 
-/* ===== PAGE: Find my web design service (/find-my-web-design-service) — port of find-my-web-design-service.html ===== */
+/* ===== PAGE: Find my web design service (/find-my-web-design-service) - port of find-my-web-design-service.html ===== */
 
 import { pageMetadata } from "@/lib/seo";
 

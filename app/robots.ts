@@ -1,5 +1,5 @@
 /* =============================================================================
-   robots.txt — mirrors the original (allow all + sitemap reference).
+   robots.txt - mirrors the original (allow all + sitemap reference).
    ============================================================================= */
 
 import type { MetadataRoute } from "next";

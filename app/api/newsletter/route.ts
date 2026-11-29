@@ -32,7 +32,7 @@ export async function POST(request: Request) {
           body: JSON.stringify({ email, consent: Boolean(consent), source: "jorvikweb.dev" }),
         });
       } catch {
-        /* ignore — the notification email below is the backstop */
+        /* ignore - the notification email below is the backstop */
       }
     }
 

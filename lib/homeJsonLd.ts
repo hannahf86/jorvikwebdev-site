@@ -1,5 +1,5 @@
 /* =============================================================================
-   Homepage JSON-LD — the rich ProfessionalService graph carried over verbatim
+   Homepage JSON-LD - the rich ProfessionalService graph carried over verbatim
    from the Webflow site (services + prices + reviews + rating). Only change vs
    the original: the page `url` is now absolute (was "/").
    ============================================================================= */

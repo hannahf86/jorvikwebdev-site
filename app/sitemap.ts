@@ -1,5 +1,5 @@
 /* =============================================================================
-   sitemap.xml — canonical, indexable URLs only (apex host). The /policies/*
+   sitemap.xml - canonical, indexable URLs only (apex host). The /policies/*
    pages are omitted: they canonicalize to their richer /legal/* equivalents.
    ============================================================================= */
 
