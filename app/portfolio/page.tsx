@@ -20,6 +20,11 @@ const GROUPS: PortfolioGroup[] = [
     blurb: "Sites built to tell a story and bring people through the door.",
     items: [
       {
+        src: "/images/portfolio-drowned-hare.webp",
+        alt: "The Drowned Hare pub and rooms landing page design",
+        caption: "The Drowned Hare, free house with rooms",
+      },
+      {
         src: "/images/portfolio-marginalia.webp",
         alt: "Marginalia bookshop and café landing page design",
         caption: "Marginalia, independent bookshop & café",
