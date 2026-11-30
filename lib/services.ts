@@ -1,0 +1,217 @@
+/* =============================================================================
+   Service packages - single source of truth for the per-package service pages
+   under /services/<slug>. Mirrors the pricing shown in the homepage Services
+   section (components/sections/home/Services.tsx); keep the two in step.
+   ============================================================================= */
+
+import type { IconKey } from "@/components/sections/services/ServiceIcon";
+
+export type ServiceFeature = { title: string; desc: string; icon: IconKey };
+
+export type ServicePackage = {
+  slug: string;
+  category: string;
+  /** Short accent line shown under the name in the hero. */
+  accent: string;
+  name: string;
+  /** One-line summary (hero sub + listing). */
+  intro: string;
+  /** e.g. "From £495", "£195", "Get in touch". */
+  price: string;
+  /** e.g. "Fixed price", "paid monthly". */
+  priceNote?: string;
+  popular?: boolean;
+  /** For tiered packages: what this builds on. */
+  inherits?: { name: string; slug: string };
+  features: ServiceFeature[];
+  metaTitle: string;
+  metaDescription: string;
+};
+
+export const SERVICE_PACKAGES: ServicePackage[] = [
+  /* ---------- Web Design ---------- */
+  {
+    slug: "fasttrack",
+    category: "Web Design",
+    accent: "live in a week",
+    name: "FastTrack",
+    intro: "Need a site live in a week? This is the one: a fast, focused launch with the essentials done properly.",
+    price: "From £495",
+    features: [
+      { title: "Up to 5 pages", desc: "Everything a small business needs to get online, laid out clearly.", icon: "pages" },
+      { title: "On-page & technical SEO", desc: "Built to be found, with the groundwork Google looks for in place from day one.", icon: "search" },
+      { title: "Image optimisation", desc: "Photos resized and converted to modern formats so pages load fast.", icon: "image" },
+      { title: "One contact form", desc: "A simple, reliable way for visitors to get in touch, straight to your inbox.", icon: "mail" },
+      { title: "Copywriting & content", desc: "You provide the words and images; I build the moment they land.", icon: "pencil" },
+    ],
+    metaTitle: "FastTrack Website (from £495) | Jorvik Web Dev",
+    metaDescription:
+      "Need a website live in a week? FastTrack is a fast, focused launch for small businesses: up to 5 pages, SEO groundwork and a contact form, from £495.",
+  },
+  {
+    slug: "brochure",
+    category: "Web Design",
+    accent: "working for you",
+    name: "Brochure",
+    intro: "For small businesses who want the site genuinely working for them: more room, a content system and the integrations you need.",
+    price: "From £795",
+    popular: true,
+    inherits: { name: "FastTrack", slug: "fasttrack" },
+    features: [
+      { title: "8 pages", desc: "More space to tell your story, show your work and explain your services.", icon: "pages" },
+      { title: "Easy content management", desc: "Update your blog, team and services yourself, no code required.", icon: "cms" },
+      { title: "Integrations", desc: "Connected to the tools you already use, like MailerLite and HubSpot.", icon: "plug" },
+    ],
+    metaTitle: "Brochure Website (from £795) | Jorvik Web Dev",
+    metaDescription:
+      "The Brochure package: an 8-page small business website with an easy content management system and integrations like MailerLite and HubSpot, from £795.",
+  },
+  {
+    slug: "custom",
+    category: "Web Design",
+    accent: "built around you",
+    name: "Custom",
+    intro: "Larger, bespoke projects, priced and scoped per build. Think web apps, e-commerce and custom integrations.",
+    price: "Get in touch",
+    features: [
+      { title: "Larger, bespoke sites", desc: "Designed and built around your business, with no template limits.", icon: "pages" },
+      { title: "Web apps", desc: "Custom tools and dashboards that do a real job for you or your customers.", icon: "code" },
+      { title: "E-commerce sites", desc: "Sell online with a shop that's easy to run and easy to buy from.", icon: "cart" },
+      { title: "Custom code & integrations", desc: "Connect to any system you need, with bespoke functionality on top.", icon: "plug" },
+    ],
+    metaTitle: "Custom Websites, Web Apps & E-commerce | Jorvik Web Dev",
+    metaDescription:
+      "Custom websites, web apps and e-commerce for small businesses, priced and scoped per project. Bespoke builds with custom code and integrations.",
+  },
+  /* ---------- User Experience ---------- */
+  {
+    slug: "ux-snapshot",
+    category: "User Experience",
+    accent: "a second opinion",
+    name: "UX Snapshot",
+    intro: "A friendly second opinion on your current site: what's working, what's getting in the way, and the fixes that matter most.",
+    price: "From £195",
+    features: [
+      { title: "Personalised report", desc: "A plain-English review of your site that you can actually action.", icon: "report" },
+      { title: "Clear, prioritised fixes", desc: "A short list of changes, in order of what will make the biggest difference.", icon: "list" },
+      { title: "Honest advice", desc: "Straight talk about your site, never a sales pitch.", icon: "heart" },
+    ],
+    metaTitle: "UX Snapshot Website Review (from £195) | Jorvik Web Dev",
+    metaDescription:
+      "A UX Snapshot is a friendly, plain-English review of your website with clear, prioritised fixes you can action yourself. From £195, no sales pitch.",
+  },
+  {
+    slug: "ux-deep-dive",
+    category: "User Experience",
+    accent: "real user answers",
+    name: "UX Deep Dive",
+    intro: "When you need real answers about your users: research, journeys and flows that show you exactly where people get stuck.",
+    price: "From £600",
+    features: [
+      { title: "Competitor & keyword analysis", desc: "See how you compare and what your customers are actually searching for.", icon: "search" },
+      { title: "User research & empathy maps", desc: "Understand who your visitors are and what they really need from you.", icon: "users" },
+      { title: "User flows & pain-point mapping", desc: "Trace the real journeys through your site and find where people drop off.", icon: "route" },
+      { title: "Personalised report", desc: "Everything written up with clear, prioritised next steps.", icon: "report" },
+      { title: "Advice only, no upsell", desc: "A proper piece of research, with no pressure to buy anything else.", icon: "heart" },
+    ],
+    metaTitle: "UX Deep Dive: User Research & Journeys (from £600) | Jorvik Web Dev",
+    metaDescription:
+      "The UX Deep Dive gives you real answers about your users: competitor analysis, user research, journeys and pain-point mapping, written up with next steps. From £600.",
+  },
+  /* ---------- SEO ---------- */
+  {
+    slug: "seo-repair",
+    category: "SEO",
+    accent: "found again",
+    name: "SEO Repair",
+    intro: "Find out why your site isn't ranking, then fix it. Honest, practical SEO work with no jargon and no ongoing tie-in.",
+    price: "From £345",
+    features: [
+      { title: "On & off-page SEO repaired", desc: "The technical and content issues holding your site back, sorted.", icon: "gear" },
+      { title: "Semantic headings & schema", desc: "Structured, well-marked-up pages that search engines understand.", icon: "code" },
+      { title: "Meta titles & descriptions", desc: "Tidied up so your pages read well in search results.", icon: "tag" },
+      { title: "Report with next steps", desc: "A clear summary of what was done and what to do next.", icon: "report" },
+      { title: "No selling, just fixes", desc: "Practical repairs, not a monthly retainer you don't need.", icon: "heart" },
+    ],
+    metaTitle: "SEO Repair for Small Business Websites (from £345) | Jorvik Web Dev",
+    metaDescription:
+      "SEO Repair finds out why your website isn't ranking and fixes it: on and off-page SEO, schema, meta tags and a clear report. From £345, no jargon.",
+  },
+  {
+    slug: "keyword-research",
+    category: "SEO",
+    accent: "the right words",
+    name: "Keyword Research",
+    intro: "Target exactly the people you want to reach, with a ready-to-use list of the words and phrases your customers actually search for.",
+    price: "£195",
+    priceNote: "Fixed price",
+    features: [
+      { title: "Keyword & long-tail list", desc: "The search terms your customers really use, including longer phrases.", icon: "search" },
+      { title: "Competitor analysis", desc: "See which terms your competitors rank for, and where the gaps are.", icon: "chart" },
+      { title: "Ready-to-use report", desc: "A personalised list you can put straight to work in your content.", icon: "report" },
+    ],
+    metaTitle: "Keyword Research for Small Businesses (£195) | Jorvik Web Dev",
+    metaDescription:
+      "Fixed-price keyword research for small businesses: a ready-to-use list of the keywords and long-tail phrases your customers search for, plus competitor analysis. £195.",
+  },
+  /* ---------- Maintenance ---------- */
+  {
+    slug: "watch",
+    category: "Maintenance",
+    accent: "peace of mind",
+    name: "Watch",
+    intro: "Keep your site safe and monitored without lifting a finger. No active changes, but priority access to me when you need it.",
+    price: "£25",
+    priceNote: "paid monthly",
+    features: [
+      { title: "Uptime monitoring", desc: "I keep an eye on your site so you know it's up and working.", icon: "chart" },
+      { title: "Peace of mind check-ins", desc: "Regular checks so small issues get caught before they become big ones.", icon: "shield" },
+      { title: "3 day response time", desc: "Need something? You've got a direct line, with a 3-day turnaround.", icon: "clock" },
+      { title: "Security monitoring & updates", desc: "Your site kept patched, secure and up to date behind the scenes.", icon: "shield" },
+    ],
+    metaTitle: "Watch Website Care Plan (£25/mo) | Jorvik Web Dev",
+    metaDescription:
+      "The Watch care plan keeps your website monitored, secure and up to date, with priority access to Jorvik Web Dev. £25 a month.",
+  },
+  {
+    slug: "maintain",
+    category: "Maintenance",
+    accent: "kept up to date",
+    name: "Maintain",
+    intro: "Small monthly updates, done for you: events, bookings, product changes and the little tweaks that keep a site current.",
+    price: "£55",
+    priceNote: "paid monthly",
+    popular: true,
+    inherits: { name: "Watch", slug: "watch" },
+    features: [
+      { title: "1 hour of updates a month", desc: "Content tweaks and small changes handled for you, every month.", icon: "refresh" },
+      { title: "Monthly summary", desc: "A short note each month of exactly what was done.", icon: "report" },
+    ],
+    metaTitle: "Maintain Website Care Plan (£55/mo) | Jorvik Web Dev",
+    metaDescription:
+      "The Maintain care plan includes everything in Watch plus an hour of website updates a month and a monthly summary. £55 a month, done for you.",
+  },
+  {
+    slug: "grow",
+    category: "Maintenance",
+    accent: "always improving",
+    name: "Grow",
+    intro: "Continuous, substantial updates and monitoring for a site that keeps moving forward, with strategy built in.",
+    price: "£95",
+    priceNote: "paid monthly",
+    inherits: { name: "Maintain", slug: "maintain" },
+    features: [
+      { title: "3 hours of updates", desc: "Plenty of time each month for real, substantial changes.", icon: "refresh" },
+      { title: "Priority response time", desc: "Your requests jump to the front of the queue.", icon: "bolt" },
+      { title: "Monthly performance report", desc: "See how your site is doing, in plain English.", icon: "chart" },
+      { title: "Quarterly strategy chat", desc: "A regular catch-up to plan what's next for your site.", icon: "chat" },
+    ],
+    metaTitle: "Grow Website Care Plan (£95/mo) | Jorvik Web Dev",
+    metaDescription:
+      "The Grow care plan includes everything in Maintain plus three hours of updates, priority response, a monthly performance report and a quarterly strategy chat. £95 a month.",
+  },
+];
+
+export function getPackage(slug: string): ServicePackage | undefined {
+  return SERVICE_PACKAGES.find((p) => p.slug === slug);
+}
