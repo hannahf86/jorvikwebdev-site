@@ -32,7 +32,7 @@ export function Services() {
                   <li className="price-li"><span className="tick-1">✓</span>One contact form</li>
                   <li className="price-li price-li-note">Copywriting &amp; content (you provide it, I build the moment it lands)</li>
                 </ul>
-                <a href="#contact" className="btn-outline-ink svc-website">Choose FastTrack</a>
+                <a href="#contact" className="btn-outline-ink svc-website">Choose FastTrack</a><a href="/services/fasttrack" className="price-detail-link">Full details →</a>
               </div>
               <div className="price-featured">
                 <div className="price-tag">Most popular</div>
@@ -45,7 +45,7 @@ export function Services() {
                   <li className="price-li"><span className="tick-1">✓</span>Easy content management system (blog, team, services etc)</li>
                   <li className="price-li"><span className="tick-1">✓</span>Integrations (MailerLite and HubSpot)</li>
                 </ul>
-                <a href="#contact" className="btn-card-primary svc-website">Choose Brochure</a>
+                <a href="#contact" className="btn-card-primary svc-website">Choose Brochure</a><a href="/services/brochure" className="price-detail-link">Full details →</a>
               </div>
               <div className="price-card">
                 <h3 className="price-name">Custom</h3>
@@ -57,7 +57,7 @@ export function Services() {
                   <li className="price-li"><span className="tick-1">✓</span>E-commerce sites</li>
                   <li className="price-li"><span className="tick-1">✓</span>Custom code and integrations</li>
                 </ul>
-                <a href="#contact" className="btn-outline-ink svc-website">Choose Custom</a>
+                <a href="#contact" className="btn-outline-ink svc-website">Choose Custom</a><a href="/services/custom" className="price-detail-link">Full details →</a>
               </div>
             </div>
           </div>
@@ -73,7 +73,7 @@ export function Services() {
                   <li className="price-li"><span className="tick-1">✓</span>Clear, prioritised fixes</li>
                   <li className="price-li"><span className="tick-1">✓</span>Honest advice, never a sales pitch</li>
                 </ul>
-                <a href="#contact" className="btn-outline-ink svc-ux">Choose UX Snapshot</a>
+                <a href="#contact" className="btn-outline-ink svc-ux">Choose UX Snapshot</a><a href="/services/ux-snapshot" className="price-detail-link">Full details →</a>
               </div>
               <div className="price-card">
                 <h3 className="price-name">UX Deep Dive</h3>
@@ -86,7 +86,7 @@ export function Services() {
                   <li className="price-li"><span className="tick-1">✓</span>Personalised report with next steps</li>
                   <li className="price-li"><span className="tick-1">✓</span>Advice only, no upsell</li>
                 </ul>
-                <a href="#contact" className="btn-outline-ink svc-ux">Choose UX Deep Dive</a>
+                <a href="#contact" className="btn-outline-ink svc-ux">Choose UX Deep Dive</a><a href="/services/ux-deep-dive" className="price-detail-link">Full details →</a>
               </div>
             </div>
           </div>
@@ -104,7 +104,7 @@ export function Services() {
                   <li className="price-li"><span className="tick-1">✓</span>Report with clear next steps</li>
                   <li className="price-li"><span className="tick-1">✓</span>No selling, just fixes</li>
                 </ul>
-                <a href="#contact" className="btn-outline-ink svc-seo">Choose SEO Repair</a>
+                <a href="#contact" className="btn-outline-ink svc-seo">Choose SEO Repair</a><a href="/services/seo-repair" className="price-detail-link">Full details →</a>
               </div>
               <div className="price-card">
                 <h3 className="price-name">Keyword Research</h3>
@@ -116,7 +116,7 @@ export function Services() {
                   <li className="price-li"><span className="tick-1">✓</span>Competitor analysis</li>
                   <li className="price-li"><span className="tick-1">✓</span>Personalised, ready-to-use report</li>
                 </ul>
-                <a href="#contact" className="btn-outline-ink svc-seo">Choose Keyword Research</a>
+                <a href="#contact" className="btn-outline-ink svc-seo">Choose Keyword Research</a><a href="/services/keyword-research" className="price-detail-link">Full details →</a>
               </div>
             </div>
           </div>
@@ -134,7 +134,7 @@ export function Services() {
                   <li className="price-li"><span className="tick-1">✓</span>3 day response time</li>
                   <li className="price-li"><span className="tick-1">✓</span>Security monitoring and updates</li>
                 </ul>
-                <a href="#contact" className="btn-outline-ink svc-website">Choose Watch</a>
+                <a href="#contact" className="btn-outline-ink svc-website">Choose Watch</a><a href="/services/watch" className="price-detail-link">Full details →</a>
               </div>
               <div className="price-featured">
                 <div className="price-tag">Most popular</div>
@@ -147,7 +147,7 @@ export function Services() {
                   <li className="price-li"><span className="tick-1">✓</span>1 hour of updates per month</li>
                   <li className="price-li"><span className="tick-1">✓</span>Monthly summary of work complete</li>
                 </ul>
-                <a href="#contact" className="btn-card-primary svc-website">Choose Maintain</a>
+                <a href="#contact" className="btn-card-primary svc-website">Choose Maintain</a><a href="/services/maintain" className="price-detail-link">Full details →</a>
               </div>
               <div className="price-card">
                 <h3 className="price-name">Grow</h3>
@@ -161,7 +161,7 @@ export function Services() {
                   <li className="price-li"><span className="tick-1">✓</span>Monthly performance report</li>
                   <li className="price-li"><span className="tick-1">✓</span>Quarterly strategy chat</li>
                 </ul>
-                <a href="#contact" className="btn-outline-ink svc-website">Choose Grow</a>
+                <a href="#contact" className="btn-outline-ink svc-website">Choose Grow</a><a href="/services/grow" className="price-detail-link">Full details →</a>
               </div>
             </div>
             <a href="#contact" className="btn-card-primary svc-maint">Get covered →</a>

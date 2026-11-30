@@ -674,3 +674,60 @@ summary:focus-visible {
 .post-list li::marker {
   color: var(--color-orange, #f7931e);
 }
+
+/* ---- Service package pages (/services/<slug>) ---- */
+/* Hero price + badges, shown on the dark tt-hero. */
+.svc-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+  margin-top: 1.75rem;
+}
+.svc-price {
+  color: var(--color-orange, #f7931e);
+  font-weight: 800;
+  font-size: 2.25rem;
+  line-height: 1;
+}
+.svc-price-note {
+  color: #ffffffb3;
+  font-weight: 600;
+  font-size: 1rem;
+}
+.svc-popular {
+  color: #0c0702;
+  background-color: #a7d7a7;
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.tt-hero .hero-actions {
+  margin-top: 2rem;
+}
+/* Responsive feature-card grid: adapts from 2 to 5 cards cleanly. */
+.svc-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.625rem;
+  margin-top: 3.75rem;
+}
+.svc-feature-grid .mini-icon-service-div {
+  flex: none;
+}
+/* "Full details ->" link under each homepage pricing card's Choose button. */
+.price-detail-link {
+  display: block;
+  margin-top: 0.85rem;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-orange, #f7931e);
+  text-decoration: none;
+}
+.price-detail-link:hover {
+  text-decoration: underline;
+}
