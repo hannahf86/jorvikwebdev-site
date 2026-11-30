@@ -579,8 +579,17 @@ summary:focus-visible {
 
 /* Remove the green glow (box-shadow) under the primary buttons */
 .btn-primary,
-.btn-card-primary {
+.btn-card-primary,
+.tt-cta-btn {
   box-shadow: none;
+}
+
+/* Spotted background on the CTA bands, matching the heroes. */
+.tt-cta {
+  background-image: url("/images/JWD---Bg-dots-01.webp");
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 /* About heading: first two lines (name + role) a touch larger than the rest.
@@ -717,4 +726,14 @@ summary:focus-visible {
 }
 .svc-feature-grid .mini-icon-service-div {
   flex: none;
+}
+/* Clickable package names on the homepage pricing cards: look like the heading,
+   underline on hover/focus. */
+.price-name-link {
+  color: inherit;
+  text-decoration: none;
+}
+.price-name-link:hover,
+.price-name-link:focus-visible {
+  text-decoration: underline;
 }
