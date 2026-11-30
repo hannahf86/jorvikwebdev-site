@@ -29,6 +29,11 @@ export function ContactModal() {
     function onDocClick(e: MouseEvent) {
       const btn = (e.target as HTMLElement).closest(".btn-card-primary");
       if (!btn) return;
+      // Pricing-card "Choose X" buttons now link to their service page; let those
+      // navigate instead of opening the modal.
+      if (btn instanceof HTMLAnchorElement && btn.getAttribute("href")?.startsWith("/services/")) {
+        return;
+      }
       e.preventDefault();
       const panel = btn.closest('[class*="panel-"]');
       let sv = panel ? SERVICES.find((k) => panel.classList.contains("panel-" + k)) : undefined;
