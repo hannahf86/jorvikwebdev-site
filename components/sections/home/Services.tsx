@@ -22,7 +22,7 @@ export function Services() {
             </div>
             <div className="price-grid-3">
               <div className="price-card">
-                <h3 className="price-name">FastTrack</h3>
+                <h3 className="price-name"><a href="/services/fasttrack" className="price-name-link">FastTrack</a></h3>
                 <p className="price-blurb">Need a site live in a week? This is the one.</p>
                 <div className="price-row"><span className="price-from">From</span><span className="price-value">£495</span></div>
                 <ul role="list" className="price-list">
@@ -36,7 +36,7 @@ export function Services() {
               </div>
               <div className="price-featured">
                 <div className="price-tag">Most popular</div>
-                <h3 className="price-name-g">Brochure</h3>
+                <h3 className="price-name-g"><a href="/services/brochure" className="price-name-link">Brochure</a></h3>
                 <p className="price-blurb">For small businesses who want the site working for them.</p>
                 <div className="price-row"><span className="price-from">From</span><span className="price-value">£795</span></div>
                 <ul role="list" className="price-list">
@@ -48,7 +48,7 @@ export function Services() {
                 <a href="/services/brochure" className="btn-card-primary svc-website">Choose Brochure</a>
               </div>
               <div className="price-card">
-                <h3 className="price-name">Custom</h3>
+                <h3 className="price-name"><a href="/services/custom" className="price-name-link">Custom</a></h3>
                 <p className="price-blurb">This could include web apps and e-commerce, priced and scoped per project</p>
                 <div className="price-row"><span className="price-cta">Get in touch</span></div>
                 <ul role="list" className="price-list">
@@ -65,7 +65,7 @@ export function Services() {
             <p className="panel-strap">Understand what your visitors really do, and make it easier for them to say yes.</p>
             <div className="price-grid-2">
               <div className="price-card">
-                <h3 className="price-name">UX Snapshot</h3>
+                <h3 className="price-name"><a href="/services/ux-snapshot" className="price-name-link">UX Snapshot</a></h3>
                 <p className="price-blurb">A friendly second opinion on your current site.</p>
                 <div className="price-row"><span className="price-from">From</span><span className="price-value">£195</span></div>
                 <ul role="list" className="price-list">
@@ -76,7 +76,7 @@ export function Services() {
                 <a href="/services/ux-snapshot" className="btn-outline-ink svc-ux">Choose UX Snapshot</a>
               </div>
               <div className="price-card">
-                <h3 className="price-name">UX Deep Dive</h3>
+                <h3 className="price-name"><a href="/services/ux-deep-dive" className="price-name-link">UX Deep Dive</a></h3>
                 <p className="price-blurb">When you need real answers about your users.</p>
                 <div className="price-row"><span className="price-from">From</span><span className="price-value">£600</span></div>
                 <ul role="list" className="price-list">
@@ -94,7 +94,7 @@ export function Services() {
             <p className="panel-strap">Get found by the people already looking for you, with honest fixes, not jargon.</p>
             <div className="price-grid-2">
               <div className="price-card">
-                <h3 className="price-name">SEO Repair</h3>
+                <h3 className="price-name"><a href="/services/seo-repair" className="price-name-link">SEO Repair</a></h3>
                 <p className="price-blurb">Find out why it&#x27;s not ranking, then fix it.</p>
                 <div className="price-row"><span className="price-from">From</span><span className="price-value">£345</span></div>
                 <ul role="list" className="price-list">
@@ -107,7 +107,7 @@ export function Services() {
                 <a href="/services/seo-repair" className="btn-outline-ink svc-seo">Choose SEO Repair</a>
               </div>
               <div className="price-card">
-                <h3 className="price-name">Keyword Research</h3>
+                <h3 className="price-name"><a href="/services/keyword-research" className="price-name-link">Keyword Research</a></h3>
                 <p className="price-blurb">Target exactly the people you want to reach.</p>
                 <div className="price-row"><span className="price-value">£195</span></div>
                 <p className="price-note">Fixed price</p>
@@ -124,7 +124,7 @@ export function Services() {
             <p className="panel-strap">Need to keep your website active but don&#x27;t have time to do it yourself? I can do that for you!</p>
             <div className="price-grid-3">
               <div className="price-card">
-                <h3 className="price-name">Watch</h3>
+                <h3 className="price-name"><a href="/services/watch" className="price-name-link">Watch</a></h3>
                 <p className="price-blurb">No active work done on the site but access to JWD for priority work.</p>
                 <div className="price-row"><span className="price-value">£25</span></div>
                 <p className="price-note">paid monthly</p>
@@ -138,7 +138,7 @@ export function Services() {
               </div>
               <div className="price-featured">
                 <div className="price-tag">Most popular</div>
-                <h3 className="price-name-g">Maintain</h3>
+                <h3 className="price-name-g"><a href="/services/maintain" className="price-name-link">Maintain</a></h3>
                 <p className="price-blurb">Small monthly updates (events and bookings, product updates etc).</p>
                 <div className="price-row"><span className="price-value">£55</span></div>
                 <p className="price-note">paid monthly</p>
@@ -150,7 +150,7 @@ export function Services() {
                 <a href="/services/maintain" className="btn-card-primary svc-website">Choose Maintain</a>
               </div>
               <div className="price-card">
-                <h3 className="price-name">Grow</h3>
+                <h3 className="price-name"><a href="/services/grow" className="price-name-link">Grow</a></h3>
                 <p className="price-blurb">Continous and substantial website updates and monitoring.</p>
                 <div className="price-row"><span className="price-value">£95</span></div>
                 <p className="price-note">paid monthly</p>
