@@ -718,16 +718,3 @@ summary:focus-visible {
 .svc-feature-grid .mini-icon-service-div {
   flex: none;
 }
-/* "Full details ->" link under each homepage pricing card's Choose button. */
-.price-detail-link {
-  display: block;
-  margin-top: 0.85rem;
-  text-align: center;
-  font-size: 0.95rem;
-  font-weight: 700;
-  color: var(--color-orange, #f7931e);
-  text-decoration: none;
-}
-.price-detail-link:hover {
-  text-decoration: underline;
-}
