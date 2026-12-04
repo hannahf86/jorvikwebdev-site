@@ -584,6 +584,20 @@ summary:focus-visible {
   box-shadow: none;
 }
 
+/* Accessibility: the apple green (#4ca244) fails WCAG contrast with white text
+   on buttons (3.2:1) and as small/green text on the light section tint. Use the
+   palette's darker apple (#3c8136) there, which passes AA (4.79:1 on white,
+   4.3:1 on the light-green band). Green on the dark hero/CTA keeps #4ca244 as
+   large text, so .hw-green and .tt-cta-hl are left alone. */
+.btn-primary,
+.btn-card-primary,
+.tt-cta-btn {
+  background-color: #3c8136;
+}
+.tt-hl-g {
+  color: #3c8136;
+}
+
 /* Spotted background on the CTA bands, matching the heroes. */
 .tt-cta {
   background-image: url("/images/JWD---Bg-dots-01.webp");

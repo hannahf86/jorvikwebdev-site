@@ -44,7 +44,7 @@ export function NewsletterForm() {
 
   return (
     <div className="newsletter-form-wrap">
-      <h4 className="heading-style-h4">Tips, Tricks &amp; Offers</h4>
+      <h3 className="heading-style-h4">Tips, Tricks &amp; Offers</h3>
       <p>Join our newsletter for the latest advice and offers on building and maintaining your website as a small business owner.</p>
 
       {status === "success" ? (
