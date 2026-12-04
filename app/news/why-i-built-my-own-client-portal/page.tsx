@@ -15,7 +15,7 @@ export const metadata = pageMetadata({
   description:
     "Why I built the JWD Client Portal: one calm place for every project, designed around how my brain actually works, and what it means for you as a client.",
   path: "/news/why-i-built-my-own-client-portal",
-  ogImage: "/images/client-portal-cover.png",
+  ogImage: "/images/client-portal-cover.webp",
 });
 
 const BOOK_A_CALL_HREF = "https://calendly.com/hannah-jwd/30min";
@@ -41,7 +41,7 @@ export default function ClientPortalPostPage() {
           </p>
           <div className="tt-hero-visual">
             <img
-              src="/images/client-portal-cover.png"
+              src="/images/client-portal-cover.webp"
               alt="A montage of the JWD Client Portal screens"
               className="tt-computer"
             />

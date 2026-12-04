@@ -35,10 +35,10 @@ export default function AppVsWebsitePage() {
           </p>
           <div className="tt-hero-visual">
             <img
-              src="/images/JWD---Computer.png"
+              src="/images/JWD---Computer.webp"
               alt="Illustration representing the choice between an app and a website for a small business"
               sizes="(max-width: 2000px) 100vw, 2000px"
-              srcSet="/images/JWD---Computer-p-500.png 500w, /images/JWD---Computer-p-800.png 800w, /images/JWD---Computer-p-1080.png 1080w, /images/JWD---Computer-p-1600.png 1600w, /images/JWD---Computer.png 2000w"
+              srcSet="/images/JWD---Computer-p-500.webp 500w, /images/JWD---Computer-p-800.webp 800w, /images/JWD---Computer-p-1080.webp 1080w, /images/JWD---Computer-p-1600.webp 1600w, /images/JWD---Computer.webp 2000w"
               className="tt-computer"
             />
           </div>
