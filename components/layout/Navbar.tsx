@@ -81,7 +81,7 @@ export function Navbar() {
         {/* --- Logo --- */}
         <div id="home" className="div-block-13">
           <Link href="/" aria-label="Jorvik Web Dev home" className="nav-logo-mark">
-            <img loading="lazy" src="/images/Logo-white-bg.png" alt="" className="image-12" />
+            <img loading="lazy" src="/images/Logo-white-bg.png" alt="" width={385} height={385} className="image-12" />
           </Link>
           <Link href="/" aria-current="page" className="nav-logo w--current">
             JORVIK <span className="nav-logo-accent">WEB.DEV</span>

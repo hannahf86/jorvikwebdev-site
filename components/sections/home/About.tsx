@@ -5,7 +5,7 @@ export function About() {
     <section id="about" className="sec-about">
       <div className="about-grid">
         <div className="about-visual"><img alt="" className="asset-tri-about" />
-          <div className="sticker-about"><img src="/images/hannah-portrait.jpg" alt="Illustrated portrait of Hannah at her desk" className="about-img" />
+          <div className="sticker-about"><img src="/images/hannah-portrait.jpg" alt="Illustrated portrait of Hannah at her desk" width={400} height={400} className="about-img" />
             <div className="sticker-caption"><span className="sticker-name">Hannah</span><br />Founder · Designer · Developer · Coffee drinker</div>
           </div>
         </div>

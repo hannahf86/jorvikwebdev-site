@@ -598,6 +598,16 @@ summary:focus-visible {
   color: #3c8136;
 }
 
+/* These images carry width/height attributes (to reserve space and avoid
+   layout shift). The vendor CSS sets a width but no height, so the height
+   attribute would act as a fixed pixel height and distort them. Force height
+   to track the aspect ratio. */
+.reel-img,
+.image-12,
+.about-img {
+  height: auto;
+}
+
 /* Spotted background on the CTA bands, matching the heroes. */
 .tt-cta {
   background-image: url("/images/JWD---Bg-dots-01.webp");
