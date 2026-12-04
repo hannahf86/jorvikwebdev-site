@@ -26,7 +26,7 @@ export default function ResourcesPage() {
             <div className="res-trust-item"><span className="res-trust-dot"></span>No sign-up required</div>
             <div className="res-trust-item"><span className="res-trust-dot"></span>Because I like to help</div>
           </div>
-          <div id="w-node-_9e5c8604-e514-c9e3-5acf-7a40b0434fb8-b17a5a36" className="res-hero-visual"><img src="/images/JWD---Computer.png" alt="JWD checklist clipboard illustration" sizes="(max-width: 2000px) 100vw, 2000px" srcSet="/images/JWD---Computer-p-500.png 500w, /images/JWD---Computer-p-800.png 800w, /images/JWD---Computer-p-1080.png 1080w, /images/JWD---Computer-p-1600.png 1600w, /images/JWD---Computer.png 2000w" className="res-clipboard" /></div>
+          <div id="w-node-_9e5c8604-e514-c9e3-5acf-7a40b0434fb8-b17a5a36" className="res-hero-visual"><img src="/images/JWD---Computer.webp" alt="JWD checklist clipboard illustration" sizes="(max-width: 2000px) 100vw, 2000px" srcSet="/images/JWD---Computer-p-500.webp 500w, /images/JWD---Computer-p-800.webp 800w, /images/JWD---Computer-p-1080.webp 1080w, /images/JWD---Computer-p-1600.webp 1600w, /images/JWD---Computer.webp 2000w" className="res-clipboard" /></div>
         </div>
       </section>
       <section className="res-sec">
@@ -93,7 +93,7 @@ export default function ResourcesPage() {
                 <h2 className="tt-coming-title">Watch it if reading<br />isn&#x27;t your thing</h2>
                 <p className="tt-coming-p">Same advice, less scrolling. Hannah covers web design, SEO, and growing a small business online, with the same zero-nonsense energy you&#x27;d expect from someone who bills by the hour and doesn&#x27;t like wasting yours.</p>
                 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@jorvikwebdev" className="tt-coming-yt">▶ Watch on YouTube</a>
-              </div><img src="/images/Steps-into-Digital-17-1024x576.png" loading="lazy" sizes="(max-width: 1024px) 100vw, 1024px" srcSet="/images/Steps-into-Digital-17-1024x576-p-500.png 500w, /images/Steps-into-Digital-17-1024x576-p-800.png 800w, /images/Steps-into-Digital-17-1024x576.png 1024w" alt="Image of Hannah Feehan delivering a webinar on web design for York Growth HUb" />
+              </div><img src="/images/Steps-into-Digital-17-1024x576.webp" loading="lazy" sizes="(max-width: 1024px) 100vw, 1024px" srcSet="/images/Steps-into-Digital-17-1024x576-p-500.webp 500w, /images/Steps-into-Digital-17-1024x576-p-800.webp 800w, /images/Steps-into-Digital-17-1024x576.webp 1024w" alt="Image of Hannah Feehan delivering a webinar on web design for York Growth HUb" />
             </div>
           </div>
         </div>

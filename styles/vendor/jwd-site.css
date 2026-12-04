@@ -2594,7 +2594,7 @@ figcaption {
 
 .spark-hold-card-links {
   grid-column-gap: 2rem;
-  background-image: url('/images/JWD---Computer.png');
+  background-image: url('/images/JWD---Computer.webp');
   background-position: 0 0;
   background-size: auto;
   flex-flow: column;
@@ -5138,7 +5138,7 @@ figcaption {
   margin-top: var(--_typography---font-sizes--body-lg);
   margin-bottom: var(--_typography---font-sizes--body-lg);
   color: #fff;
-  background-image: url('/images/JWD---Computer.png');
+  background-image: url('/images/JWD---Computer.webp');
   background-position: 50%;
   background-repeat: no-repeat;
   background-size: contain;

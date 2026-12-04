@@ -42,7 +42,7 @@ export const NEWS_POSTS: NewsPost[] = [
     date: "Mon 28th Sep '26",
     dateISO: "2026-09-28",
     category: "Behind the scenes",
-    img: { src: "/images/mirian-cover.png" },
+    img: { src: "/images/mirian-cover.webp" },
   },
   {
     title: "Why I Built My Own Client Portal",
@@ -52,7 +52,7 @@ export const NEWS_POSTS: NewsPost[] = [
     date: "Sat 12th Sep '26",
     dateISO: "2026-09-12",
     category: "Behind the scenes",
-    img: { src: "/images/client-portal-cover.png" },
+    img: { src: "/images/client-portal-cover.webp" },
   },
   {
     title: "Webflow's Editor is Changing",

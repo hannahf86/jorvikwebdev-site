@@ -54,7 +54,7 @@ export default function TipsTricksPage() {
               </div>
             </div>
             <div className="tt-blog-card">
-              <div className="tt-blog-thumb"><img src="/images/JWD---Computer.png" loading="lazy" sizes="(max-width: 2000px) 100vw, 2000px" srcSet="/images/JWD---Computer-p-500.png 500w, /images/JWD---Computer-p-800.png 800w, /images/JWD---Computer-p-1080.png 1080w, /images/JWD---Computer-p-1600.png 1600w, /images/JWD---Computer.png 2000w" alt="" className="image-16" /></div>
+              <div className="tt-blog-thumb"><img src="/images/JWD---Computer.webp" loading="lazy" sizes="(max-width: 2000px) 100vw, 2000px" srcSet="/images/JWD---Computer-p-500.webp 500w, /images/JWD---Computer-p-800.webp 800w, /images/JWD---Computer-p-1080.webp 1080w, /images/JWD---Computer-p-1600.webp 1600w, /images/JWD---Computer.webp 2000w" alt="" className="image-16" /></div>
               <div className="tt-blog-body">
                 <div className="tt-blog-meta">UX</div>
                 <h3 className="tt-blog-title">Your website on a phone: the thumb test</h3>
@@ -63,7 +63,7 @@ export default function TipsTricksPage() {
               </div>
             </div>
             <div className="tt-blog-card">
-              <div className="tt-blog-thumb"><img src="/images/news-web-design.png" loading="lazy" sizes="(max-width: 2048px) 100vw, 2048px" srcSet="/images/news-web-design-p-500.png 500w, /images/news-web-design-p-800.png 800w, /images/news-web-design-p-1080.png 1080w, /images/news-web-design-p-1600.png 1600w, /images/news-web-design-p-2000.png 2000w, /images/news-web-design.png 2048w" alt="" className="image-16" /></div>
+              <div className="tt-blog-thumb"><img src="/images/news-web-design.webp" loading="lazy" sizes="(max-width: 2048px) 100vw, 2048px" srcSet="/images/news-web-design-p-500.webp 500w, /images/news-web-design-p-800.webp 800w, /images/news-web-design-p-1080.webp 1080w, /images/news-web-design-p-1600.webp 1600w, /images/news-web-design-p-2000.webp 2000w, /images/news-web-design.webp 2048w" alt="" className="image-16" /></div>
               <div className="tt-blog-body">
                 <div className="tt-blog-meta">Business</div>
                 <h3 className="tt-blog-title">Why nobody finishes your contact form</h3>
@@ -101,7 +101,7 @@ export default function TipsTricksPage() {
                 <h2 className="tt-coming-title">Watch it if reading<br />isn&#x27;t your thing</h2>
                 <p className="tt-coming-p">Same advice, less scrolling. Hannah covers web design, SEO, and growing a small business online, with the same zero-nonsense energy you&#x27;d expect from someone who bills by the hour and doesn&#x27;t like wasting yours.</p>
                 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@jorvikwebdev" className="tt-coming-yt">▶ Watch on YouTube</a>
-              </div><img src="/images/Steps-into-Digital-17-1024x576.png" loading="lazy" sizes="(max-width: 1024px) 100vw, 1024px" srcSet="/images/Steps-into-Digital-17-1024x576-p-500.png 500w, /images/Steps-into-Digital-17-1024x576-p-800.png 800w, /images/Steps-into-Digital-17-1024x576.png 1024w" alt="Image of Hannah Feehan delivering a webinar on web design for York Growth HUb" />
+              </div><img src="/images/Steps-into-Digital-17-1024x576.webp" loading="lazy" sizes="(max-width: 1024px) 100vw, 1024px" srcSet="/images/Steps-into-Digital-17-1024x576-p-500.webp 500w, /images/Steps-into-Digital-17-1024x576-p-800.webp 800w, /images/Steps-into-Digital-17-1024x576.webp 1024w" alt="Image of Hannah Feehan delivering a webinar on web design for York Growth HUb" />
             </div>
           </div>
         </div>

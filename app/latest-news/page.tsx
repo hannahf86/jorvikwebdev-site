@@ -24,7 +24,7 @@ export default function LatestNewsPage() {
           <div id="w-node-d6233641-cea8-3d85-f5a7-b1b8540deb9a-a2cd874e" className="tt-eyebrow">Latest News</div>
           <h1 id="w-node-d6233641-cea8-3d85-f5a7-b1b8540deba1-a2cd874e" className="tt-hero-title"><span className="tt-hw tt-hw-w">What have</span><span className="tt-hw tt-hw-g">I Been</span><span className="tt-hw tt-hw-t">Doing In</span><span className="text-span-65">North Yorkshire</span></h1>
           <p id="w-node-d6233641-cea8-3d85-f5a7-b1b8540deba3-a2cd874e" className="tt-hero-sub">Read about my latest shenanigans in York and North Yorkshire. I train small business owners as part of larger training days and on an individual basis</p>
-          <div id="w-node-_1e16198f-97ec-a0dc-1253-5f45b64037cb-a2cd874e" className="tt-hero-visual"><img src="/images/news-web-design.png" alt="JWD illustrated computer" sizes="(max-width: 2048px) 100vw, 2048px" srcSet="/images/news-web-design-p-500.png 500w, /images/news-web-design-p-800.png 800w, /images/news-web-design-p-1080.png 1080w, /images/news-web-design-p-1600.png 1600w, /images/news-web-design-p-2000.png 2000w, /images/news-web-design.png 2048w" className="tt-computer" /></div>
+          <div id="w-node-_1e16198f-97ec-a0dc-1253-5f45b64037cb-a2cd874e" className="tt-hero-visual"><img src="/images/news-web-design.webp" alt="JWD illustrated computer" sizes="(max-width: 2048px) 100vw, 2048px" srcSet="/images/news-web-design-p-500.webp 500w, /images/news-web-design-p-800.webp 800w, /images/news-web-design-p-1080.webp 1080w, /images/news-web-design-p-1600.webp 1600w, /images/news-web-design-p-2000.webp 2000w, /images/news-web-design.webp 2048w" className="tt-computer" /></div>
         </div>
       </section>
       <section className="section-2">
@@ -42,7 +42,7 @@ export default function LatestNewsPage() {
                 <h2 className="tt-coming-title">Watch it if reading<br />isn&#x27;t your thing</h2>
                 <p className="tt-coming-p">Same advice, less scrolling. Hannah covers web design, SEO, and growing a small business online, with the same zero-nonsense energy you&#x27;d expect from someone who bills by the hour and doesn&#x27;t like wasting yours.</p>
                 <a target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/@jorvikwebdev" className="tt-coming-yt">▶ Watch on YouTube</a>
-              </div><img src="/images/Steps-into-Digital-17-1024x576.png" loading="lazy" sizes="(max-width: 1024px) 100vw, 1024px" srcSet="/images/Steps-into-Digital-17-1024x576-p-500.png 500w, /images/Steps-into-Digital-17-1024x576-p-800.png 800w, /images/Steps-into-Digital-17-1024x576.png 1024w" alt="Image of Hannah Feehan delivering a webinar on web design for York Growth HUb" />
+              </div><img src="/images/Steps-into-Digital-17-1024x576.webp" loading="lazy" sizes="(max-width: 1024px) 100vw, 1024px" srcSet="/images/Steps-into-Digital-17-1024x576-p-500.webp 500w, /images/Steps-into-Digital-17-1024x576-p-800.webp 800w, /images/Steps-into-Digital-17-1024x576.webp 1024w" alt="Image of Hannah Feehan delivering a webinar on web design for York Growth HUb" />
             </div>
           </div>
         </div>

@@ -18,7 +18,7 @@ export const metadata = pageMetadata({
   description:
     "Why I built Mirian, a calm, shame-free debt tracker for neurodivergent people, and what that thinking means for your website.",
   path: "/news/mirian-building-a-debt-tracker-for-the-worst-day",
-  ogImage: "/images/mirian-cover.png",
+  ogImage: "/images/mirian-cover.webp",
 });
 
 const MIRIAN_BETA_URL = "https://www.mirian-debt-tracker.app/";
@@ -43,7 +43,7 @@ export default function MirianPostPage() {
           </p>
           <div className="tt-hero-visual">
             <img
-              src="/images/mirian-cover.png"
+              src="/images/mirian-cover.webp"
               alt="A montage of the Mirian debt tracker app screens"
               className="tt-computer"
             />
