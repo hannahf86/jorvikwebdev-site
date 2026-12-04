@@ -103,11 +103,12 @@ export function ContactModal() {
           <h2>Let&apos;s talk about your website</h2>
           <div className="w-form">
             <form onSubmit={handleSubmit}>
-              <input className="form-input w-input" maxLength={256} name="name" placeholder="Your name" type="text" required />
-              <input className="form-input w-input" maxLength={256} name="email" placeholder="Your email" type="email" required />
+              <input className="form-input w-input" maxLength={256} name="name" placeholder="Your name" type="text" aria-label="Your name" required />
+              <input className="form-input w-input" maxLength={256} name="email" placeholder="Your email" type="email" aria-label="Your email" required />
               <select
                 name="service"
                 className="w-select modal-service-select"
+                aria-label="What can I help with?"
                 value={service}
                 onChange={(e) => setService(e.target.value)}
               >
@@ -119,7 +120,7 @@ export function ContactModal() {
                 <option value="training">Training</option>
                 <option value="maintenance">Maintenance</option>
               </select>
-              <textarea placeholder="Tell us a bit about your project..." maxLength={5000} name="message" className="form-textarea w-input" />
+              <textarea placeholder="Tell us a bit about your project..." maxLength={5000} name="message" className="form-textarea w-input" aria-label="Tell us a bit about your project" />
 
               {/* Honeypot */}
               <input type="text" name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
