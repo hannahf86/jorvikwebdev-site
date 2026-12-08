@@ -604,7 +604,10 @@ summary:focus-visible {
    to track the aspect ratio. */
 .reel-img,
 .image-12,
-.about-img {
+.about-img,
+.edge-tri-l,
+.edge-tri-r,
+.mini-icon-service-div img {
   height: auto;
 }
 
