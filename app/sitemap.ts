@@ -14,6 +14,8 @@ const PATHS = [
   "/ecommerce",
   "/automation",
   "/portfolio",
+  "/work/mirian",
+  "/work/jwd-portal",
   "/resources",
   "/tips-tricks",
   "/services/fasttrack",
