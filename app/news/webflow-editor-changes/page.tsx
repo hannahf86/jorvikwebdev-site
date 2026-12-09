@@ -8,6 +8,8 @@
 import "@/styles/vendor/pages/news__webflow-editor-changes.css";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/jsonLd";
 import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 
 export const metadata = pageMetadata({
@@ -25,6 +27,13 @@ const BOOK_A_CALL_HREF = "https://calendly.com/hannah-jwd/30min";
 export default function WebflowEditorChangesPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Latest News", path: "/latest-news" },
+          { name: "Webflow's Editor is Changing", path: "/news/webflow-editor-changes" },
+        ])}
+      />
       <section className="tt-hero">
         <div className="tt-wrap">
           <div id="w-node-f5e4af8a-15f2-8948-82c0-fbf709dec889-948aa495" className="tt-eyebrow">News</div>

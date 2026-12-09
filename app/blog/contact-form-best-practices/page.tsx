@@ -7,6 +7,8 @@
 
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/jsonLd";
 import { TipsOutro } from "@/components/sections/tips/TipsOutro";
 
 const CALENDLY = "https://calendly.com/hannah-jwd/30min";
@@ -21,6 +23,13 @@ export const metadata = pageMetadata({
 export default function ContactFormBestPracticesPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Tips & Tricks", path: "/tips-tricks" },
+          { name: "Why nobody finishes your contact form", path: "/blog/contact-form-best-practices" },
+        ])}
+      />
       <section className="tt-hero">
         <div className="tt-wrap">
           <div className="tt-eyebrow">Tips &amp; Tricks · Business</div>
