@@ -9,7 +9,7 @@ export const SITE = {
   url: "https://jorvikweb.dev",
   defaultTitle: "Web Design for Small Businesses | Jorvik Web Dev",
   defaultDescription:
-    "York-based web design studio building fast, eco-friendly Webflow websites for small businesses. Training included. No jargon, no surprise invoices.",
+    "York-based UX engineer building websites, web apps and bespoke software for UK small businesses. Shopify, Wix, Webflow and custom builds. No jargon, no surprises.",
   /** Public-facing email (standardised to .dev - the old site had a stray .co.uk in some JSON-LD). */
   email: "hello@jorvikweb.dev",
   /** Where contact-form submissions are emailed. */
