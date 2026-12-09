@@ -5,8 +5,8 @@
 
 export const SITE = {
   name: "Jorvik Web Dev",
-  /** Canonical host - apex (www 301-redirects to apex on the live site). */
-  url: "https://jorvikweb.dev",
+  /** Canonical host - www (the apex 308-redirects to www on the live site). */
+  url: "https://www.jorvikweb.dev",
   defaultTitle: "Web Design & Digital Solutions in York | Jorvik Web Dev",
   defaultDescription:
     "York-based UX engineer building websites, web apps and bespoke software for UK small businesses. Shopify, Wix, Webflow and custom builds. No jargon, no surprises.",
@@ -18,6 +18,8 @@ export const SITE = {
   ogImage: "/images/JWD-Nav-Cover-1.png",
   calendly: "https://calendly.com/hannah-jwd/30min",
   developerPortfolio: "https://hfdesign.co.uk",
+  /** Google Business Profile (used in schema sameAs + footer). */
+  googleBusinessProfile: "https://maps.app.goo.gl/AFr8HPGZP2DKhbMt8",
 } as const;
 
 /** Primary mega-menu links (was absolute https://jorvikweb.dev/#… on Webflow -
@@ -50,6 +52,7 @@ export const FOOTER_LINKS_MAIN = [
   { label: "App Development", href: "/app-development" },
   { label: "Automation", href: "/automation" },
   { label: "Reviews", href: "/#reviews" },
+  { label: "Find me on Google", href: SITE.googleBusinessProfile, external: true },
   { label: "Developer portfolio", href: SITE.developerPortfolio, external: true },
 ] as const;
 

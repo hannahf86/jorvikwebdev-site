@@ -18,7 +18,7 @@ const JSON_LD = {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: "Privacy Policy",
-  url: "https://jorvikweb.dev/legal/privacy-policy",
+  url: "https://www.jorvikweb.dev/legal/privacy-policy",
   inLanguage: "en",
   description:
     "Privacy policy explaining how Jorvik Web Dev collects, uses, and protects your information when you visit our website.",
