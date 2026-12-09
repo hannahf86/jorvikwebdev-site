@@ -164,7 +164,6 @@ export function Services() {
                 <a href="/services/grow" className="btn-outline-ink svc-website">Choose Grow</a>
               </div>
             </div>
-            <a href="#contact" className="btn-card-primary svc-maint">Get covered →</a>
           </div>
         </div>
       </div>

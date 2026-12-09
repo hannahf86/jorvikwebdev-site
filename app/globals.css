@@ -598,6 +598,16 @@ summary:focus-visible {
   color: #3c8136;
 }
 
+/* More accent colours that failed WCAG contrast as text on the light sections.
+   Swap to the palette's own darker shades (same hues) so they pass AA. Both are
+   only ever used on light backgrounds. */
+.text-span-71 {
+  color: #3c8136; /* apple-dark: green section-title highlight */
+}
+.link-6 {
+  color: #217b7e; /* jelly-bean-dark: inline body links */
+}
+
 /* These images carry width/height attributes (to reserve space and avoid
    layout shift). The vendor CSS sets a width but no height, so the height
    attribute would act as a fixed pixel height and distort them. Force height
