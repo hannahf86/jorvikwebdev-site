@@ -8,6 +8,8 @@ import Link from "next/link";
 import { SITE } from "@/lib/site";
 import type { ServicePackage } from "@/lib/services";
 import { ServiceIcon } from "@/components/sections/services/ServiceIcon";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/jsonLd";
 
 function ctaSub(pkg: ServicePackage): string {
   if (pkg.price === "Get in touch") {
@@ -27,6 +29,12 @@ function ctaSub(pkg: ServicePackage): string {
 export function ServicePage({ pkg }: { pkg: ServicePackage }) {
   return (
     <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: pkg.name, path: `/services/${pkg.slug}` },
+        ])}
+      />
       <section className="tt-hero">
         <div className="tt-wrap">
           <div className="tt-eyebrow">{pkg.category} · Services</div>

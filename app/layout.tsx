@@ -1,7 +1,7 @@
 /* =============================================================================
    ROOT LAYOUT - wraps every page.
    - Self-hosts Anton (headings) + Lato (body) via next/font (no external
-     Google request; matches the "fast, eco-friendly" brand ethos).
+     Google request; keeps the site fast and self-contained).
    - Provides the shared Navbar + Footer + CookieBanner shell, plus Vercel
      Web Analytics + Speed Insights (replaced the old Google Analytics).
    - Sets site-wide default metadata (title/description/OG/Twitter/icons).
