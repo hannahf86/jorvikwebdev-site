@@ -3,20 +3,20 @@
 > Jorvik Web Dev is an independent, York-based web design and digital solutions studio run by Hannah Feehan, a UX engineer. Hannah designs and builds websites, web apps, e-commerce stores, bespoke software and business automations for small businesses across the UK, on Shopify, Wix, Webflow or fully custom. First-person, no jargon, no large agency.
 
 ## Services
-- [Services & pricing](https://jorvikweb.dev/#services): FastTrack, Brochure and Custom websites, plus UX, SEO and monthly maintenance (Watch, Maintain, Grow).
-- [E-commerce](https://jorvikweb.dev/ecommerce): Shopify, Wix and custom online shops for small businesses.
-- [App development](https://jorvikweb.dev/app-development): custom web applications, client portals and bespoke software.
-- [Automation & integrations](https://jorvikweb.dev/automation): workflow automation, API integrations and custom business tools.
+- [Services & pricing](https://www.jorvikweb.dev/#services): FastTrack, Brochure and Custom websites, plus UX, SEO and monthly maintenance (Watch, Maintain, Grow).
+- [E-commerce](https://www.jorvikweb.dev/ecommerce): Shopify, Wix and custom online shops for small businesses.
+- [App development](https://www.jorvikweb.dev/app-development): custom web applications, client portals and bespoke software.
+- [Automation & integrations](https://www.jorvikweb.dev/automation): workflow automation, API integrations and custom business tools.
 
 ## About
-- [About Hannah Feehan](https://jorvikweb.dev/#about): York-based UX engineer; personal portfolio at https://hfdesign.co.uk.
-- [Portfolio](https://jorvikweb.dev/portfolio)
-- [Reviews](https://jorvikweb.dev/#reviews)
+- [About Hannah Feehan](https://www.jorvikweb.dev/#about): York-based UX engineer; personal portfolio at https://hfdesign.co.uk.
+- [Portfolio](https://www.jorvikweb.dev/portfolio)
+- [Reviews](https://www.jorvikweb.dev/#reviews)
 
 ## Resources
-- [Tips & Tricks](https://jorvikweb.dev/tips-tricks): plain-English articles on web design, UX, accessibility and running a small business online.
-- [Latest News](https://jorvikweb.dev/latest-news)
-- [Free resources](https://jorvikweb.dev/resources)
+- [Tips & Tricks](https://www.jorvikweb.dev/tips-tricks): plain-English articles on web design, UX, accessibility and running a small business online.
+- [Latest News](https://www.jorvikweb.dev/latest-news)
+- [Free resources](https://www.jorvikweb.dev/resources)
 
 ## Contact
 - Book a free chat: https://calendly.com/hannah-jwd/30min

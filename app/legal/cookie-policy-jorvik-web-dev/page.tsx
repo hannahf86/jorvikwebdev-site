@@ -18,7 +18,7 @@ const JSON_LD = {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: "Cookie Policy",
-  url: "https://jorvikweb.dev/legal/cookie-policy-jorvik-web-dev",
+  url: "https://www.jorvikweb.dev/legal/cookie-policy-jorvik-web-dev",
   inLanguage: "en",
   description:
     "Cookie Policy for Jorvik Web Dev explaining how cookies are used on the website, types of cookies, and how to manage cookie preferences.",

@@ -19,14 +19,14 @@ const JSON_LD = {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: "Terms & Conditions",
-  url: "https://jorvikweb.dev/legal/terms-conditions-jorvik-web-dev",
+  url: "https://www.jorvikweb.dev/legal/terms-conditions-jorvik-web-dev",
   inLanguage: "en",
   description:
     "Terms and conditions governing the use of Jorvik Web Dev website, including website use policies, intellectual property rights, service information, and GDPR data protection statement.",
   about: {
     "@type": "Organization",
     name: "Jorvik Web Dev",
-    url: "https://jorvikweb.dev/",
+    url: "https://www.jorvikweb.dev/",
     logo: {
       "@type": "ImageObject",
       url: "https://cdn.prod.website-files.com/69a5814c0b7dbd384048041e/69a5926cebd7c363f7668328_Logo-Text.webp",

@@ -66,7 +66,7 @@ export const homeJsonLd = {
       areaServed: { "@type": "Country", name: "United Kingdom" },
       priceRange: "££",
       founder: { "@id": PERSON_ID },
-      sameAs: [SITE.developerPortfolio],
+      sameAs: [SITE.developerPortfolio, SITE.googleBusinessProfile],
       hasOfferCatalog: {
         "@type": "OfferCatalog",
         name: "Jorvik Web Dev services",
