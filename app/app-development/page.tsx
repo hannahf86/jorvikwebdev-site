@@ -3,11 +3,33 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
+import { ServiceFaq } from "@/components/sections/ServiceFaq";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/jsonLd";
+
+const APP_FAQS = [
+  {
+    q: "Who can build a custom web application for my business?",
+    a: "I can. I'm Hannah, an independent UX engineer in York, and I design and build custom web applications and bespoke software for businesses across the UK. You work with one person from idea to launch, so the thing that gets built actually matches the problem you started with.",
+  },
+  {
+    q: "Who can develop bespoke business software or an internal tool?",
+    a: "That's a core part of what I do. Whether it's a tool to replace a tangle of spreadsheets, an internal dashboard, or software you want to sell, I can design and build it. The apps on this page are real examples of bespoke software I've made.",
+  },
+  {
+    q: "Can you turn my software idea into a working product?",
+    a: "Yes, and you don't need to arrive with a spec. Tell me the idea in plain English and I'll help you shape it, design the experience, and build a working product, starting small and sensible rather than boiling the ocean.",
+  },
+  {
+    q: "Who can build a client portal?",
+    a: "I can, and I have, for my own studio. A client portal gives your customers one calm place to see their projects, documents or invoices. I build bespoke portals designed around how you and your clients actually work.",
+  },
+];
 
 export const metadata = pageMetadata({
-  title: "App Development: Apps built by Jorvik Web Dev",
+  title: "Custom Web Apps & Bespoke Software Development | Jorvik Web Dev",
   description:
-    "A growing collection of apps designed and built by Jorvik Web Dev. Some live, some still in development.",
+    "Custom web applications, client portals and bespoke software, designed and built by an independent York UX engineer. A look at the apps I've made for real businesses.",
   path: "/app-development",
 });
 
@@ -76,6 +98,12 @@ const APPS: {
 export default function AppDevelopmentPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "App Development", path: "/app-development" },
+        ])}
+      />
       <section className="tt-hero">
         <div className="tt-wrap">
           <div className="tt-eyebrow">App Development</div>
@@ -86,8 +114,9 @@ export default function AppDevelopmentPage() {
             <span className="tt-hw tt-hw-o">life easier</span>
           </h1>
           <p className="tt-hero-sub">
-            A growing collection of apps I&#x27;ve designed and built. Some live, some still in
-            development. Calm, useful tools made the same way I build websites: for real people, not edge cases.
+            Custom web applications and bespoke software I&#x27;ve designed and built, some live, some
+            still in development. Calm, useful tools made the same way I build websites: for real people,
+            not edge cases. If you need something built for your business, this is the sort of thing I do.
           </p>
         </div>
       </section>
@@ -137,6 +166,8 @@ export default function AppDevelopmentPage() {
           </div>
         </div>
       </section>
+
+      <ServiceFaq eyebrow="FAQ" lead="App &amp; software" accent="questions" items={APP_FAQS} />
 
       <NewsletterCta />
     </>

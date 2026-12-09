@@ -11,6 +11,8 @@ const PATHS = [
   "/find-my-web-design-service",
   "/latest-news",
   "/app-development",
+  "/ecommerce",
+  "/automation",
   "/portfolio",
   "/resources",
   "/tips-tricks",

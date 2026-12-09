@@ -30,6 +30,8 @@ export const NAV_LINKS = [
   { label: "Reviews", href: "/#reviews" },
   { label: "Latest News", href: "/latest-news" },
   { label: "App Development", href: "/app-development" },
+  { label: "E-commerce", href: "/ecommerce" },
+  { label: "Automation", href: "/automation" },
   { label: "Portfolio", href: "/portfolio" },
   { label: "Get In Touch", href: "/#contact" },
 ] as const;
@@ -44,6 +46,9 @@ export const NAV_CARD_LINKS = [
 export const FOOTER_LINKS_MAIN = [
   { label: SITE.email, href: `mailto:${SITE.email}` },
   { label: "Services", href: "/#services" },
+  { label: "E-commerce", href: "/ecommerce" },
+  { label: "App Development", href: "/app-development" },
+  { label: "Automation", href: "/automation" },
   { label: "Reviews", href: "/#reviews" },
   { label: "Developer portfolio", href: SITE.developerPortfolio, external: true },
 ] as const;
