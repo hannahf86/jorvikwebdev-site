@@ -11,6 +11,8 @@
 import "@/styles/vendor/pages/news__webflow-editor-changes.css";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/jsonLd";
 import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 
 export const metadata = pageMetadata({
@@ -27,6 +29,13 @@ const CALENDLY = "https://calendly.com/hannah-jwd/30min";
 export default function MirianPostPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Latest News", path: "/latest-news" },
+          { name: "Mirian: Building a Debt Tracker", path: "/news/mirian-building-a-debt-tracker-for-the-worst-day" },
+        ])}
+      />
       {/* --- Hero + intro --- */}
       <section className="tt-hero">
         <div className="tt-wrap">

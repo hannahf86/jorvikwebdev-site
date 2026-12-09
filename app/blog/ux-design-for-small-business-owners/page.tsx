@@ -9,6 +9,8 @@
 import "@/styles/vendor/pages/blog__ux-design-for-small-business-owners.css";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/jsonLd";
 import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 
 export const metadata = pageMetadata({
@@ -21,6 +23,13 @@ export const metadata = pageMetadata({
 export default function UxDesignForSmallBusinessOwnersPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Tips & Tricks", path: "/tips-tricks" },
+          { name: "UX Design for Small Business Owners", path: "/blog/ux-design-for-small-business-owners" },
+        ])}
+      />
       <section className="tt-hero">
         <div className="tt-wrap">
           <div id="w-node-_32283c19-dfab-8616-ccd6-f5909a2809b1-76d8ccd9" className="tt-eyebrow">Tips &amp; Tricks</div>

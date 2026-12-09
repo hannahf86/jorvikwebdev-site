@@ -11,6 +11,8 @@
 import "@/styles/vendor/pages/news__webflow-editor-changes.css";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/jsonLd";
 import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 
 export const metadata = pageMetadata({
@@ -29,6 +31,13 @@ const GROW_VOUCHER = "https://ynygrowthhub.com/blog/news/pre-register-for-grow-v
 export default function BusyWinterPostPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Latest News", path: "/latest-news" },
+          { name: "A busy winter ahead", path: "/news/busy-winter-ahead-grow-web-engine" },
+        ])}
+      />
       {/* --- Hero + intro --- */}
       <section className="tt-hero">
         <div className="tt-wrap">

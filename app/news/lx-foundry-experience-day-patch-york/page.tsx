@@ -8,6 +8,8 @@
 
 import "@/styles/vendor/pages/news__lx-foundry-experience-day-patch-york.css";
 import { pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/jsonLd";
 import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 
 export const metadata = pageMetadata({
@@ -20,6 +22,13 @@ export const metadata = pageMetadata({
 export default function LxFoundryExperienceDayPatchYorkPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Latest News", path: "/latest-news" },
+          { name: "LX Foundry Experience Day", path: "/news/lx-foundry-experience-day-patch-york" },
+        ])}
+      />
       <section className="tt-hero">
         <div className="tt-wrap">
           <div id="w-node-fc03a087-addd-9825-bb2d-325f0334a025-dcf47a64" className="tt-eyebrow">Training Days</div>
