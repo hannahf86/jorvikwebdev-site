@@ -66,23 +66,6 @@ export const SERVICE_PACKAGES: ServicePackage[] = [
     metaDescription:
       "The Brochure package: an 8-page small business website with an easy content management system and integrations like MailerLite and HubSpot, from £795.",
   },
-  {
-    slug: "custom",
-    category: "Web Design",
-    accent: "built around you",
-    name: "Custom",
-    intro: "Larger, bespoke projects, priced and scoped per build. Think web apps, e-commerce and custom integrations.",
-    price: "Get in touch",
-    features: [
-      { title: "Larger, bespoke sites", desc: "Designed and built around your business, with no template limits.", icon: "pages" },
-      { title: "Web apps", desc: "Custom tools and dashboards that do a real job for you or your customers.", icon: "code" },
-      { title: "E-commerce sites", desc: "Sell online with a shop that's easy to run and easy to buy from.", icon: "cart" },
-      { title: "Custom code & integrations", desc: "Connect to any system you need, with bespoke functionality on top.", icon: "plug" },
-    ],
-    metaTitle: "Custom Websites, Web Apps & E-commerce | Jorvik Web Dev",
-    metaDescription:
-      "Custom websites, web apps and e-commerce for small businesses, priced and scoped per project. Bespoke builds with custom code and integrations.",
-  },
   /* ---------- User Experience ---------- */
   {
     slug: "ux-snapshot",

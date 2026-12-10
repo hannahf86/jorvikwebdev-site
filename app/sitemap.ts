@@ -20,7 +20,6 @@ const PATHS = [
   "/tips-tricks",
   "/services/fasttrack",
   "/services/brochure",
-  "/services/custom",
   "/services/ux-snapshot",
   "/services/ux-deep-dive",
   "/services/seo-repair",

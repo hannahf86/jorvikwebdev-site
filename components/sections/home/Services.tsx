@@ -9,6 +9,7 @@ export function Services() {
         <p className="sec-intro">Like it&#x27;s totally normal. Because it should be. Pick a category and be confident in knowing every package comes with plain-English advice and zero pressure.</p>
         <div className="service-tabs">
           <div className="tab-btn tab-active tab-web">Web Design</div>
+          <div className="tab-btn tab-digital">Digital Solutions</div>
           <div className="tab-btn tab-ux">User Experience</div>
           <div className="tab-btn tab-seo">SEO</div>
           <div className="tab-btn tab-maint">Maintenance</div>
@@ -48,16 +49,45 @@ export function Services() {
                 <a href="/services/brochure" className="btn-card-primary svc-website">Choose Brochure</a>
               </div>
               <div className="price-card">
-                <h3 className="price-name"><a href="/services/custom" className="price-name-link">Custom</a></h3>
-                <p className="price-blurb">This could include web apps and e-commerce, priced and scoped per project</p>
+                <h3 className="price-name"><a href="/ecommerce" className="price-name-link">E-commerce</a></h3>
+                <p className="price-blurb">Sell online with a shop that&#x27;s easy to run and easy to buy from.</p>
                 <div className="price-row"><span className="price-cta">Get in touch</span></div>
                 <ul role="list" className="price-list">
-                  <li className="price-li"><span className="tick-1">✓</span>Larger, bespoke sites</li>
-                  <li className="price-li"><span className="tick-1">✓</span>Web apps</li>
-                  <li className="price-li"><span className="tick-1">✓</span>E-commerce sites</li>
-                  <li className="price-li"><span className="tick-1">✓</span>Custom code and integrations</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Shopify &amp; Wix stores</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Fully custom e-commerce builds</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Secure checkout &amp; payments</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Easy to run day to day</li>
                 </ul>
-                <a href="/services/custom" className="btn-outline-ink svc-website">Choose Custom</a>
+                <a href="/ecommerce" className="btn-outline-ink svc-website">Explore e-commerce</a>
+              </div>
+            </div>
+          </div>
+          <div className="tab-panel panel-digital">
+            <p className="panel-strap">Bespoke tools and the plumbing behind them: software built around how you actually work, and the integrations to tie it all together. Every project is scoped and quoted for you, so get in touch and we&#x27;ll talk it through.</p>
+            <div className="price-grid-2">
+              <div className="price-card">
+                <h3 className="price-name"><a href="/app-development" className="price-name-link">Web apps</a></h3>
+                <p className="price-blurb">Bespoke software built around how your business actually works.</p>
+                <div className="price-row"><span className="price-cta">Get in touch</span></div>
+                <ul role="list" className="price-list">
+                  <li className="price-li"><span className="tick-1">✓</span>Custom dashboards &amp; reporting</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Custom CRMs &amp; internal tools</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Client portals &amp; booking systems</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Built around your workflow, not a template</li>
+                </ul>
+                <a href="/app-development" className="btn-outline-ink">Explore web apps</a>
+              </div>
+              <div className="price-card">
+                <h3 className="price-name"><a href="/automation" className="price-name-link">Digital integrations</a></h3>
+                <p className="price-blurb">Connect your tools and let the busywork run itself.</p>
+                <div className="price-row"><span className="price-cta">Get in touch</span></div>
+                <ul role="list" className="price-list">
+                  <li className="price-li"><span className="tick-1">✓</span>Workflow automations (Zapier &amp; more)</li>
+                  <li className="price-li"><span className="tick-1">✓</span>AI implementation where it genuinely helps</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Connect HubSpot, MailerLite &amp; more</li>
+                  <li className="price-li"><span className="tick-1">✓</span>APIs &amp; systems talking to each other</li>
+                </ul>
+                <a href="/automation" className="btn-outline-ink">Explore digital integrations</a>
               </div>
             </div>
           </div>

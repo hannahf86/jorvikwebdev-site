@@ -92,6 +92,7 @@ export function HomeAnimations() {
     }
     const TABS = [
       ["tab-web", "panel-web"],
+      ["tab-digital", "panel-digital"],
       ["tab-ux", "panel-ux"],
       ["tab-seo", "panel-seo"],
       ["tab-maint", "panel-maint"],
