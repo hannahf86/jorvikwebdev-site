@@ -20,8 +20,6 @@ const FEATURES = [
   { title: "Workflow automation", desc: "Automate the repetitive jobs, enquiries, reminders, invoices, data entry, so they happen without you touching them.", icon: "refresh" as const },
   { title: "API integrations", desc: "Connect the tools you already use so they talk to each other, instead of you copying data from one to the next.", icon: "plug" as const },
   { title: "Systems integration", desc: "Join up your website, forms, CRM, email, spreadsheets and payment tools into one joined-up flow.", icon: "code" as const },
-  { title: "Custom business tools", desc: "Small bespoke tools and dashboards that do a specific job for your business, built around how you actually work.", icon: "gear" as const },
-  { title: "Client portals", desc: "A calm place for your clients to see their projects, documents or invoices, like the one I built for my own studio.", icon: "users" as const },
   { title: "Built by one person", desc: "I design the experience and build the thing, so the automation fits real people and doesn't become another headache.", icon: "heart" as const },
 ];
 
@@ -69,9 +67,6 @@ export default function AutomationPage() {
             <a target="_blank" rel="noopener noreferrer" href={SITE.calendly} className="btn-primary">
               Book a free chat →
             </a>
-            <Link href="/app-development" className="btn-ghost">
-              See what I&#x27;ve built
-            </Link>
           </div>
         </div>
       </section>

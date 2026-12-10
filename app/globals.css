@@ -754,6 +754,14 @@ summary:focus-visible {
 .tt-hero .hero-actions {
   margin-top: 2rem;
 }
+/* The vendor CSS hides every .btn-primary on the smallest screens (to drop the
+   navbar CTA on mobile), which also hid the hero "Book a free chat" button. Keep
+   it visible inside hero action rows so the main call to action still shows. */
+@media screen and (max-width: 479px) {
+  .hero-actions .btn-primary {
+    display: inline-flex;
+  }
+}
 /* Responsive feature-card grid: adapts from 2 to 5 cards cleanly. */
 .svc-feature-grid {
   display: grid;
