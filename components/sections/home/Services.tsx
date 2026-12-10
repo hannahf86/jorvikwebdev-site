@@ -17,10 +17,6 @@ export function Services() {
         <div className="tab-panels">
           <div className="tab-panel panel-active panel-web">
             <p className="panel-strap">From a speedy launch to a fully bespoke build, websites that look great and actually do their job.</p>
-            <div className="pay-intro">
-              <h3 className="pay-intro-h">Choose how you pay</h3>
-              <p className="pay-intro-p">Spread the cost across 2-6 months depending on the size of the project, no 50% deposit up front.</p>
-            </div>
             <div className="price-grid-3">
               <div className="price-card">
                 <h3 className="price-name"><a href="/services/fasttrack" className="price-name-link">FastTrack</a></h3>

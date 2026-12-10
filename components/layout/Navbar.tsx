@@ -40,6 +40,37 @@ export function Navbar() {
     };
   }, [open]);
 
+  // Same-page anchor links (e.g. "/#services", "#services") normally do nothing
+  // when the URL hash is already that value - so clicking "Services" a second
+  // time, after scrolling away, wouldn't jump back. This delegated handler
+  // catches clicks on in-page hash links for the CURRENT page and always scrolls
+  // to the target, re-jumping even when the hash is unchanged. Links to a
+  // different page are left alone for normal navigation.
+  useEffect(() => {
+    function onClick(e: MouseEvent) {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      const anchor = (e.target as HTMLElement | null)?.closest?.("a");
+      if (!anchor) return;
+      const href = anchor.getAttribute("href");
+      if (!href) return;
+      const hashIndex = href.indexOf("#");
+      if (hashIndex === -1) return;
+      const path = href.slice(0, hashIndex) || "/";
+      const id = href.slice(hashIndex + 1);
+      if (!id) return;
+      if (path !== window.location.pathname) return; // different page - let it navigate
+      const el = document.getElementById(id);
+      if (!el) return;
+      e.preventDefault();
+      // Instant jump to match the site's native anchor behaviour (no smooth-scroll
+      // CSS is set), just re-triggered even when the hash is already set.
+      el.scrollIntoView({ block: "start" });
+      if (window.location.hash !== `#${id}`) history.pushState(null, "", `#${id}`);
+    }
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
+  }, []);
+
   // Animate the takeover menu IN when it opens, with GSAP. Show/hide (display)
   // is driven by React via the `data-nav-menu-open` attribute below - reliable
   // and impossible to leave stuck - while GSAP just layers a fade + slide + a
