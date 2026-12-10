@@ -775,6 +775,18 @@ summary:focus-visible {
   text-decoration: underline;
 }
 
+/* Scroll offset for in-page anchor jumps: the navbar is fixed (~100px tall on
+   desktop, ~96px on mobile), so land anchored sections just clear of it instead
+   of underneath it. Honoured by both native hash jumps and scrollIntoView. */
+section[id] {
+  scroll-margin-top: 7.5rem;
+}
+@media (max-width: 767px) {
+  section[id] {
+    scroll-margin-top: 6.75rem;
+  }
+}
+
 /* "Pay your way" highlight in the How It Works (dark) section. A light card with
    a bold border and green offset shadow so it stands out against #262626. */
 .pay-way {
