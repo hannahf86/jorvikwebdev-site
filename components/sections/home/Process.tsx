@@ -6,6 +6,13 @@ export function Process() {
       <div className="wrap">
         <div className="eyebrow">How it works</div>
         <h2 className="sec-title-light">From &quot;help&quot; to launched in <span className="hl-green">four steps</span></h2>
+        <div className="pay-way">
+          <span className="pay-way-badge">Pay your way</span>
+          <div className="pay-way-body">
+            <h3 className="pay-way-h">No big deposit, no nasty surprises</h3>
+            <p className="pay-way-p">Spread the cost across 2-6 months depending on the size of the project. No 50% deposit up front, just a sensible plan you agree to before we start.</p>
+          </div>
+        </div>
         <div className="process-steps">
           <div className="step">
             <div className="step-num-g">01</div>
@@ -28,7 +35,7 @@ export function Process() {
           <div className="step">
             <div className="step-num-o">04</div>
             <h3 className="step-h">Launch &amp; learn</h3>
-            <p className="step-p">I hand over the keys with full training on my Brochure and Custom packages, so you&#x27;re empowered, not dependent. (But I&#x27;m here if you need me.)</p>
+            <p className="step-p">I hand over the keys with full training on my Brochure and bespoke builds, so you&#x27;re empowered, not dependent. (But I&#x27;m here if you need me.)</p>
           </div>
         </div>
       </div>

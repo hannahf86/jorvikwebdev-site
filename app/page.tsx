@@ -28,9 +28,9 @@ export default function HomePage() {
       <Hero />
       <Pain />
       <Services />
+      <Process />
       <About />
       <Why />
-      <Process />
       <Reviews />
       <LatestNews />
       <NewsletterCta />

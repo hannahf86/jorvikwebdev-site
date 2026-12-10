@@ -30,3 +30,47 @@ export function faqJsonLd(items: { q: string; a: string }[]) {
     })),
   };
 }
+
+/**
+ * Build a CreativeWork node for a case study, authored by Hannah and about the
+ * app it describes. Author/creator are inlined (not @id references) so the node
+ * is self-contained on a page that doesn't carry the homepage @graph.
+ */
+export function creativeWorkJsonLd(cw: {
+  name: string;
+  description: string;
+  path: string;
+  image: string;
+  datePublished: string;
+  keywords: string[];
+  about: { name: string; description: string; applicationCategory: string };
+}) {
+  const hannah = {
+    "@type": "Person",
+    name: "Hannah Feehan",
+    jobTitle: "UX Engineer",
+    url: SITE.developerPortfolio,
+  };
+  return {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    name: cw.name,
+    headline: cw.name,
+    url: `${SITE.url}${cw.path}`,
+    description: cw.description,
+    datePublished: cw.datePublished,
+    inLanguage: "en",
+    image: `${SITE.url}${cw.image}`,
+    keywords: cw.keywords.join(", "),
+    author: hannah,
+    creator: hannah,
+    publisher: { "@type": "Organization", name: SITE.name, url: `${SITE.url}/` },
+    about: {
+      "@type": "SoftwareApplication",
+      name: cw.about.name,
+      description: cw.about.description,
+      applicationCategory: cw.about.applicationCategory,
+      operatingSystem: "Web",
+    },
+  };
+}

@@ -167,6 +167,34 @@ export default function AppDevelopmentPage() {
         </div>
       </section>
 
+      <section className="blog-sec-02">
+        <div className="wrap">
+          <div className="eyebrow">Case studies</div>
+          <h2 className="sec-title">
+            A closer <span className="text-span-71">look</span>
+          </h2>
+          <p className="sec-intro">
+            Two of these apps have a full write-up: the problem, what I built, the tech behind it,
+            and where it is now.
+          </p>
+          <ul className="post-list">
+            <li>
+              <Link href="/work/jwd-portal" className="link-6">
+                The JWD Client Portal
+              </Link>{" "}
+              &ndash; one calm place for every project, built in about four weeks.
+            </li>
+            <li>
+              <Link href="/work/mirian" className="link-6">
+                Mirian
+              </Link>{" "}
+              &ndash; a shame-free debt tracker for neurodivergent people, designed for the worst
+              day.
+            </li>
+          </ul>
+        </div>
+      </section>
+
       <ServiceFaq eyebrow="FAQ" lead="App &amp; software" accent="questions" items={APP_FAQS} />
 
       <NewsletterCta />
