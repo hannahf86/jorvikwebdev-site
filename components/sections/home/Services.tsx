@@ -53,10 +53,10 @@ export function Services() {
                 <p className="price-blurb">Sell online with a shop that&#x27;s easy to run and easy to buy from.</p>
                 <div className="price-row"><span className="price-cta">Get in touch</span></div>
                 <ul role="list" className="price-list">
-                  <li className="price-li"><span className="tick-1">✓</span>Shopify &amp; Wix stores</li>
-                  <li className="price-li"><span className="tick-1">✓</span>Fully custom e-commerce builds</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Built on Shopify</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Built on Wix</li>
                   <li className="price-li"><span className="tick-1">✓</span>Secure checkout &amp; payments</li>
-                  <li className="price-li"><span className="tick-1">✓</span>Easy to run day to day</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Set up to grow with your business, so it won&#x27;t need rebuilding later</li>
                 </ul>
                 <a href="/ecommerce" className="btn-outline-ink svc-website">Explore e-commerce</a>
               </div>
