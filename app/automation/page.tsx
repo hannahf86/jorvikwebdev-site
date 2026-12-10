@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
-import { SITE } from "@/lib/site";
 import { ServiceIcon } from "@/components/sections/services/ServiceIcon";
 import { ServiceFaq } from "@/components/sections/ServiceFaq";
 import { TipsOutro } from "@/components/sections/tips/TipsOutro";
@@ -63,11 +62,6 @@ export default function AutomationPage() {
             Workflow automation, API integrations and custom business tools, built by an independent
             York UX engineer. Connect your systems, lose the copy-and-paste, and get your time back.
           </p>
-          <div className="hero-actions">
-            <a target="_blank" rel="noopener noreferrer" href={SITE.calendly} className="btn-primary">
-              Book a free chat →
-            </a>
-          </div>
         </div>
       </section>
 

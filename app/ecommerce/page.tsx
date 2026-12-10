@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
-import { SITE } from "@/lib/site";
 import { ServiceIcon } from "@/components/sections/services/ServiceIcon";
 import { ServiceFaq } from "@/components/sections/ServiceFaq";
 import { TipsOutro } from "@/components/sections/tips/TipsOutro";
@@ -66,14 +65,6 @@ export default function EcommercePage() {
             independent York UX engineer. Built to sell, and simple enough that you can keep them
             running yourself.
           </p>
-          <div className="hero-actions">
-            <a target="_blank" rel="noopener noreferrer" href={SITE.calendly} className="btn-primary">
-              Book a free chat →
-            </a>
-            <Link href="/portfolio" className="btn-ghost">
-              See the work
-            </Link>
-          </div>
         </div>
       </section>
 
