@@ -217,7 +217,7 @@ export default function ZapierAutomationsPage() {
             documents, but it works just as well for anything you’re sick of downloading and dragging.
           </p>
           <p className="sec-intro">Your accountant will be thrilled. January you will be thrilled.</p>
-          <ZapPrompt url="https://github.com/zapier/awesome-zaps/tree/main/zaps/save-incoming-staff-pd-fs-into-named-drive-folders" />
+          <ZapPrompt url="https://github.com/zapier/awesome-zaps/tree/main/zaps/save-incoming-staff-pdfs-into-named-drive-folders" />
 
           <h3 className="tip-h3">8. Get an email when stock runs low</h3>
           <p className="sec-intro">
