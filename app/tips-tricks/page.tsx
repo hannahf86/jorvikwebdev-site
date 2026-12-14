@@ -38,6 +38,15 @@ export default function TipsTricksPage() {
             <div className="tt-blog-card">
               <div className="tt-blog-thumb"><img src="/images/JWD---Tips.svg" loading="lazy" alt="" className="image-16" /></div>
               <div className="tt-blog-body">
+                <div className="tt-blog-meta">Business</div>
+                <h3 className="tt-blog-title">10 boring jobs you can hand to a robot this week</h3>
+                <p className="tt-blog-excerpt">Zapier emailed me 25 AI automations this morning. I read all 25 so you don&#x27;t have to, and picked the ten that make the most sense for a small business, with a prompt to copy for each.</p>
+                <Link href="/blog/zapier-automations-for-small-business" className="tt-blog-footer"><span>Read more →</span></Link>
+              </div>
+            </div>
+            <div className="tt-blog-card">
+              <div className="tt-blog-thumb"><img src="/images/JWD---Tips.svg" loading="lazy" alt="" className="image-16" /></div>
+              <div className="tt-blog-body">
                 <div className="tt-blog-meta">UX</div>
                 <h3 className="tt-blog-title">Is your website accessible? A 10-point checklist</h3>
                 <p className="tt-blog-excerpt">Accessibility sounds like a big, scary compliance thing. It isn&#x27;t. Here are 10 checks you can do in an afternoon, and most of them are free.</p>
