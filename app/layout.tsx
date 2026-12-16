@@ -8,6 +8,7 @@
    ============================================================================= */
 
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Anton, Lato } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
@@ -70,6 +71,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <CookieBanner />
         <Analytics />
         <SpeedInsights />
+        {/* Ahrefs Web Analytics (loaded site-wide via next/script). */}
+        <Script
+          src="https://analytics.ahrefs.com/analytics.js"
+          data-key="df0SpX6/zKjsarOmkMkhdQ"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
