@@ -36,6 +36,15 @@ export default function TipsTricksPage() {
           <h2 className="tt-sec-title">Latest <span className="tt-hl-g">posts</span></h2>
           <div className="div-block-15">
             <div className="tt-blog-card">
+              <div className="tt-blog-thumb"><img src="/images/JWD---Tips.svg" loading="lazy" alt="" className="image-16" /></div>
+              <div className="tt-blog-body">
+                <div className="tt-blog-meta">Business</div>
+                <h3 className="tt-blog-title">How to find a good web designer in York</h3>
+                <p className="tt-blog-excerpt">A plain-English guide to choosing a web designer you can trust: what to look for, the questions to ask, the red flags to avoid, and what it should cost.</p>
+                <Link href="/blog/how-to-find-a-web-designer-in-york" className="tt-blog-footer"><span>Read more →</span></Link>
+              </div>
+            </div>
+            <div className="tt-blog-card">
               <div className="tt-blog-thumb"><img src="/images/automation-robot.webp" loading="lazy" sizes="(max-width: 1080px) 100vw, 1080px" srcSet="/images/automation-robot-p-500.webp 500w, /images/automation-robot-p-800.webp 800w, /images/automation-robot.webp 1080w" alt="A friendly robot handling small business admin" className="image-16" /></div>
               <div className="tt-blog-body">
                 <div className="tt-blog-meta">Business</div>
