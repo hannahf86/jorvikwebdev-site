@@ -208,6 +208,28 @@ export const RELATED_SERVICES: Record<string, string[]> = {
   grow: ["maintain", "watch", "seo-repair"],
 };
 
+/** A short, unique "who it's for" paragraph per package, shown on each service page. */
+export const SERVICE_DETAILS: Record<string, string> = {
+  fasttrack:
+    "FastTrack is for small businesses that need to be online quickly without cutting corners. Once you've got your words and images ready, I can have a clean, up-to-five-page site live in about a week, built on solid foundations so it can grow with you later.",
+  brochure:
+    "Brochure is my most popular package, for businesses that want a site that genuinely works for them. You get more room to tell your story, an easy content system so you can make updates yourself, and the integrations that connect your site to the tools you already use.",
+  "ux-snapshot":
+    "A UX Snapshot is for anyone who suspects their website could do better but isn't sure where to start. I review your current site and give you a short, prioritised list of the changes that will make the biggest difference, in plain English you can act on yourself.",
+  "ux-deep-dive":
+    "The UX Deep Dive is for businesses that want real answers rather than guesses. I research your actual users, map their journeys, and show you exactly where people get stuck, so your next design decisions are based on evidence, not opinion.",
+  "seo-repair":
+    "SEO Repair is for sites that aren't showing up on Google when they should be. I find the technical and content issues holding you back, fix them, and hand you a clear report of what was done and what to do next, with no ongoing contract you don't need.",
+  "keyword-research":
+    "Keyword Research is for when you want to create content but aren't sure what your customers actually search for. You get a ready-to-use list of the words and phrases worth targeting, plus a look at the terms your competitors already rank for.",
+  watch:
+    "Watch is for business owners who want peace of mind without a big monthly commitment. I keep your site monitored, secure and up to date behind the scenes, and you get priority access to me whenever you need something sorted.",
+  maintain:
+    "Maintain is for sites that need regular small updates, from events and bookings to product changes, handled for you. It includes everything in Watch, plus an hour of updates each month and a short summary of exactly what was done.",
+  grow:
+    "Grow is for businesses that want their website to keep moving forward. It includes everything in Maintain, plus more hours each month, priority turnaround, a monthly performance report, and a regular strategy chat to plan what's next.",
+};
+
 export function getPackage(slug: string): ServicePackage | undefined {
   return SERVICE_PACKAGES.find((p) => p.slug === slug);
 }
