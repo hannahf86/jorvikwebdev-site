@@ -12,7 +12,7 @@ import "@/styles/vendor/pages/news__webflow-editor-changes.css";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 
 export const metadata = pageMetadata({
@@ -37,6 +37,17 @@ export default function BusyWinterPostPage() {
           { name: "Latest News", path: "/latest-news" },
           { name: "A busy winter ahead", path: "/news/busy-winter-ahead-grow-web-engine" },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          type: "NewsArticle",
+          headline: "Busy Winter Ahead: GROW, the Web Engine Webcast & More",
+          description:
+            "Where to find me this winter: the Get Set GROW launch, the Web Engine webcast, the GROW voucher scheme for website help, and Productivity through Digital Adoption days across North Yorkshire.",
+          path: "/news/busy-winter-ahead-grow-web-engine",
+          image: "/images/web-design-training-york.webp",
+          datePublished: "2026-11-27",
+        })}
       />
       {/* --- Hero + intro --- */}
       <section className="tt-hero">

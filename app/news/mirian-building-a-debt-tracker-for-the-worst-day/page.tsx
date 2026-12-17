@@ -12,7 +12,7 @@ import "@/styles/vendor/pages/news__webflow-editor-changes.css";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 
 export const metadata = pageMetadata({
@@ -35,6 +35,17 @@ export default function MirianPostPage() {
           { name: "Latest News", path: "/latest-news" },
           { name: "Mirian: Building a Debt Tracker", path: "/news/mirian-building-a-debt-tracker-for-the-worst-day" },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          type: "NewsArticle",
+          headline: "Mirian: A Debt Tracker for Your Worst Day",
+          description:
+            "Why I built Mirian, a calm, shame-free debt tracker for neurodivergent people, and what that thinking means for your website.",
+          path: "/news/mirian-building-a-debt-tracker-for-the-worst-day",
+          image: "/images/mirian-cover.webp",
+          datePublished: "2026-09-28",
+        })}
       />
       {/* --- Hero + intro --- */}
       <section className="tt-hero">

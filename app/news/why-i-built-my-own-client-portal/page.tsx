@@ -9,7 +9,7 @@ import "@/styles/vendor/pages/news__webflow-editor-changes.css";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 
 export const metadata = pageMetadata({
@@ -31,6 +31,17 @@ export default function ClientPortalPostPage() {
           { name: "Latest News", path: "/latest-news" },
           { name: "Why I Built My Own Client Portal", path: "/news/why-i-built-my-own-client-portal" },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          type: "NewsArticle",
+          headline: "Why I Built My Own Client Portal",
+          description:
+            "Why I built the JWD Client Portal: one calm place for every project, designed around how my brain actually works, and what it means for you as a client.",
+          path: "/news/why-i-built-my-own-client-portal",
+          image: "/images/client-portal-cover.webp",
+          datePublished: "2026-09-12",
+        })}
       />
       {/* --- Hero + intro --- */}
       <section className="tt-hero">

@@ -8,7 +8,7 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { TipsOutro } from "@/components/sections/tips/TipsOutro";
 
 const CALENDLY = "https://calendly.com/hannah-jwd/30min";
@@ -29,6 +29,16 @@ export default function WebsiteColourContrastPage() {
           { name: "Tips & Tricks", path: "/tips-tricks" },
           { name: "Can people actually read your website?", path: "/blog/website-colour-contrast-readable-text" },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          type: "BlogPosting",
+          headline: "Website Colour Contrast & Readable Text: A Small Business Guide",
+          description:
+            "Is your website hard to read? Learn how colour contrast, font size and line spacing affect your visitors, plus free tools to check your site in minutes.",
+          path: "/blog/website-colour-contrast-readable-text",
+          image: "/images/ux-design---no-bg.webp",
+        })}
       />
       <section className="tt-hero">
         <div className="tt-wrap">

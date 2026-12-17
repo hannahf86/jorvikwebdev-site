@@ -9,7 +9,7 @@ import "@/styles/vendor/pages/news__webflow-editor-changes.css";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 
 export const metadata = pageMetadata({
@@ -33,6 +33,17 @@ export default function WebflowEditorChangesPage() {
           { name: "Latest News", path: "/latest-news" },
           { name: "Webflow's Editor is Changing", path: "/news/webflow-editor-changes" },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          type: "NewsArticle",
+          headline: "Webflow Editor Changes",
+          description:
+            "What the latest Webflow Editor changes mean for you, and simple steps to keep managing your own website with confidence.",
+          path: "/news/webflow-editor-changes",
+          image: "/images/webflow-logo.svg",
+          datePublished: "2026-07-28",
+        })}
       />
       <section className="tt-hero">
         <div className="tt-wrap">
