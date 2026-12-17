@@ -89,6 +89,14 @@ const FAQS = [
     q: "Will my website be found on Google?",
     a: "The SEO groundwork is built into every site I make, so your pages are set up to be found from day one. If you already have a site that isn't ranking, my SEO Repair service finds out why and fixes it.",
   },
+  {
+    q: "Do you do web development in York as well as design?",
+    a: "Yes. I'm a web designer and developer, so as well as designing how your site looks, I handle the web development: building it properly, making it fast, and connecting the tools and features you need. If you've been looking for web developers in York who also care about design, that's exactly what I do.",
+  },
+  {
+    q: "Are you a web development company in York?",
+    a: "I'm an independent web developer in York rather than a big agency, so you get the person doing the work, not an account manager. You still get everything a web development company offers, from the design and the build to the SEO groundwork and ongoing support, just without the overheads or the hand-offs.",
+  },
 ];
 
 export default function WebDesignYorkPage() {
@@ -118,9 +126,10 @@ export default function WebDesignYorkPage() {
             <span className="tt-hw tt-hw-g">in York.</span>
           </h1>
           <p className="tt-hero-sub">
-            Looking for web design in York? I&#x27;m Hannah, and I design and build fast, friendly
-            websites, online shops and web apps for small businesses in York and across the UK. Clear
-            prices, no jargon, and training always included so you can run it yourself.
+            Looking for web design and development in York? I&#x27;m Hannah, a web designer and
+            developer, and I design and build fast, friendly websites, online shops and web apps for
+            small businesses in York and across the UK. Clear prices, no jargon, and training always
+            included so you can run it yourself.
           </p>
           <div className="hero-actions">
             <a
