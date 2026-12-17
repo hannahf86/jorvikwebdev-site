@@ -30,7 +30,7 @@ const JSON_LD = {
     email: "hello@jorvikweb.dev",
     logo: {
       "@type": "ImageObject",
-      url: "https://cdn.prod.website-files.com/69a5814c0b7dbd384048041e/69a5926cebd7c363f7668328_Logo-Text.webp",
+      url: "https://www.jorvikweb.dev/images/Logo.svg",
       caption: "Jorvik Web Dev Logo which is an outline of a decorative viking helmet",
     },
     sameAs: [
@@ -47,19 +47,13 @@ const JSON_LD = {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "/",
+        item: "https://www.jorvikweb.dev",
       },
       {
         "@type": "ListItem",
         position: 2,
-        name: "Legal",
-        item: "/legal",
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
         name: "Cookie Policy",
-        item: "/legal/cookie-policy-jorvik-web-dev",
+        item: "https://www.jorvikweb.dev/legal/cookie-policy-jorvik-web-dev",
       },
     ],
   },

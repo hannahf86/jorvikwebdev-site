@@ -174,7 +174,6 @@ summary:focus-visible {
 /* --- Accessibility: bold the white button text on brand-coloured fills.
        Bold weight improves legibility of white-on-green/teal buttons (most
        buttons are already 700; these two were 500). --- */
-.primary-btn,
 .secondary-btn {
   font-weight: 700;
 }
@@ -470,24 +469,7 @@ summary:focus-visible {
   }
 }
 
-/* ===== Pain card: orange-tick bullet list (replaces a card paragraph) ===== */
-.card-ticks {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.7rem;
-}
-.card-ticks li {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.6rem;
-  color: #555;
-  font-family: Lato, sans-serif;
-  font-size: 1rem;
-  line-height: 1.5;
-}
+/* ===== Pain card: orange tick icon on bullet items ===== */
 .card-tick {
   flex: 0 0 auto;
   margin-top: 0.1rem;
@@ -510,26 +492,6 @@ summary:focus-visible {
   letter-spacing: 0.02em;
   text-transform: uppercase;
   line-height: 1.1;
-}
-
-/* Services panel: "Choose how you pay" intro block above the price cards */
-.pay-intro {
-  margin: 0.25rem 0 3.25rem;
-}
-.pay-intro-h {
-  margin: 0 0 0.35rem;
-  font-family: "Maven Pro", sans-serif;
-  font-weight: 800;
-  font-size: 1.3rem;
-  color: #262626;
-}
-.pay-intro-p {
-  margin: 0;
-  max-width: 46rem;
-  font-family: Lato, sans-serif;
-  font-size: 1rem;
-  line-height: 1.6;
-  color: #555;
 }
 
 /* About portrait caption - more breathing room between lines */
@@ -639,8 +601,7 @@ summary:focus-visible {
 }
 
 /* Muted #666 strap/footnote text -> normal dark body colour */
-.panel-strap,
-.panel-footnote {
+.panel-strap {
   color: #0c0702;
 }
 
@@ -876,4 +837,24 @@ section[id] {
   .pay-way-p {
     font-size: 1rem;
   }
+}
+
+/* /web-design-york: York Minster local figure */
+.york-figure {
+  margin: 2rem auto 0;
+  max-width: 340px;
+  text-align: center;
+}
+.york-img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  display: block;
+}
+.york-cap {
+  margin-top: 0.85rem;
+  font-family: Lato, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #555;
 }
