@@ -7,9 +7,9 @@ export const SITE = {
   name: "Jorvik Web Dev",
   /** Canonical host - www (the apex 308-redirects to www on the live site). */
   url: "https://www.jorvikweb.dev",
-  defaultTitle: "Web Design & Digital Solutions in York | Jorvik Web Dev",
+  defaultTitle: "Web Design and Development in York | Jorvik Web Dev",
   defaultDescription:
-    "York-based UX engineer building websites, web apps and bespoke software for UK small businesses. Shopify, Wix, Webflow and custom builds. No jargon, no surprises.",
+    "Web design and development in York for small businesses. I design and build fast, friendly websites, online shops and web apps on Shopify, Wix, Webflow or custom. No jargon, no surprises.",
   /** Public-facing email (standardised to .dev - the old site had a stray .co.uk in some JSON-LD). */
   email: "hello@jorvikweb.dev",
   /** Where contact-form submissions are emailed. */
@@ -46,6 +46,7 @@ export const NAV_CARD_LINKS = [
 export const FOOTER_LINKS_MAIN = [
   { label: SITE.email, href: `mailto:${SITE.email}` },
   { label: "Services", href: "/#services" },
+  { label: "Web design in York", href: "/web-design-york" },
   { label: "E-commerce", href: "/ecommerce" },
   { label: "App Development", href: "/app-development" },
   { label: "Automation", href: "/automation" },

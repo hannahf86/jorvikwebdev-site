@@ -52,9 +52,9 @@ export function ServicePage({ pkg }: { pkg: ServicePackage }) {
             <a target="_blank" rel="noopener noreferrer" href={SITE.calendly} className="btn-primary">
               Book a free chat →
             </a>
-            <a href="/#services" className="btn-ghost">
+            <Link href="/#services" className="btn-ghost">
               See all packages
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -85,6 +85,19 @@ export function ServicePage({ pkg }: { pkg: ServicePackage }) {
               </div>
             ))}
           </div>
+          {pkg.category === "Web Design" ? (
+            <p className="sec-intro">
+              Based in York? See how I approach{" "}
+              <Link href="/web-design-york" className="link-6">
+                web design and development in York
+              </Link>
+              , or browse{" "}
+              <Link href="/portfolio" className="link-6">
+                recent projects
+              </Link>
+              .
+            </p>
+          ) : null}
         </div>
       </section>
 
