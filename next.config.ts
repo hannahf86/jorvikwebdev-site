@@ -12,6 +12,20 @@ const nextConfig: NextConfig = {
       { source: "/services/custom", destination: "/app-development", permanent: true },
     ];
   },
+  async headers() {
+    // Keep non-canonical hosts out of Google's index so www.jorvikweb.dev is
+    // the only indexable version and can't be reported as a duplicate. This
+    // targets the *.vercel.app deployment URL (and preview deploys); the
+    // canonical host www.jorvikweb.dev never matches, so the live site is
+    // unaffected.
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: ".*\\.vercel\\.app" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
+    ];
+  },
 };
 
 export default nextConfig;
