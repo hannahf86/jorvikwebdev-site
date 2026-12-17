@@ -1,5 +1,6 @@
 /* ===== PAGE: Portfolio (/portfolio) ===== */
 
+import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { PortfolioGallery, type PortfolioGroup } from "@/components/sections/PortfolioGallery";
 
@@ -75,6 +76,42 @@ export default function PortfolioPage() {
           </h1>
           <p className="tt-hero-sub">
             A few recent website and app designs. Click any one to see it full length.
+          </p>
+        </div>
+      </section>
+
+      <section className="blog-sec-01">
+        <div className="wrap">
+          <div className="eyebrow">About this work</div>
+          <h2 className="sec-title">
+            Websites and apps, <span className="text-span-71">built around people</span>
+          </h2>
+          <p className="sec-intro">
+            The work here spans small business websites, online shops and bespoke web apps, for
+            clients in York and right across the UK. Some needed a simple, fast launch; others needed
+            a content system, an online shop, or custom software built from scratch. What they all
+            have in common is that each one was designed and built by one person, around the people
+            who actually use it.
+          </p>
+          <p className="sec-intro">
+            If you&apos;d like something similar, or you&apos;re not sure what you need yet,{" "}
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="https://calendly.com/hannah-jwd/30min"
+              className="link-6"
+            >
+              book a free chat
+            </a>{" "}
+            and I&apos;ll talk you through the options. You can also read the full story behind{" "}
+            <Link href="/work/mirian" className="link-6">
+              Mirian, a debt tracker app
+            </Link>{" "}
+            and{" "}
+            <Link href="/work/jwd-portal" className="link-6">
+              my own client portal
+            </Link>
+            .
           </p>
         </div>
       </section>

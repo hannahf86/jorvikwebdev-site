@@ -6,7 +6,7 @@
 
 import Link from "next/link";
 import { SITE } from "@/lib/site";
-import { getPackage, RELATED_SERVICES, type ServicePackage } from "@/lib/services";
+import { getPackage, RELATED_SERVICES, SERVICE_DETAILS, type ServicePackage } from "@/lib/services";
 import { ServiceIcon } from "@/components/sections/services/ServiceIcon";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/jsonLd";
@@ -71,6 +71,14 @@ export function ServicePage({ pkg }: { pkg: ServicePackage }) {
           </div>
         </div>
       </section>
+
+      {SERVICE_DETAILS[pkg.slug] ? (
+        <section className="blog-sec-01">
+          <div className="wrap">
+            <p className="sec-intro">{SERVICE_DETAILS[pkg.slug]}</p>
+          </div>
+        </section>
+      ) : null}
 
       <section className="sec-pain">
         <div className="wrap">
