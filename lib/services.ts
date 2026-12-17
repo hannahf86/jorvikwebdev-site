@@ -195,6 +195,19 @@ export const SERVICE_PACKAGES: ServicePackage[] = [
   },
 ];
 
+/** Hand-picked related packages per slug, for cross-linking the service pages. */
+export const RELATED_SERVICES: Record<string, string[]> = {
+  fasttrack: ["brochure", "seo-repair", "watch"],
+  brochure: ["fasttrack", "ux-deep-dive", "grow"],
+  "ux-snapshot": ["ux-deep-dive", "seo-repair", "fasttrack"],
+  "ux-deep-dive": ["ux-snapshot", "keyword-research", "brochure"],
+  "seo-repair": ["keyword-research", "ux-snapshot", "brochure"],
+  "keyword-research": ["seo-repair", "ux-deep-dive", "brochure"],
+  watch: ["maintain", "grow", "fasttrack"],
+  maintain: ["watch", "grow", "brochure"],
+  grow: ["maintain", "watch", "seo-repair"],
+};
+
 export function getPackage(slug: string): ServicePackage | undefined {
   return SERVICE_PACKAGES.find((p) => p.slug === slug);
 }

@@ -8,6 +8,7 @@ import { SITE } from "@/lib/site";
 
 const PATHS = [
   "/",
+  "/web-design-york",
   "/find-my-web-design-service",
   "/latest-news",
   "/app-development",

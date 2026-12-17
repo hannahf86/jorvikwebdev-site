@@ -329,7 +329,7 @@ export default function UxDesignForSmallBusinessOwnersPage() {
         <div className="tt-wrap">
           <div className="tt-cta-inner">
             <h2 className="tt-cta-title">Want someone to just <span className="tt-cta-hl">do it for you?</span></h2>
-            <p className="tt-cta-sub">Reading about UX design and SEO is one thing. Having it sorted while you focus on running your business is another. That&#x27;s what we&#x27;re here for.</p>
+            <p className="tt-cta-sub">Reading about UX is one thing, having it reviewed is another. My <Link href="/services/ux-snapshot" className="link-6">UX Snapshot</Link> gives you a prioritised list of fixes, and the <Link href="/services/ux-deep-dive" className="link-6">UX Deep Dive</Link> digs into what your visitors actually do.</p>
             <div className="tt-cta-row">
               <a target="_blank" rel="noopener noreferrer" href="https://calendly.com/hannah-jwd/30min" className="tt-cta-btn">Book a free chat →</a>
               <Link href="/resources" className="tt-cta-btn tt-cta-btn-ghost">Grab a free resource</Link>

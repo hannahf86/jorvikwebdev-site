@@ -10,6 +10,29 @@ const nextConfig: NextConfig = {
       // The Custom package was split into dedicated e-commerce, app and automation
       // pages; 301 the old URL to app development so links and rankings aren't lost.
       { source: "/services/custom", destination: "/app-development", permanent: true },
+      // Old Webflow URLs still crawled by Google (from the Search Console 404
+      // report); 301 each to its current equivalent so links and any ranking
+      // signal aren't lost.
+      { source: "/legal", destination: "/legal/privacy-policy", permanent: true },
+      { source: "/blog", destination: "/tips-tricks", permanent: true },
+      { source: "/contact", destination: "/#contact", permanent: true },
+      { source: "/about-jorvik-web-dev", destination: "/#about", permanent: true },
+      { source: "/services/seo-packages", destination: "/services/seo-repair", permanent: true },
+      { source: "/free-seo-audit-report-jorvik-web-dev", destination: "/services/seo-repair", permanent: true },
+    ];
+  },
+  async headers() {
+    // Keep non-canonical hosts out of Google's index so www.jorvikweb.dev is
+    // the only indexable version and can't be reported as a duplicate. This
+    // targets the *.vercel.app deployment URL (and preview deploys); the
+    // canonical host www.jorvikweb.dev never matches, so the live site is
+    // unaffected.
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: ".*\\.vercel\\.app" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
     ];
   },
 };

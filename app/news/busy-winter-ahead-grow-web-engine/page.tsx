@@ -207,7 +207,7 @@ export default function BusyWinterPostPage() {
         <div className="tt-wrap">
           <div className="tt-cta-inner">
             <h2 className="tt-cta-title">Want someone to just <span className="tt-cta-hl">do it for you?</span></h2>
-            <p className="tt-cta-sub">Can&#x27;t wait for an event? If your website needs sorting now, let&#x27;s have a chat and get it moving.</p>
+            <p className="tt-cta-sub">Can&#x27;t wait for an event? If your website needs sorting now, let&#x27;s have a chat and get it moving. For ongoing, strategic updates, there&#x27;s also my <Link href="/services/grow" className="link-6">Grow care plan</Link>.</p>
             <div className="tt-cta-row">
               <a target="_blank" rel="noopener noreferrer" href={CALENDLY} className="tt-cta-btn">Book a free chat →</a>
               <Link href="/resources" className="tt-cta-btn tt-cta-btn-ghost">Grab a free resource</Link>

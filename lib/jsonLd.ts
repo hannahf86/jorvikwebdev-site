@@ -74,3 +74,35 @@ export function creativeWorkJsonLd(cw: {
     },
   };
 }
+
+/**
+ * Build a Service node for a landing page. The provider references the homepage
+ * ProfessionalService entity by @id so the whole site describes one business
+ * rather than duplicating the organisation. No address or review markup here.
+ */
+export function serviceJsonLd(opts: {
+  name: string;
+  description: string;
+  path: string;
+  serviceType: string;
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: opts.name,
+    description: opts.description,
+    serviceType: opts.serviceType,
+    url: `${SITE.url}${opts.path}`,
+    inLanguage: "en",
+    provider: {
+      "@type": ["ProfessionalService", "Organization"],
+      "@id": `${SITE.url}/#jorvik`,
+      name: SITE.name,
+      url: `${SITE.url}/`,
+    },
+    areaServed: [
+      { "@type": "City", name: "York" },
+      { "@type": "Country", name: "United Kingdom" },
+    ],
+  };
+}

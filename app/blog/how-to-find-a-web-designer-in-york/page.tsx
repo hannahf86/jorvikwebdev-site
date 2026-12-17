@@ -256,7 +256,15 @@ export default function FindWebDesignerYorkPage() {
             <Link href="/#services" className="link-6">
               services and pricing
             </Link>{" "}
-            section.
+            section, from a{" "}
+            <Link href="/services/fasttrack" className="link-6">
+              FastTrack website
+            </Link>{" "}
+            for a quick launch to a larger{" "}
+            <Link href="/services/brochure" className="link-6">
+              Brochure website
+            </Link>
+            .
           </p>
         </div>
       </section>

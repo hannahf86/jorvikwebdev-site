@@ -194,7 +194,11 @@ export default function WebsiteAccessibilityChecklistPage() {
             &quot;Click here&quot; and &quot;Read more&quot; mean nothing on their own. Screen reader
             users often pull up a list of every link on a page, and a list of twelve &quot;Read
             more&quot; links helps no one. &quot;Read our pricing guide&quot; or &quot;See the full
-            menu&quot; tells everyone, including Google, what&apos;s on the other side.
+            menu&quot; tells everyone, including Google, what&apos;s on the other side. Clear structure like this is part of good SEO too, which is exactly what my{" "}
+            <Link href="/services/seo-repair" className="link-6">
+              SEO Repair
+            </Link>{" "}
+            service tidies up.
           </p>
 
           <h3 className="tip-h3">6. Forms have proper, visible labels</h3>

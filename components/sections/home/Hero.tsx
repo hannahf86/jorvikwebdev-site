@@ -7,8 +7,8 @@ export function Hero() {
       <div className="hero-grid">
         <div>
           <div className="hero-eyebrow">Web design studio · York, UK</div>
-          <h1 className="hero-title"><span className="hero-line"><span className="hw-white">Websites</span></span><span className="hero-line"><span className="hw-green">that work</span></span><span className="hero-line"><span className="hw-teal">for</span> <span className="hw-orange">you</span></span></h1>
-          <p className="hero-sub">I&#x27;m a York-based UX engineer. I design and build websites, web apps and bespoke software, on Shopify, Wix, Webflow or fully custom, that help your customers reach their goals quickly and make running your business that much easier. For small businesses across the UK.</p>
+          <h1 className="hero-title"><span className="hero-line"><span className="hw-white">Web design &amp;</span></span>{" "}<span className="hero-line"><span className="hw-green">development</span></span>{" "}<span className="hero-line"><span className="hw-teal">in York that</span></span>{" "}<span className="hero-line"><span className="hw-orange">works for you</span></span></h1>
+          <p className="hero-sub">Web design and development in York for small businesses across the UK. I design and build websites, web apps and bespoke software, on Shopify, Wix, Webflow or fully custom, that help your customers reach their goals and make running your business that much easier.</p>
           <div className="hero-actions">
             <a target="_blank" rel="noopener noreferrer" href="https://calendly.com/hannah-jwd/30min" className="btn-primary">Book a free chat →</a>
             <a href="#services" className="btn-ghost">See pricing</a>
