@@ -10,7 +10,7 @@ import "@/styles/vendor/pages/blog__ux-design-for-small-business-owners.css";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 
 export const metadata = pageMetadata({
@@ -29,6 +29,16 @@ export default function UxDesignForSmallBusinessOwnersPage() {
           { name: "Tips & Tricks", path: "/tips-tricks" },
           { name: "UX Design for Small Business Owners", path: "/blog/ux-design-for-small-business-owners" },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          type: "BlogPosting",
+          headline: "UX Design for Small Business Owners",
+          description:
+            "A plain-English guide to UX design for small business owners: the simple principles that turn website visitors into customers.",
+          path: "/blog/ux-design-for-small-business-owners",
+          image: "/images/ux-design---no-bg.webp",
+        })}
       />
       <section className="tt-hero">
         <div className="tt-wrap">

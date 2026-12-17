@@ -9,7 +9,7 @@
 import "@/styles/vendor/pages/news__lx-foundry-experience-day-patch-york.css";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { NewsletterCta } from "@/components/sections/home/NewsletterCta";
 
 export const metadata = pageMetadata({
@@ -28,6 +28,17 @@ export default function LxFoundryExperienceDayPatchYorkPage() {
           { name: "Latest News", path: "/latest-news" },
           { name: "LX Foundry Experience Day", path: "/news/lx-foundry-experience-day-patch-york" },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          type: "NewsArticle",
+          headline: "LX Foundry Experience Day at Patch, York",
+          description:
+            "Highlights from the LX Foundry experience day at Patch, York: what it was like and what small businesses can take from it.",
+          path: "/news/lx-foundry-experience-day-patch-york",
+          image: "/images/web-design-york-illustration.webp",
+          datePublished: "2026-07-07",
+        })}
       />
       <section className="tt-hero">
         <div className="tt-wrap">

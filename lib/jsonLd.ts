@@ -85,8 +85,11 @@ export function serviceJsonLd(opts: {
   description: string;
   path: string;
   serviceType: string;
+  /** Starting price as a bare number string, e.g. "495". Adds an Offer when set. */
+  price?: string;
+  priceCurrency?: string;
 }) {
-  return {
+  const node: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Service",
     name: opts.name,
@@ -105,4 +108,47 @@ export function serviceJsonLd(opts: {
       { "@type": "Country", name: "United Kingdom" },
     ],
   };
+  if (opts.price) {
+    node.offers = {
+      "@type": "Offer",
+      price: opts.price,
+      priceCurrency: opts.priceCurrency ?? "GBP",
+      url: `${SITE.url}${opts.path}`,
+    };
+  }
+  return node;
+}
+
+/**
+ * Build a BlogPosting/NewsArticle node for an article page. Author is Hannah,
+ * publisher is Jorvik Web Dev. datePublished is optional: the evergreen blog
+ * posts carry no date, while the news posts pass their real publish date.
+ */
+export function articleJsonLd(a: {
+  type?: "BlogPosting" | "NewsArticle";
+  headline: string;
+  description: string;
+  path: string;
+  image: string;
+  datePublished?: string;
+}) {
+  const node: Record<string, unknown> = {
+    "@context": "https://schema.org",
+    "@type": a.type ?? "BlogPosting",
+    headline: a.headline,
+    description: a.description,
+    image: `${SITE.url}${a.image}`,
+    url: `${SITE.url}${a.path}`,
+    mainEntityOfPage: `${SITE.url}${a.path}`,
+    inLanguage: "en",
+    author: { "@type": "Person", name: "Hannah Feehan", url: SITE.developerPortfolio },
+    publisher: {
+      "@type": "Organization",
+      name: SITE.name,
+      url: `${SITE.url}/`,
+      logo: { "@type": "ImageObject", url: `${SITE.url}/images/Logo.svg` },
+    },
+  };
+  if (a.datePublished) node.datePublished = a.datePublished;
+  return node;
 }

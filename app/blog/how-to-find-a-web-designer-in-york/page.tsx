@@ -8,7 +8,7 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { TipsOutro } from "@/components/sections/tips/TipsOutro";
 
 const CALENDLY = "https://calendly.com/hannah-jwd/30min";
@@ -32,6 +32,16 @@ export default function FindWebDesignerYorkPage() {
             path: "/blog/how-to-find-a-web-designer-in-york",
           },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          type: "BlogPosting",
+          headline: "How to Find a Good Web Designer in York (Plain-English Guide)",
+          description:
+            "A plain-English guide to finding and choosing a reliable web designer in York: what to look for, the questions to ask, the red flags to avoid, and what to budget.",
+          path: "/blog/how-to-find-a-web-designer-in-york",
+          image: "/images/JWD---Tips.svg",
+        })}
       />
 
       <section className="tt-hero">

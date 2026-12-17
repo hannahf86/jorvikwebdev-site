@@ -8,7 +8,7 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { TipsOutro } from "@/components/sections/tips/TipsOutro";
 
 const CALENDLY = "https://calendly.com/hannah-jwd/30min";
@@ -29,6 +29,16 @@ export default function ContactFormBestPracticesPage() {
           { name: "Tips & Tricks", path: "/tips-tricks" },
           { name: "Why nobody finishes your contact form", path: "/blog/contact-form-best-practices" },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          type: "BlogPosting",
+          headline: "Contact Form Best Practices: Get More Enquiries From Your Website",
+          description:
+            "Getting visitors but no enquiries? Your contact form could be the problem. 12 contact form best practices to help small businesses get more leads.",
+          path: "/blog/contact-form-best-practices",
+          image: "/images/JWD---Tips.svg",
+        })}
       />
       <section className="tt-hero">
         <div className="tt-wrap">

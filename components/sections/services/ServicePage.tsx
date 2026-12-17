@@ -9,7 +9,7 @@ import { SITE } from "@/lib/site";
 import { getPackage, RELATED_SERVICES, type ServicePackage } from "@/lib/services";
 import { ServiceIcon } from "@/components/sections/services/ServiceIcon";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/jsonLd";
 
 function ctaSub(pkg: ServicePackage): string {
   if (pkg.price === "Get in touch") {
@@ -30,6 +30,7 @@ export function ServicePage({ pkg }: { pkg: ServicePackage }) {
   const related = (RELATED_SERVICES[pkg.slug] ?? [])
     .map((slug) => getPackage(slug))
     .filter((p): p is ServicePackage => Boolean(p));
+  const price = pkg.price.match(/£([\d,]+)/)?.[1].replace(/,/g, "");
   return (
     <>
       <JsonLd
@@ -37,6 +38,15 @@ export function ServicePage({ pkg }: { pkg: ServicePackage }) {
           { name: "Home", path: "/" },
           { name: pkg.name, path: `/services/${pkg.slug}` },
         ])}
+      />
+      <JsonLd
+        data={serviceJsonLd({
+          name: pkg.name,
+          description: pkg.intro,
+          path: `/services/${pkg.slug}`,
+          serviceType: pkg.category,
+          ...(price ? { price } : {}),
+        })}
       />
       <section className="tt-hero">
         <div className="tt-wrap">

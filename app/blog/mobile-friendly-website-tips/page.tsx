@@ -8,7 +8,7 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { TipsOutro } from "@/components/sections/tips/TipsOutro";
 
 const CALENDLY = "https://calendly.com/hannah-jwd/30min";
@@ -29,6 +29,16 @@ export default function MobileFriendlyWebsitePage() {
           { name: "Tips & Tricks", path: "/tips-tricks" },
           { name: "Your website on a phone: the thumb test", path: "/blog/mobile-friendly-website-tips" },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          type: "BlogPosting",
+          headline: "Is Your Website Mobile Friendly? 10 Tips for Small Businesses",
+          description:
+            "Most of your visitors are on their phones. Try the thumb test and 10 simple tips to make your small business website properly mobile friendly.",
+          path: "/blog/mobile-friendly-website-tips",
+          image: "/images/JWD---Computer.webp",
+        })}
       />
       <section className="tt-hero">
         <div className="tt-wrap">

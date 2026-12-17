@@ -8,7 +8,7 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { TipsOutro } from "@/components/sections/tips/TipsOutro";
 
 const CALENDLY = "https://calendly.com/hannah-jwd/30min";
@@ -29,6 +29,16 @@ export default function AppVsWebsitePage() {
           { name: "Tips & Tricks", path: "/tips-tricks" },
           { name: "Do you need an app, or just a better website?", path: "/blog/app-vs-website-small-business" },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          type: "BlogPosting",
+          headline: "App vs Website for Small Business: Which Do You Actually Need?",
+          description:
+            "Thinking about an app for your small business? Compare apps, websites and progressive web apps (PWAs) in plain English before you spend a penny.",
+          path: "/blog/app-vs-website-small-business",
+          image: "/images/JWD---Computer.webp",
+        })}
       />
       <section className="tt-hero">
         <div className="tt-wrap">

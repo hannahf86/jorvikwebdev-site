@@ -8,7 +8,7 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { TipsOutro } from "@/components/sections/tips/TipsOutro";
 
 const CALENDLY = "https://calendly.com/hannah-jwd/30min";
@@ -45,6 +45,16 @@ export default function ZapierAutomationsPage() {
             path: "/blog/zapier-automations-for-small-business",
           },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          type: "BlogPosting",
+          headline: "10 Small Business Jobs You Can Automate With AI This Week",
+          description:
+            "Ten boring small business jobs you can hand to Zapier and AI this week, from lead alerts to chasing invoices, each with a prompt to copy. Plain English, no jargon.",
+          path: "/blog/zapier-automations-for-small-business",
+          image: "/images/automation-robot.webp",
+        })}
       />
 
       <section className="tt-hero">

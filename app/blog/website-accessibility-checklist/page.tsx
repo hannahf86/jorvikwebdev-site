@@ -9,7 +9,7 @@
 import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd } from "@/lib/jsonLd";
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/jsonLd";
 import { TipsOutro } from "@/components/sections/tips/TipsOutro";
 
 const CALENDLY = "https://calendly.com/hannah-jwd/30min";
@@ -30,6 +30,16 @@ export default function WebsiteAccessibilityChecklistPage() {
           { name: "Tips & Tricks", path: "/tips-tricks" },
           { name: "Is your website accessible?", path: "/blog/website-accessibility-checklist" },
         ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          type: "BlogPosting",
+          headline: "Website Accessibility Checklist for Small Businesses (UK)",
+          description:
+            "A plain-English website accessibility checklist for UK small businesses. 10 quick checks you can do today, no jargon and no expensive audit needed.",
+          path: "/blog/website-accessibility-checklist",
+          image: "/images/JWD---Tips.svg",
+        })}
       />
       <section className="tt-hero">
         <div className="tt-wrap">
