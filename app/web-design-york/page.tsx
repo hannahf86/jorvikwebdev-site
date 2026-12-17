@@ -162,6 +162,26 @@ export default function WebDesignYorkPage() {
         </div>
       </section>
 
+      <section className="blog-sec-01">
+        <div className="wrap">
+          <figure className="york-figure">
+            <img
+              src="/images/york-minster-cathedral-view.webp"
+              srcSet="/images/york-minster-cathedral-view-p-500.webp 500w, /images/york-minster-cathedral-view-p-800.webp 800w, /images/york-minster-cathedral-view-p-1080.webp 1080w, /images/york-minster-cathedral-view.webp 1542w"
+              sizes="(max-width: 600px) 86vw, 340px"
+              width={1542}
+              height={2048}
+              loading="lazy"
+              alt="York Minster, in the heart of York where I design and build websites for small businesses"
+              className="york-img"
+            />
+            <figcaption className="york-cap">
+              Proudly based in York, working with small businesses here and right across the UK.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
       <section id="services" className="blog-sec-02">
         <div className="wrap">
           <div className="eyebrow">Services &amp; prices</div>

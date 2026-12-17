@@ -838,3 +838,23 @@ section[id] {
     font-size: 1rem;
   }
 }
+
+/* /web-design-york: York Minster local figure */
+.york-figure {
+  margin: 2rem auto 0;
+  max-width: 340px;
+  text-align: center;
+}
+.york-img {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  display: block;
+}
+.york-cap {
+  margin-top: 0.85rem;
+  font-family: Lato, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #555;
+}
