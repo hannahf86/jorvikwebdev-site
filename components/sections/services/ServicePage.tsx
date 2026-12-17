@@ -6,7 +6,7 @@
 
 import Link from "next/link";
 import { SITE } from "@/lib/site";
-import type { ServicePackage } from "@/lib/services";
+import { getPackage, RELATED_SERVICES, type ServicePackage } from "@/lib/services";
 import { ServiceIcon } from "@/components/sections/services/ServiceIcon";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/jsonLd";
@@ -27,6 +27,9 @@ function ctaSub(pkg: ServicePackage): string {
 }
 
 export function ServicePage({ pkg }: { pkg: ServicePackage }) {
+  const related = (RELATED_SERVICES[pkg.slug] ?? [])
+    .map((slug) => getPackage(slug))
+    .filter((p): p is ServicePackage => Boolean(p));
   return (
     <>
       <JsonLd
@@ -95,6 +98,20 @@ export function ServicePage({ pkg }: { pkg: ServicePackage }) {
               <Link href="/portfolio" className="link-6">
                 recent projects
               </Link>
+              .
+            </p>
+          ) : null}
+          {related.length ? (
+            <p className="sec-intro">
+              You might also like{" "}
+              {related.map((r, i) => (
+                <span key={r.slug}>
+                  {i > 0 ? (i === related.length - 1 ? " or " : ", ") : ""}
+                  <Link href={`/services/${r.slug}`} className="link-6">
+                    {r.name}
+                  </Link>
+                </span>
+              ))}
               .
             </p>
           ) : null}

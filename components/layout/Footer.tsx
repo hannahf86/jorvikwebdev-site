@@ -5,10 +5,11 @@
    ============================================================================= */
 
 import Link from "next/link";
-import { FOOTER_LINKS_MAIN, FOOTER_LINKS_LEGAL } from "@/lib/site";
+import { FOOTER_LINKS_MAIN, FOOTER_LINKS_SERVICES, FOOTER_LINKS_LEGAL } from "@/lib/site";
 
 type FooterLink =
   | (typeof FOOTER_LINKS_MAIN)[number]
+  | (typeof FOOTER_LINKS_SERVICES)[number]
   | (typeof FOOTER_LINKS_LEGAL)[number];
 
 function renderFooterLink(link: FooterLink) {
@@ -46,6 +47,9 @@ export function Footer() {
         <div className="footer-cols">
           <ul role="list" className="footer-links footer-col">
             {FOOTER_LINKS_MAIN.map(renderFooterLink)}
+          </ul>
+          <ul role="list" className="footer-links footer-col">
+            {FOOTER_LINKS_SERVICES.map(renderFooterLink)}
           </ul>
           <ul role="list" className="footer-links footer-col">
             {FOOTER_LINKS_LEGAL.map(renderFooterLink)}

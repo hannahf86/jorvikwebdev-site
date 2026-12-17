@@ -55,6 +55,19 @@ export const FOOTER_LINKS_MAIN = [
   { label: "Developer portfolio", href: SITE.developerPortfolio, external: true },
 ] as const;
 
+/** Footer links - services column (descriptive anchors to every service page). */
+export const FOOTER_LINKS_SERVICES = [
+  { label: "FastTrack website", href: "/services/fasttrack" },
+  { label: "Brochure website", href: "/services/brochure" },
+  { label: "UX Snapshot review", href: "/services/ux-snapshot" },
+  { label: "UX Deep Dive research", href: "/services/ux-deep-dive" },
+  { label: "SEO Repair", href: "/services/seo-repair" },
+  { label: "Keyword Research", href: "/services/keyword-research" },
+  { label: "Watch care plan", href: "/services/watch" },
+  { label: "Maintain care plan", href: "/services/maintain" },
+  { label: "Grow care plan", href: "/services/grow" },
+] as const;
+
 /** Footer links - right column (legal). */
 export const FOOTER_LINKS_LEGAL = [
   { label: "Privacy Policy", href: "/legal/privacy-policy" },

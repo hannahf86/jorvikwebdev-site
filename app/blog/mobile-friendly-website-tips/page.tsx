@@ -205,7 +205,11 @@ export default function MobileFriendlyWebsitePage() {
             On mobile, a three-column section becomes one long column. Sometimes that&apos;s fine.
             Sometimes it means people scroll past ten paragraphs before they reach your contact button.
             Look at the order of things on mobile, and move the important stuff up. Hide what
-            isn&apos;t needed, or tuck it into an accordion.
+            isn&apos;t needed, or tuck it into an accordion. Not sure what to cut? A{" "}
+            <Link href="/services/ux-snapshot" className="link-6">
+              UX Snapshot review
+            </Link>{" "}
+            gives you a prioritised list of what to fix first.
           </p>
           <h3 className="tip-h3">10. Avoid hover-only features</h3>
           <p className="sec-intro">
