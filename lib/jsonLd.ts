@@ -102,6 +102,14 @@ export function serviceJsonLd(opts: {
       "@id": `${SITE.url}/#jorvik`,
       name: SITE.name,
       url: `${SITE.url}/`,
+      // Minimal address (no street) so each page's provider is a valid
+      // LocalBusiness node standalone; matches the homepage org.
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "York",
+        addressRegion: "North Yorkshire",
+        addressCountry: "GB",
+      },
     },
     areaServed: [
       { "@type": "City", name: "York" },
