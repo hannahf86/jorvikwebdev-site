@@ -279,7 +279,11 @@ export default function WebsiteCostYorkPage() {
           </p>
           <p className="sec-intro">
             The real cost of DIY is your time. If you&apos;ve spent four Sunday evenings trying to line
-            up a button, it may be time to hand it over.
+            up a button, it may be time to hand it over. I&apos;ve weighed up both routes in{" "}
+            <Link href="/blog/website-builder-vs-web-designer-york" className="link-6">
+              website builder vs web designer in York
+            </Link>
+            .
           </p>
           <p className="sec-intro">
             When you get to that point,{" "}

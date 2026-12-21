@@ -36,6 +36,33 @@ export default function TipsTricksPage() {
           <h2 className="tt-sec-title">Latest <span className="tt-hl-g">posts</span></h2>
           <div className="div-block-15">
             <div className="tt-blog-card">
+              <div className="tt-blog-thumb"><img src="/images/automation-robot.webp" loading="lazy" sizes="(max-width: 1080px) 100vw, 1080px" srcSet="/images/automation-robot-p-500.webp 500w, /images/automation-robot-p-800.webp 800w, /images/automation-robot.webp 1080w" alt="" className="image-16" /></div>
+              <div className="tt-blog-body">
+                <div className="tt-blog-meta">Business</div>
+                <h3 className="tt-blog-title">Can AI build my website?</h3>
+                <p className="tt-blog-excerpt">Yes, it can build a decent first version. But finished-looking isn&#x27;t finished. What AI tools get right and wrong, whether Google minds, and when you still need a person, from a designer who uses AI daily.</p>
+                <Link href="/blog/can-ai-build-my-website" className="tt-blog-footer"><span>Read more →</span></Link>
+              </div>
+            </div>
+            <div className="tt-blog-card">
+              <div className="tt-blog-thumb"><img src="/images/web-design-york-illustration.webp" loading="lazy" sizes="(max-width: 3843px) 100vw, 3843px" srcSet="/images/web-design-york-illustration-p-500.webp 500w, /images/web-design-york-illustration-p-800.webp 800w, /images/web-design-york-illustration-p-1080.webp 1080w, /images/web-design-york-illustration-p-1600.webp 1600w, /images/web-design-york-illustration-p-2000.webp 2000w, /images/web-design-york-illustration-p-2600.webp 2600w, /images/web-design-york-illustration-p-3200.webp 3200w, /images/web-design-york-illustration.webp 3843w" alt="" className="image-16" /></div>
+              <div className="tt-blog-body">
+                <div className="tt-blog-meta">Business</div>
+                <h3 className="tt-blog-title">Freelance web designer vs agency in York</h3>
+                <p className="tt-blog-excerpt">What&#x27;s the real difference between hiring a freelancer and an agency, and which does your business need? An honest look at cost, contact, risk and capacity.</p>
+                <Link href="/blog/freelance-web-designer-vs-agency-york" className="tt-blog-footer"><span>Read more →</span></Link>
+              </div>
+            </div>
+            <div className="tt-blog-card">
+              <div className="tt-blog-thumb"><img src="/images/JWD---Computer.webp" loading="lazy" sizes="(max-width: 2000px) 100vw, 2000px" srcSet="/images/JWD---Computer-p-500.webp 500w, /images/JWD---Computer-p-800.webp 800w, /images/JWD---Computer-p-1080.webp 1080w, /images/JWD---Computer-p-1600.webp 1600w, /images/JWD---Computer.webp 2000w" alt="" className="image-16" /></div>
+              <div className="tt-blog-body">
+                <div className="tt-blog-meta">Business</div>
+                <h3 className="tt-blog-title">Website builder vs web designer in York</h3>
+                <p className="tt-blog-excerpt">Build it yourself on Wix, or hire someone to do it? An honest comparison of cost, time and SEO, including when a builder is genuinely the right call, from someone who builds sites for a living.</p>
+                <Link href="/blog/website-builder-vs-web-designer-york" className="tt-blog-footer"><span>Read more →</span></Link>
+              </div>
+            </div>
+            <div className="tt-blog-card">
               <div className="tt-blog-thumb"><img src="/images/news-web-design.webp" loading="lazy" sizes="(max-width: 2048px) 100vw, 2048px" srcSet="/images/news-web-design-p-500.webp 500w, /images/news-web-design-p-800.webp 800w, /images/news-web-design-p-1080.webp 1080w, /images/news-web-design-p-1600.webp 1600w, /images/news-web-design-p-2000.webp 2000w, /images/news-web-design.webp 2048w" alt="" className="image-16" /></div>
               <div className="tt-blog-body">
                 <div className="tt-blog-meta">Business</div>
