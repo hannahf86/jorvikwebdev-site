@@ -24,6 +24,8 @@ export type ServicePackage = {
   /** For tiered packages: what this builds on. */
   inherits?: { name: string; slug: string };
   features: ServiceFeature[];
+  /** Short Q&A shown on the page and emitted as FAQPage structured data. */
+  faqs?: { q: string; a: string }[];
   metaTitle: string;
   metaDescription: string;
 };
@@ -44,6 +46,20 @@ export const SERVICE_PACKAGES: ServicePackage[] = [
       { title: "One contact form", desc: "A simple, reliable way for visitors to get in touch, straight to your inbox.", icon: "mail" },
       { title: "Copywriting & content", desc: "You provide the words and images; I build the moment they land.", icon: "pencil" },
     ],
+    faqs: [
+      {
+        q: "How quickly can my FastTrack site go live?",
+        a: "About a week, once you've sent me your words and images. Having your content ready is the biggest thing that keeps the build quick.",
+      },
+      {
+        q: "What do I need to provide?",
+        a: "The words and the images. I handle the design, build, on-page and technical SEO, image optimisation and a contact form that goes straight to your inbox.",
+      },
+      {
+        q: "Is £495 the final price?",
+        a: "It's the starting price for up to five pages. I'll confirm your exact price after a free chat, and you can spread the cost over 2 to 6 months rather than paying it all up front.",
+      },
+    ],
     metaTitle: "FastTrack Website (from £495) | Jorvik Web Dev",
     metaDescription:
       "Need a website live in a week? FastTrack is a fast, focused launch for small businesses: up to 5 pages, SEO groundwork and a contact form, from £495.",
@@ -62,6 +78,20 @@ export const SERVICE_PACKAGES: ServicePackage[] = [
       { title: "Easy content management", desc: "Update your blog, team and services yourself, no code required.", icon: "cms" },
       { title: "Integrations", desc: "Connected to the tools you already use, like MailerLite and HubSpot.", icon: "plug" },
     ],
+    faqs: [
+      {
+        q: "How is Brochure different from FastTrack?",
+        a: "Brochure includes everything in FastTrack, plus more pages (8 in total), an easy content management system so you can update the site yourself, and integrations with tools like MailerLite and HubSpot.",
+      },
+      {
+        q: "Can I update the site myself afterwards?",
+        a: "Yes. Brochure is built with an easy content management system, so you can update your blog, team and services without touching any code.",
+      },
+      {
+        q: "How much does Brochure cost?",
+        a: "From £795 for eight pages. I'll give you an exact figure after a free chat, and the cost can be spread over 2 to 6 months.",
+      },
+    ],
     metaTitle: "Brochure Website (from £795) | Jorvik Web Dev",
     metaDescription:
       "The Brochure package: an 8-page small business website with an easy content management system and integrations like MailerLite and HubSpot, from £795.",
@@ -78,6 +108,20 @@ export const SERVICE_PACKAGES: ServicePackage[] = [
       { title: "Personalised report", desc: "A plain-English review of your site that you can actually action.", icon: "report" },
       { title: "Clear, prioritised fixes", desc: "A short list of changes, in order of what will make the biggest difference.", icon: "list" },
       { title: "Honest advice", desc: "Straight talk about your site, never a sales pitch.", icon: "heart" },
+    ],
+    faqs: [
+      {
+        q: "What do I get with a UX Snapshot?",
+        a: "A plain-English report on your current site with a short, prioritised list of the fixes that will make the biggest difference, which you can action yourself.",
+      },
+      {
+        q: "Do I need to be a client already?",
+        a: "No. A UX Snapshot works on any existing site, whoever built it, including sites built on Wix, Squarespace or by another designer.",
+      },
+      {
+        q: "How much is it?",
+        a: "From £195. It's honest advice, never a sales pitch.",
+      },
     ],
     metaTitle: "UX Snapshot Website Review (from £195) | Jorvik Web Dev",
     metaDescription:
@@ -96,6 +140,20 @@ export const SERVICE_PACKAGES: ServicePackage[] = [
       { title: "User flows & pain-point mapping", desc: "Trace the real journeys through your site and find where people drop off.", icon: "route" },
       { title: "Personalised report", desc: "Everything written up with clear, prioritised next steps.", icon: "report" },
       { title: "Advice only, no upsell", desc: "A proper piece of research, with no pressure to buy anything else.", icon: "heart" },
+    ],
+    faqs: [
+      {
+        q: "How is the Deep Dive different from a UX Snapshot?",
+        a: "A Snapshot is a quick, prioritised review you action yourself. The Deep Dive is proper research: competitor and keyword analysis, user research and empathy maps, and user-flow and pain-point mapping, written up with clear next steps.",
+      },
+      {
+        q: "Will you try to sell me a redesign afterwards?",
+        a: "No. The Deep Dive is advice only, with no upsell. You're free to act on the findings however you like.",
+      },
+      {
+        q: "How much does it cost?",
+        a: "From £600, depending on the size of your site and how much research it needs. I'll confirm after a free chat.",
+      },
     ],
     metaTitle: "UX Deep Dive: User Research & Journeys (from £600) | Jorvik Web Dev",
     metaDescription:
@@ -116,6 +174,20 @@ export const SERVICE_PACKAGES: ServicePackage[] = [
       { title: "Report with next steps", desc: "A clear summary of what was done and what to do next.", icon: "report" },
       { title: "No selling, just fixes", desc: "Practical repairs, not a monthly retainer you don't need.", icon: "heart" },
     ],
+    faqs: [
+      {
+        q: "What does SEO Repair actually fix?",
+        a: "The on-page and off-page issues holding your site back: semantic headings and schema, meta titles and descriptions, and the technical problems stopping Google from understanding your pages. You get a report of what was done and what to do next.",
+      },
+      {
+        q: "Is there an ongoing contract?",
+        a: "No. SEO Repair is a one-off piece of work, not a monthly retainer you don't need.",
+      },
+      {
+        q: "How much is it?",
+        a: "From £345, depending on the state of your site. I'll confirm the price after a look and a free chat.",
+      },
+    ],
     metaTitle: "SEO Repair for Small Business Websites (from £345) | Jorvik Web Dev",
     metaDescription:
       "SEO Repair finds out why your website isn't ranking and fixes it: on and off-page SEO, schema, meta tags and a clear report. From £345, no jargon.",
@@ -132,6 +204,20 @@ export const SERVICE_PACKAGES: ServicePackage[] = [
       { title: "Keyword & long-tail list", desc: "The search terms your customers really use, including longer phrases.", icon: "search" },
       { title: "Competitor analysis", desc: "See which terms your competitors rank for, and where the gaps are.", icon: "chart" },
       { title: "Ready-to-use report", desc: "A personalised list you can put straight to work in your content.", icon: "report" },
+    ],
+    faqs: [
+      {
+        q: "What do I get?",
+        a: "A ready-to-use list of the keywords and long-tail phrases your customers actually search for, plus a look at the terms your competitors already rank for.",
+      },
+      {
+        q: "Is the price really fixed?",
+        a: "Yes. Keyword Research is £195, fixed, however big the list turns out to be.",
+      },
+      {
+        q: "Do I need a website already?",
+        a: "No. The research is just as useful if you're planning content or a new site, so you can build around the right terms from the start.",
+      },
     ],
     metaTitle: "Keyword Research for Small Businesses (£195) | Jorvik Web Dev",
     metaDescription:
@@ -152,6 +238,20 @@ export const SERVICE_PACKAGES: ServicePackage[] = [
       { title: "3 day response time", desc: "Need something? You've got a direct line, with a 3-day turnaround.", icon: "clock" },
       { title: "Security monitoring & updates", desc: "Your site kept patched, secure and up to date behind the scenes.", icon: "shield" },
     ],
+    faqs: [
+      {
+        q: "What does the Watch care plan include?",
+        a: "Uptime and security monitoring, behind-the-scenes updates, regular check-ins, and priority access to me with a 3-day response time.",
+      },
+      {
+        q: "Does Watch include changes to my site?",
+        a: "No. Watch keeps your site safe, monitored and up to date, but it doesn't include content changes. If you want updates handled for you, Maintain adds an hour of changes a month.",
+      },
+      {
+        q: "How much is it?",
+        a: "£25 a month, with no long tie-in.",
+      },
+    ],
     metaTitle: "Watch Website Care Plan (£25/mo) | Jorvik Web Dev",
     metaDescription:
       "The Watch care plan keeps your website monitored, secure and up to date, with priority access to Jorvik Web Dev. £25 a month.",
@@ -169,6 +269,20 @@ export const SERVICE_PACKAGES: ServicePackage[] = [
     features: [
       { title: "1 hour of updates a month", desc: "Content tweaks and small changes handled for you, every month.", icon: "refresh" },
       { title: "Monthly summary", desc: "A short note each month of exactly what was done.", icon: "report" },
+    ],
+    faqs: [
+      {
+        q: "What's the difference between Watch and Maintain?",
+        a: "Maintain includes everything in Watch, plus an hour of website updates each month and a short summary of exactly what was done. It's for sites that need regular small changes handled for you.",
+      },
+      {
+        q: "What can the monthly hour be used for?",
+        a: "Content tweaks and small changes: events, bookings, product updates, new photos, that sort of thing.",
+      },
+      {
+        q: "How much is it?",
+        a: "£55 a month.",
+      },
     ],
     metaTitle: "Maintain Website Care Plan (£55/mo) | Jorvik Web Dev",
     metaDescription:
@@ -188,6 +302,20 @@ export const SERVICE_PACKAGES: ServicePackage[] = [
       { title: "Priority response time", desc: "Your requests jump to the front of the queue.", icon: "bolt" },
       { title: "Monthly performance report", desc: "See how your site is doing, in plain English.", icon: "chart" },
       { title: "Quarterly strategy chat", desc: "A regular catch-up to plan what's next for your site.", icon: "chat" },
+    ],
+    faqs: [
+      {
+        q: "What does Grow add over Maintain?",
+        a: "Grow includes everything in Maintain, plus three hours of updates a month, priority response, a monthly performance report in plain English, and a quarterly strategy chat to plan what's next.",
+      },
+      {
+        q: "Who is Grow for?",
+        a: "Businesses that want their website to keep moving forward, with substantial changes each month and someone keeping an eye on how it's performing.",
+      },
+      {
+        q: "How much is it?",
+        a: "£95 a month.",
+      },
     ],
     metaTitle: "Grow Website Care Plan (£95/mo) | Jorvik Web Dev",
     metaDescription:

@@ -9,7 +9,7 @@ import { SITE } from "@/lib/site";
 import { getPackage, RELATED_SERVICES, SERVICE_DETAILS, type ServicePackage } from "@/lib/services";
 import { ServiceIcon } from "@/components/sections/services/ServiceIcon";
 import { JsonLd } from "@/components/JsonLd";
-import { breadcrumbJsonLd, serviceJsonLd } from "@/lib/jsonLd";
+import { breadcrumbJsonLd, serviceJsonLd, faqJsonLd } from "@/lib/jsonLd";
 
 function ctaSub(pkg: ServicePackage): string {
   if (pkg.price === "Get in touch") {
@@ -135,6 +135,28 @@ export function ServicePage({ pkg }: { pkg: ServicePackage }) {
           ) : null}
         </div>
       </section>
+
+      {pkg.faqs?.length ? (
+        <section className="sec-faq">
+          <JsonLd data={faqJsonLd(pkg.faqs)} />
+          <div className="wrap">
+            <div className="eyebrow">Questions, answered honestly</div>
+            <h2 className="sec-title">
+              {pkg.name} <span className="hl-teal">questions</span>
+            </h2>
+            <div className="faq-list">
+              {pkg.faqs.map((f) => (
+                <div className="faq-item" key={f.q}>
+                  <h3 className="faq-q" style={{ cursor: "default" }}>
+                    {f.q}
+                  </h3>
+                  <p className="faq-a-p">{f.a}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       <section className="tt-cta">
         <div className="tt-wrap">
