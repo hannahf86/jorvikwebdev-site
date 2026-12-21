@@ -355,9 +355,13 @@ export default function WebsiteColourContrastPage() {
             confident text is a sign of a clear, confident business.
           </p>
           <p className="sec-intro">
-            Want me to check your site? I&apos;ll look at contrast, text size and readability across
-            desktop and mobile, and tell you exactly what to change, without telling you to throw away
-            your brand. It pairs nicely with the{" "}
+            Want me to check your site? A{" "}
+            <Link href="/services/ux-snapshot" className="link-6">
+              UX Snapshot
+            </Link>{" "}
+            from £195 looks at contrast, text size and readability across desktop and mobile, and tells
+            you exactly what to change, without telling you to throw away your brand. It pairs nicely
+            with the{" "}
             <Link href="/blog/website-accessibility-checklist" className="link-6">
               10-point accessibility checklist
             </Link>

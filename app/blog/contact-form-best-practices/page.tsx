@@ -295,8 +295,12 @@ export default function ContactFormBestPracticesPage() {
             <li>Tested this month</li>
           </ol>
           <p className="sec-intro">
-            If your website gets visitors but not enquiries, I&apos;m happy to take a look. Sometimes a
-            few small UX changes to your forms and calls to action make all the difference.{" "}
+            If your website gets visitors but not enquiries, I&apos;m happy to take a look. A{" "}
+            <Link href="/services/ux-snapshot" className="link-6">
+              UX Snapshot
+            </Link>{" "}
+            from £195 gives you a prioritised list of the small changes to your forms and calls to
+            action that make all the difference.{" "}
             <a target="_blank" rel="noopener noreferrer" href={CALENDLY} className="link-6">
               Book a free chat →
             </a>
