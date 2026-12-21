@@ -36,6 +36,7 @@ const PATHS = [
   "/blog/app-vs-website-small-business",
   "/blog/zapier-automations-for-small-business",
   "/blog/how-to-find-a-web-designer-in-york",
+  "/blog/how-much-does-a-website-cost-in-york",
   "/news/lx-foundry-experience-day-patch-york",
   "/news/webflow-editor-changes",
   "/news/why-i-built-my-own-client-portal",

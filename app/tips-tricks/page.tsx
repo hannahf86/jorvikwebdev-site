@@ -36,6 +36,15 @@ export default function TipsTricksPage() {
           <h2 className="tt-sec-title">Latest <span className="tt-hl-g">posts</span></h2>
           <div className="div-block-15">
             <div className="tt-blog-card">
+              <div className="tt-blog-thumb"><img src="/images/news-web-design.webp" loading="lazy" sizes="(max-width: 2048px) 100vw, 2048px" srcSet="/images/news-web-design-p-500.webp 500w, /images/news-web-design-p-800.webp 800w, /images/news-web-design-p-1080.webp 1080w, /images/news-web-design-p-1600.webp 1600w, /images/news-web-design-p-2000.webp 2000w, /images/news-web-design.webp 2048w" alt="" className="image-16" /></div>
+              <div className="tt-blog-body">
+                <div className="tt-blog-meta">Business</div>
+                <h3 className="tt-blog-title">How much does a website cost in York?</h3>
+                <p className="tt-blog-excerpt">An honest small business pricing guide: real UK numbers for DIY builders, freelancers and agencies, plus my own packages from £495, and how to spot a quote that&#x27;s quietly leaving things out.</p>
+                <Link href="/blog/how-much-does-a-website-cost-in-york" className="tt-blog-footer"><span>Read more →</span></Link>
+              </div>
+            </div>
+            <div className="tt-blog-card">
               <div className="tt-blog-thumb"><img src="/images/JWD---Tips.svg" loading="lazy" alt="" className="image-16" /></div>
               <div className="tt-blog-body">
                 <div className="tt-blog-meta">Business</div>
