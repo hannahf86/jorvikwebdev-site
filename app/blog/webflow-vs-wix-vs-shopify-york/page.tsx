@@ -14,7 +14,7 @@ import { TipsOutro } from "@/components/sections/tips/TipsOutro";
 const CALENDLY = "https://calendly.com/hannah-jwd/30min";
 
 export const metadata = pageMetadata({
-  title: "Webflow, Wix or Shopify? How to Pick the Right Platform for Your York Business",
+  title: "Webflow, Wix or Shopify? Pick the Right Platform in York",
   description:
     "Webflow, Wix or Shopify? A York web developer explains what each platform does best, where each one bites back, and how to choose before you build.",
   path: "/blog/webflow-vs-wix-vs-shopify-york",
@@ -60,7 +60,7 @@ export default function WebflowVsWixVsShopifyPage() {
       <JsonLd
         data={articleJsonLd({
           type: "BlogPosting",
-          headline: "Webflow, Wix or Shopify? How to Pick the Right Platform for Your York Business",
+          headline: "Webflow, Wix or Shopify? Pick the Right Platform in York",
           description:
             "Webflow, Wix or Shopify? What each platform does best, where each one bites back, and how to choose before you build.",
           path: "/blog/webflow-vs-wix-vs-shopify-york",

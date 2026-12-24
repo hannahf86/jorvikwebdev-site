@@ -98,7 +98,7 @@ export function serviceJsonLd(opts: {
     url: `${SITE.url}${opts.path}`,
     inLanguage: "en",
     provider: {
-      "@type": ["ProfessionalService", "Organization"],
+      "@type": "ProfessionalService",
       "@id": `${SITE.url}/#jorvik`,
       name: SITE.name,
       url: `${SITE.url}/`,
