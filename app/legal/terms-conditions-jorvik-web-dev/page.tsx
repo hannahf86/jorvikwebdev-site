@@ -29,7 +29,7 @@ const JSON_LD = {
     url: "https://www.jorvikweb.dev/",
     logo: {
       "@type": "ImageObject",
-      url: "https://cdn.prod.website-files.com/69a5814c0b7dbd384048041e/69a5926cebd7c363f7668328_Logo-Text.webp",
+      url: "https://www.jorvikweb.dev/images/Logo.svg",
       caption: "Jorvik Web Dev Logo which is an outline of a decorative viking helmet",
     },
     email: "hello@jorvikweb.dev",
@@ -45,7 +45,7 @@ const JSON_LD = {
     name: "Jorvik Web Dev",
     logo: {
       "@type": "ImageObject",
-      url: "https://cdn.prod.website-files.com/69a5814c0b7dbd384048041e/69a5926cebd7c363f7668328_Logo-Text.webp",
+      url: "https://www.jorvikweb.dev/images/Logo.svg",
     },
   },
 };

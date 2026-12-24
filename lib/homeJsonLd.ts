@@ -48,7 +48,7 @@ export const homeJsonLd = {
       publisher: { "@id": ORG_ID },
     },
     {
-      "@type": ["ProfessionalService", "Organization"],
+      "@type": "ProfessionalService",
       "@id": ORG_ID,
       name: SITE.name,
       description:
