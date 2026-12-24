@@ -40,7 +40,7 @@ const PATHS = [
   "/blog/website-builder-vs-web-designer-york",
   "/blog/freelance-web-designer-vs-agency-york",
   "/blog/can-ai-build-my-website",
-  "/blog/how-to-choose-a-website-platform",
+  "/blog/webflow-vs-wix-vs-shopify-york",
   "/news/lx-foundry-experience-day-patch-york",
   "/news/webflow-editor-changes",
   "/news/why-i-built-my-own-client-portal",

@@ -16,10 +16,10 @@ export type TipPost = {
 
 export const TIP_POSTS: TipPost[] = [
   {
-    title: "How to choose a website platform",
+    title: "Webflow, Wix or Shopify? How to pick the right platform",
     excerpt:
-      "Webflow, Wix, Shopify or a custom build? An honest, plain-English guide to picking the right platform for your business, from someone who builds on all of them.",
-    href: "/blog/how-to-choose-a-website-platform",
+      "A Webflow-certified York developer on what each platform does best, where each one bites back, and how to choose before you build. Plus what to do when none of them fits.",
+    href: "/blog/webflow-vs-wix-vs-shopify-york",
     category: "Web design",
     img: {
       src: "/images/JWD---Computer.webp",
