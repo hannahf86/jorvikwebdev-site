@@ -38,6 +38,7 @@ export default function MobileFriendlyWebsitePage() {
             "Most of your visitors are on their phones. Try the thumb test and 10 simple tips to make your small business website properly mobile friendly.",
           path: "/blog/mobile-friendly-website-tips",
           image: "/images/JWD---Computer.webp",
+          datePublished: "2026-11-29",
         })}
       />
       <section className="tt-hero">

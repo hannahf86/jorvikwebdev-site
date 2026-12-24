@@ -6,7 +6,7 @@ export function Services() {
       <div className="wrap">
         <div className="eyebrow">Services &amp; pricing</div>
         <h2 className="sec-title">Honest prices, <span className="hl-green">on the website</span></h2>
-        <p className="sec-intro">Like it&#x27;s totally normal. Because it should be. Pick a category and be confident in knowing every package comes with plain-English advice and zero pressure. New here? Read a full overview of my <a href="/web-design-york" className="link-6">web design and development in York</a>.</p>
+        <p className="sec-intro">Like it&#x27;s totally normal. Because it should be. Pick a category and be confident in knowing every package comes with plain-English advice and zero pressure. New here? Read a full overview of my <a href="/web-design-york" className="link-6">web design and development in York</a>, or if you&#x27;re not sure what you need, try my <a href="/find-my-web-design-service" className="link-6">quick service finder</a>.</p>
         <div className="service-tabs">
           <div className="tab-btn tab-active tab-web">Web Design</div>
           <div className="tab-btn tab-digital">Digital Solutions</div>

@@ -16,7 +16,7 @@ const CALENDLY = "https://calendly.com/hannah-jwd/30min";
 export const metadata = pageMetadata({
   title: "Freelance Web Designer vs Agency in York: Which Do You Need?",
   description:
-    "Freelancer or agency for your York website? An honest look at the difference in cost, contact, risk and capacity, from a freelance web designer who builds every site herself.",
+    "Freelancer or agency for your York website? An honest look at the difference in cost, contact, risk and capacity.",
   path: "/blog/freelance-web-designer-vs-agency-york",
 });
 
@@ -64,6 +64,7 @@ export default function FreelanceVsAgencyYorkPage() {
             "Freelancer or agency for your York website? An honest look at the difference in cost, contact, risk and capacity.",
           path: "/blog/freelance-web-designer-vs-agency-york",
           image: "/images/web-design-york-illustration.webp",
+          datePublished: "2026-12-21",
         })}
       />
       <JsonLd data={faqJsonLd(FAQS)} />

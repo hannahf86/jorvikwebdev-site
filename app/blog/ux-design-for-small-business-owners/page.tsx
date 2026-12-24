@@ -38,6 +38,7 @@ export default function UxDesignForSmallBusinessOwnersPage() {
             "A plain-English guide to UX design for small business owners: the simple principles that turn website visitors into customers.",
           path: "/blog/ux-design-for-small-business-owners",
           image: "/images/ux-design---no-bg.webp",
+          datePublished: "2026-08-04",
         })}
       />
       <section className="tt-hero">

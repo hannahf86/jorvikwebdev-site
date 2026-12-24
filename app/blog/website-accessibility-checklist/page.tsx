@@ -39,6 +39,7 @@ export default function WebsiteAccessibilityChecklistPage() {
             "A plain-English website accessibility checklist for UK small businesses. 10 quick checks you can do today, no jargon and no expensive audit needed.",
           path: "/blog/website-accessibility-checklist",
           image: "/images/JWD---Tips.svg",
+          datePublished: "2026-11-29",
         })}
       />
       <section className="tt-hero">

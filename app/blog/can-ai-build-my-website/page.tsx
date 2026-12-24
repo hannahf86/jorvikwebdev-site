@@ -16,7 +16,7 @@ const CALENDLY = "https://calendly.com/hannah-jwd/30min";
 export const metadata = pageMetadata({
   title: "Can AI Build My Website? What a York Web Designer Really Thinks",
   description:
-    "Can AI build your website? Yes, a decent first version. Here's what AI tools get right and wrong, and when you still need a person, from a York web designer who uses AI daily.",
+    "Can AI build your website? Yes, a decent first version. What AI tools get right and wrong, and when you still need a person.",
   path: "/blog/can-ai-build-my-website",
 });
 
@@ -64,6 +64,7 @@ export default function CanAiBuildMyWebsitePage() {
             "Can AI build your website? Yes, a decent first version. Here's what AI tools get right and wrong, and when you still need a person.",
           path: "/blog/can-ai-build-my-website",
           image: "/images/automation-robot.webp",
+          datePublished: "2026-12-21",
         })}
       />
       <JsonLd data={faqJsonLd(FAQS)} />
