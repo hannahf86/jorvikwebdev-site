@@ -192,6 +192,10 @@ export function Services() {
             </div>
           </div>
         </div>
+        <div className="svc-finder-cta">
+          <p className="svc-finder-cta-text">Not sure which package fits? Answer five quick questions and I&#x27;ll point you to the right one.</p>
+          <a href="/find-my-web-design-service" className="btn-primary svc-finder-cta-btn">Take the 1-minute quiz →</a>
+        </div>
       </div>
     </section>
   );
