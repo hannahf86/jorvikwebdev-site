@@ -54,6 +54,7 @@ export default function ZapierAutomationsPage() {
             "Ten boring small business jobs you can hand to Zapier and AI this week, from lead alerts to chasing invoices, each with a prompt to copy. Plain English, no jargon.",
           path: "/blog/zapier-automations-for-small-business",
           image: "/images/automation-robot.webp",
+          datePublished: "2026-12-14",
         })}
       />
 

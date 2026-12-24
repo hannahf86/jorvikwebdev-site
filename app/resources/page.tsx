@@ -48,7 +48,7 @@ export default function ResourcesPage() {
                 <li className="res-card-li"><span className="res-card-tick">✓</span>Content planning templates &amp; prompts</li>
                 <li className="res-card-li"><span className="res-card-tick">✓</span>Decision checklists for every stage</li>
               </ul>
-              <a target="_blank" rel="noopener noreferrer" href="documents/Webinar-Workbook.pdf" className="res-btn-dl res-btn-dl-g">Download free PDF ↓</a>
+              <a target="_blank" rel="noopener noreferrer" href="/documents/Webinar-Workbook.pdf" className="res-btn-dl res-btn-dl-g">Download free PDF ↓</a>
             </div>
             <div id="w-node-_333bcf05-6336-7562-ed83-0511159dab59-b17a5a36" className="res-card">
               <div className="res-header">
@@ -63,7 +63,7 @@ export default function ResourcesPage() {
                 <li className="res-card-li"><span className="res-card-tick res-card-tick-t">✓</span>Works in Google Sheets &amp; Excel</li>
                 <li className="res-card-li"><span className="res-card-tick res-card-tick-t">✓</span>Notes column so you remember why the spike happened</li>
               </ul>
-              <a target="_blank" rel="noopener noreferrer" href="documents/KPI-Tracker.pdf" className="res-btn-dl">Download free PDF ↓</a>
+              <a target="_blank" rel="noopener noreferrer" href="/documents/KPI-Tracker.pdf" className="res-btn-dl">Download free PDF ↓</a>
             </div>
             <div id="w-node-_53848c25-616d-5773-7347-3da2926e95be-b17a5a36" className="res-card">
               <div className="res-header">
@@ -78,7 +78,7 @@ export default function ResourcesPage() {
                 <li className="res-card-li"><span className="res-card-tick">✓</span>Checklists to tick off before you go live</li>
               </ul>
               <a target="_blank" rel="noopener noreferrer" href="https://elegant-spleen-6f2.notion.site/Website-Content-Hub-38f83ce7bf638013bbcecc456072e477?source=copy_link" className="res-btn-dl res-btn-dl-g">Free Notion Template &gt;</a>
-              <p className="res-card-cta">Prefer to hand write these things? Download the PDF version <a href="documents/Website-Content-Prep-Workbook-by-Jorvik-Web-Dev---Google-Docs.pdf">here</a>
+              <p className="res-card-cta">Prefer to hand write these things? Download the PDF version <a href="/documents/Website-Content-Prep-Workbook-by-Jorvik-Web-Dev---Google-Docs.pdf">here</a>
               </p>
             </div>
           </div>

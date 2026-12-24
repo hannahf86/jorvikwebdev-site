@@ -41,6 +41,7 @@ export default function FindWebDesignerYorkPage() {
             "A plain-English guide to finding and choosing a reliable web designer in York: what to look for, the questions to ask, the red flags to avoid, and what to budget.",
           path: "/blog/how-to-find-a-web-designer-in-york",
           image: "/images/JWD---Tips.svg",
+          datePublished: "2026-12-16",
         })}
       />
 

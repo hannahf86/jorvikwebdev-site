@@ -16,7 +16,7 @@ const CALENDLY = "https://calendly.com/hannah-jwd/30min";
 export const metadata = pageMetadata({
   title: "Website Builder vs Web Designer in York: Which Is Right for You?",
   description:
-    "Should you use a website builder like Wix, or hire a web designer in York? An honest comparison of cost, time and SEO, from someone who builds sites for a living.",
+    "Should you use a website builder like Wix, or hire a web designer in York? An honest comparison of cost, time and SEO.",
   path: "/blog/website-builder-vs-web-designer-york",
 });
 
@@ -64,6 +64,7 @@ export default function BuilderVsDesignerYorkPage() {
             "Should you use a website builder like Wix, or hire a web designer in York? An honest comparison of cost, time and SEO.",
           path: "/blog/website-builder-vs-web-designer-york",
           image: "/images/JWD---Computer.webp",
+          datePublished: "2026-12-21",
         })}
       />
       <JsonLd data={faqJsonLd(FAQS)} />

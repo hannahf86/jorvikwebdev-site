@@ -16,7 +16,7 @@ const CALENDLY = "https://calendly.com/hannah-jwd/30min";
 export const metadata = pageMetadata({
   title: "How Much Does a Website Cost in York? An Honest Pricing Guide",
   description:
-    "What does a small business website cost in York? Honest prices for DIY builders, freelancers and agencies, plus my own packages from £495. No jargon, no surprises.",
+    "What does a small business website cost in York? Honest prices for DIY builders, freelancers and agencies, plus my own packages from £495.",
   path: "/blog/how-much-does-a-website-cost-in-york",
 });
 
@@ -64,6 +64,7 @@ export default function WebsiteCostYorkPage() {
             "What does a small business website cost in York? Honest prices for DIY builders, freelancers and agencies, plus my own packages from £495.",
           path: "/blog/how-much-does-a-website-cost-in-york",
           image: "/images/news-web-design.webp",
+          datePublished: "2026-12-21",
         })}
       />
       <JsonLd data={faqJsonLd(FAQS)} />

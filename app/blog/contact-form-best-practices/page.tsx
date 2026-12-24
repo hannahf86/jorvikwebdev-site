@@ -38,6 +38,7 @@ export default function ContactFormBestPracticesPage() {
             "Getting visitors but no enquiries? Your contact form could be the problem. 12 contact form best practices to help small businesses get more leads.",
           path: "/blog/contact-form-best-practices",
           image: "/images/JWD---Tips.svg",
+          datePublished: "2026-11-29",
         })}
       />
       <section className="tt-hero">

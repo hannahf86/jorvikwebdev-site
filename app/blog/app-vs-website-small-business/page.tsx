@@ -38,6 +38,7 @@ export default function AppVsWebsitePage() {
             "Thinking about an app for your small business? Compare apps, websites and progressive web apps (PWAs) in plain English before you spend a penny.",
           path: "/blog/app-vs-website-small-business",
           image: "/images/JWD---Computer.webp",
+          datePublished: "2026-11-29",
         })}
       />
       <section className="tt-hero">

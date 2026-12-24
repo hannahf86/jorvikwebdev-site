@@ -38,6 +38,7 @@ export default function WebsiteColourContrastPage() {
             "Is your website hard to read? Learn how colour contrast, font size and line spacing affect your visitors, plus free tools to check your site in minutes.",
           path: "/blog/website-colour-contrast-readable-text",
           image: "/images/ux-design---no-bg.webp",
+          datePublished: "2026-11-29",
         })}
       />
       <section className="tt-hero">
