@@ -16,6 +16,19 @@ export type TipPost = {
 
 export const TIP_POSTS: TipPost[] = [
   {
+    title: "Webflow, Wix or Shopify? How to pick the right platform",
+    excerpt:
+      "A Webflow-certified York developer on what each platform does best, where each one bites back, and how to choose before you build. Plus what to do when none of them fits.",
+    href: "/blog/webflow-vs-wix-vs-shopify-york",
+    category: "Web design",
+    img: {
+      src: "/images/JWD---Computer.webp",
+      sizes: "(max-width: 2000px) 100vw, 2000px",
+      srcSet:
+        "/images/JWD---Computer-p-500.webp 500w, /images/JWD---Computer-p-800.webp 800w, /images/JWD---Computer-p-1080.webp 1080w, /images/JWD---Computer-p-1600.webp 1600w, /images/JWD---Computer.webp 2000w",
+    },
+  },
+  {
     title: "Can AI build my website?",
     excerpt:
       "Yes, it can build a decent first version. But finished-looking isn't finished. What AI tools get right and wrong, whether Google minds, and when you still need a person, from a designer who uses AI daily.",
