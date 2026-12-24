@@ -206,7 +206,11 @@ export default function WebflowVsWixVsShopifyPage() {
             <Link href="/web-design-york" className="link-6">
               Webflow web design in York
             </Link>
-            , this is the territory.
+            , this is the territory, and a{" "}
+            <Link href="/services/brochure" className="link-6">
+              Brochure site
+            </Link>{" "}
+            is usually the right package for it.
           </p>
         </div>
       </section>
@@ -257,7 +261,15 @@ export default function WebflowVsWixVsShopifyPage() {
           <p className="sec-intro">
             <strong>Best for:</strong> Small businesses that need a decent site and a small shop quickly,
             and are happy to keep things simple. If you choose Wix, follow semantic HTML principles from
-            day one, and have someone check the structure before you publish.
+            day one, and have someone{" "}
+            <Link href="/services/ux-snapshot" className="link-6">
+              check the structure
+            </Link>{" "}
+            before you publish. If you&apos;d rather hand it over, my{" "}
+            <Link href="/services/fasttrack" className="link-6">
+              FastTrack
+            </Link>{" "}
+            package gets a tidy five-page site live in about a week.
           </p>
         </div>
       </section>
@@ -338,8 +350,11 @@ export default function WebflowVsWixVsShopifyPage() {
             <li>
               <strong>Local SEO.</strong> For SEO in York, the platform is only part of the picture. You
               also need a properly set up Google Business Profile, consistent business details across the
-              web, clear location signals on your pages, and content written for the people who actually
-              search for what you do in this city. A beautiful site that never mentions where you work is
+              web, clear location signals on your pages, and{" "}
+              <Link href="/services/keyword-research" className="link-6">
+                content written for the people who actually search
+              </Link>{" "}
+              for what you do in this city. A beautiful site that never mentions where you work is
               a bit like a shop with no sign. My{" "}
               <Link href="/services/seo-repair" className="link-6">
                 SEO services in York
