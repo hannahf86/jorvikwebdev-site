@@ -12,6 +12,7 @@
    ============================================================================= */
 
 import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import Link from "next/link";
 import gsap from "gsap";
 import { NAV_LINKS, NAV_CARD_LINKS, SITE } from "@/lib/site";
@@ -29,6 +30,7 @@ function NavLinkChevron() {
 }
 
 export function Navbar() {
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const menuRef = useRef<HTMLElement>(null);
 
@@ -97,6 +99,11 @@ export function Navbar() {
       gsap.set([menu, ...items], { clearProps: "opacity,visibility,transform" });
     };
   }, [open]);
+
+  // The March offer landing page uses its own slim header (see its page), so the
+  // full site nav steps aside there. All hooks above still run, so this is a
+  // safe conditional return, not an early-return-before-hooks.
+  if (pathname?.startsWith("/march-website-offer")) return null;
 
   return (
     <div

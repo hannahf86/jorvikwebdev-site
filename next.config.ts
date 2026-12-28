@@ -19,6 +19,15 @@ const nextConfig: NextConfig = {
       { source: "/about-jorvik-web-dev", destination: "/#about", permanent: true },
       { source: "/services/seo-packages", destination: "/services/seo-repair", permanent: true },
       { source: "/free-seo-audit-report-jorvik-web-dev", destination: "/services/seo-repair", permanent: true },
+      // Short link for the printed March-offer flyer. Not permanent (campaign
+      // specific) and tags the visit as print/flyer traffic. Google Ads sends
+      // its own gclid + UTM straight to /march-website-offer, so it never passes
+      // through here.
+      {
+        source: "/march",
+        destination: "/march-website-offer?utm_source=flyer&utm_medium=print&utm_campaign=march_offer",
+        permanent: false,
+      },
     ];
   },
   async headers() {
