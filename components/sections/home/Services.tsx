@@ -1,5 +1,7 @@
 /* ===== COMPONENT: Services (home) - port of index.html <section id="services" class="sec-services"> ===== */
 
+import "@/styles/vendor/pages/home-service-finder.css";
+
 export function Services() {
   return (
     <section id="services" className="sec-services">
