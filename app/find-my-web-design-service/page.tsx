@@ -37,7 +37,7 @@ export default function FindMyWebDesignServicePage() {
             sign-up and no sales pitch. It takes about a minute.
           </p>
           <div className="tt-hero-visual">
-            <img src="/images/JWD---Tips.svg" alt="JWD illustrated computer" className="tt-computer" />
+            <img src="/images/JWD---Tips.svg" alt="Illustration representing the Jorvik Web Dev service finder" className="tt-computer" />
           </div>
         </div>
       </section>
