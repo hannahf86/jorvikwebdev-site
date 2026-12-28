@@ -57,7 +57,7 @@ export const SERVICE_PACKAGES: ServicePackage[] = [
       },
       {
         q: "Is £495 the final price?",
-        a: "It's the starting price for up to five pages. I'll confirm your exact price after a free chat, and you can spread the cost over 2 to 6 months rather than paying it all up front.",
+        a: "It's the starting price for up to five pages. I'll confirm your exact price after a free chat. FastTrack is paid in two halves: one to book your place and one when your site goes live.",
       },
     ],
     metaTitle: "FastTrack Website (from £495) | Jorvik Web Dev",

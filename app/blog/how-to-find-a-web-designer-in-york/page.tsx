@@ -262,7 +262,7 @@ export default function FindWebDesignerYorkPage() {
             What moves the price is the number of pages, whether you&apos;re selling online, any custom
             features, and how much of the writing and photography you provide. Cheapest is rarely best
             value, but nor is most expensive. Look for clear pricing, a sensible scope, and the option to
-            spread the cost rather than hand over a big deposit up front. You can see how I price things
+            spread the cost rather than hand over a big lump sum up front. You can see how I price things
             on my{" "}
             <Link href="/#services" className="link-6">
               services and pricing

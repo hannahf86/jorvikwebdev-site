@@ -296,8 +296,8 @@ export default function FreelanceVsAgencyYorkPage() {
           </ol>
           <p className="sec-intro">
             On my side, you get a plan before any work starts, terms in plain English, and a website
-            that&apos;s yours. I don&apos;t ask for 50% up front, and you can spread the cost over 2 to 6
-            months. If you&apos;d like someone to look after the site once it&apos;s live, there are care
+            that&apos;s yours. Bigger projects can be spread over 2 to 6 months, and FastTrack is split
+            simply: half to book and half at launch. If you&apos;d like someone to look after the site once it&apos;s live, there are care
             plans from £25 a month, but you don&apos;t have to take one.
           </p>
         </div>
