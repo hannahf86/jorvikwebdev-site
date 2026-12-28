@@ -84,7 +84,7 @@ export function Navbar() {
     if (!menu) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    const items = menu.querySelectorAll(".spark-mega-nav-link-2, .spark-hold-card-links > a");
+    const items = menu.querySelectorAll(".spark-mega-nav-link-2");
     gsap.killTweensOf([menu, ...items]);
     const tl = gsap.timeline();
     tl.fromTo(menu, { autoAlpha: 0, y: -20 }, { autoAlpha: 1, y: 0, duration: 0.45, ease: "power3.out" });
@@ -104,6 +104,16 @@ export function Navbar() {
   // full site nav steps aside there. All hooks above still run, so this is a
   // safe conditional return, not an early-return-before-hooks.
   if (pathname?.startsWith("/march-website-offer")) return null;
+
+  // Single menu order: the primary links, then the former "card" links
+  // (Resources, Tips & Tricks) in the same link style, with "Get In Touch"
+  // moved to the very bottom.
+  const contactLink = NAV_LINKS.find((l) => l.href === "/#contact");
+  const menuLinks = [
+    ...NAV_LINKS.filter((l) => l.href !== "/#contact"),
+    ...NAV_CARD_LINKS.map((c) => ({ label: c.label, href: c.href })),
+    ...(contactLink ? [contactLink] : []),
+  ];
 
   return (
     <div
@@ -135,7 +145,7 @@ export function Navbar() {
         >
           <div className="spark-container-2 spark-flexed">
             <div className="spark-mega-nav-link-list">
-              {NAV_LINKS.map((link) => (
+              {menuLinks.map((link) => (
                 <Link
                   key={link.label}
                   href={link.href}
@@ -144,18 +154,6 @@ export function Navbar() {
                 >
                   <p className="spark-mega-nav-link-label">{link.label}</p>
                   <NavLinkChevron />
-                </Link>
-              ))}
-            </div>
-            <div className="spark-hold-card-links">
-              {NAV_CARD_LINKS.map((card) => (
-                <Link
-                  key={card.label}
-                  href={card.href}
-                  className={`${card.className} w-inline-block`}
-                  onClick={() => setOpen(false)}
-                >
-                  <p className="spark-sub-text-in-card-link-2">{card.label}</p>
                 </Link>
               ))}
             </div>
