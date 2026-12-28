@@ -1,0 +1,473 @@
+/* =============================================================================
+   /march-website-offer landing page.
+   Reuses the site's hero (tt-hero) and Reviews; this adds the slim header, the
+   price card, steps, examples grid, about row and form. Brand tokens: greens
+   #4ca244 / #3c8636, ink #262626, body #555. Headings Maven Pro, body Lato.
+   Button green is #357a31: white text on it clears WCAG 2.2 AA (about 5.3:1).
+   ============================================================================= */
+
+:root {
+  --mo-green: #357a31;
+  --mo-green-hover: #2c6629;
+  --mo-ink: #262626;
+  --mo-body: #555;
+  --mo-line: #e4e9e4;
+}
+
+/* Buttons --------------------------------------------------------------------*/
+.mo-btn,
+.mo-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border-radius: 999px;
+  padding: 0.95rem 1.6rem;
+  font-family: Lato, sans-serif;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  border: 0.125rem solid transparent;
+  transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+.mo-btn {
+  background: var(--mo-green);
+  color: #fff;
+}
+.mo-btn:hover {
+  background: var(--mo-green-hover);
+  color: #fff;
+}
+.mo-btn-ghost {
+  background: transparent;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.55);
+}
+.mo-btn-ghost:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+.mo-btn:focus-visible,
+.mo-btn-ghost:focus-visible,
+.mo-header-cta:focus-visible,
+.mo-form-submit:focus-visible,
+.mo-hero-actions a:focus-visible {
+  outline: 0.1875rem solid #ffd24a;
+  outline-offset: 0.1875rem;
+}
+
+/* Slim header ----------------------------------------------------------------*/
+.mo-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  background: #1f1f1f;
+  border-bottom: 0.0625rem solid #333;
+}
+.mo-header-logo {
+  display: inline-flex;
+  align-items: center;
+}
+.mo-header-logo img {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.5rem;
+  display: block;
+}
+.mo-header-cta {
+  background: var(--mo-green);
+  color: #fff;
+  text-decoration: none;
+  font-family: Lato, sans-serif;
+  font-weight: 700;
+  font-size: 0.9375rem;
+  border-radius: 999px;
+  padding: 0.6rem 1.1rem;
+}
+.mo-header-cta:hover {
+  background: var(--mo-green-hover);
+}
+
+/* Tighten the shared hero on phones so the offer + button show early. --------*/
+@media (max-width: 40rem) {
+  .mo-hero {
+    padding-top: 1.75rem;
+  }
+  .mo-hero .tt-hero-title {
+    font-size: 2.3rem;
+    line-height: 1.05;
+    margin-top: 0.75rem;
+  }
+  .mo-hero .tt-hero-sub {
+    font-size: 1rem;
+    margin-top: 1rem;
+  }
+}
+
+/* Hero actions (inside the shared .tt-hero) ---------------------------------*/
+.mo-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+.mo-places {
+  margin-top: 1rem;
+  font-family: Lato, sans-serif;
+  font-weight: 700;
+  color: #cdebc8;
+}
+
+/* Generic section helpers ----------------------------------------------------*/
+.mo-sec {
+  padding: 3.5rem 0;
+}
+.mo-sec-alt {
+  background: #f4f8f3;
+}
+.mo-wrap {
+  width: 100%;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+.mo-eyebrow {
+  font-family: Lato, sans-serif;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  /* #357a31 clears WCAG AA on both white and the light-green alt sections. */
+  color: #357a31;
+  margin-bottom: 0.625rem;
+}
+
+/* The shared "(optional)" label is a pale grey (#999) that fails AA; darken it
+   for this form only so it reaches 4.5:1 on white. */
+.mo-form .form-opt {
+  color: #6b6b6b;
+}
+.mo-h2 {
+  font-family: "Maven Pro", sans-serif;
+  font-size: 1.875rem;
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--mo-ink);
+  margin: 0 0 1rem;
+}
+.mo-h2 .hl {
+  color: #3c8636;
+}
+.mo-lead {
+  font-family: Lato, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--mo-body);
+  max-width: 44rem;
+}
+
+/* Two-column feature lists (what you get) -----------------------------------*/
+.mo-cols {
+  display: grid;
+  gap: 1.75rem;
+  margin-top: 1.75rem;
+}
+@media (min-width: 40rem) {
+  .mo-cols {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.mo-card {
+  background: #fff;
+  border: 0.0625rem solid var(--mo-line);
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+.mo-card h3 {
+  font-family: "Maven Pro", sans-serif;
+  font-size: 1.1875rem;
+  font-weight: 700;
+  color: var(--mo-ink);
+  margin: 0 0 0.75rem;
+}
+.mo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: Lato, sans-serif;
+  color: var(--mo-body);
+  line-height: 1.55;
+}
+.mo-list li {
+  position: relative;
+  padding-left: 1.6rem;
+  margin-bottom: 0.625rem;
+}
+.mo-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #3c8636;
+  font-weight: 700;
+}
+
+/* Price card -----------------------------------------------------------------*/
+.mo-price {
+  background: #fff;
+  border: 0.125rem solid #d8e6d5;
+  border-radius: 1.25rem;
+  padding: 1.75rem;
+  max-width: 34rem;
+  margin-top: 1.5rem;
+  box-shadow: 0 1.25rem 2.5rem -1.5rem rgba(38, 38, 38, 0.18);
+}
+.mo-price-total {
+  font-family: "Maven Pro", sans-serif;
+  font-weight: 800;
+  color: var(--mo-ink);
+  font-size: 2.25rem;
+  line-height: 1.1;
+}
+.mo-price-total small {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--mo-body);
+  margin-top: 0.25rem;
+}
+.mo-price-rows {
+  list-style: none;
+  margin: 1.25rem 0;
+  padding: 1.25rem 0;
+  border-top: 0.0625rem solid var(--mo-line);
+  border-bottom: 0.0625rem solid var(--mo-line);
+  font-family: Lato, sans-serif;
+  color: var(--mo-ink);
+}
+.mo-price-rows li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.35rem 0;
+}
+.mo-price-rows .mo-price-amt {
+  font-weight: 700;
+  white-space: nowrap;
+}
+.mo-price-pay {
+  font-family: Lato, sans-serif;
+  color: var(--mo-ink);
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+.mo-price-note {
+  font-family: Lato, sans-serif;
+  font-size: 0.9375rem;
+  color: var(--mo-body);
+  line-height: 1.55;
+  margin: 0.25rem 0 0;
+}
+
+/* Steps (how it works) -------------------------------------------------------*/
+.mo-steps {
+  list-style: none;
+  counter-reset: step;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+.mo-steps li {
+  counter-increment: step;
+  position: relative;
+  padding: 1.1rem 1.25rem 1.1rem 3.5rem;
+  background: #fff;
+  border: 0.0625rem solid var(--mo-line);
+  border-radius: 0.875rem;
+  font-family: Lato, sans-serif;
+  color: var(--mo-body);
+  line-height: 1.5;
+}
+.mo-steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 1rem;
+  top: 1.05rem;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: #e9f4e7;
+  color: #3c8636;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mo-steps li strong {
+  color: var(--mo-ink);
+}
+
+/* Examples grid --------------------------------------------------------------*/
+.mo-examples {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+}
+@media (min-width: 40rem) {
+  .mo-examples {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.mo-example {
+  border: 0.0625rem solid var(--mo-line);
+  border-radius: 1rem;
+  overflow: hidden;
+  background: #fff;
+}
+.mo-example img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 11;
+  object-fit: cover;
+}
+.mo-example-cap {
+  padding: 0.875rem 1rem;
+  font-family: Lato, sans-serif;
+}
+.mo-example-cap strong {
+  display: block;
+  color: var(--mo-ink);
+}
+.mo-example-cap span {
+  color: var(--mo-body);
+  font-size: 0.9375rem;
+}
+
+/* About ----------------------------------------------------------------------*/
+.mo-about {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 1.5rem;
+}
+@media (min-width: 40rem) {
+  .mo-about {
+    grid-template-columns: 9rem 1fr;
+  }
+}
+.mo-about img {
+  width: 9rem;
+  height: 9rem;
+  border-radius: 1rem;
+  object-fit: cover;
+}
+
+/* FAQ ------------------------------------------------------------------------*/
+.mo-faq {
+  margin-top: 1.5rem;
+}
+.mo-faq h3 {
+  font-family: "Maven Pro", sans-serif;
+  font-size: 1.1875rem;
+  font-weight: 700;
+  color: var(--mo-ink);
+  margin: 1.5rem 0 0.5rem;
+}
+.mo-faq p {
+  font-family: Lato, sans-serif;
+  color: var(--mo-body);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Enquiry form ---------------------------------------------------------------*/
+.mo-enquiry {
+  max-width: 38rem;
+  margin: 0 auto;
+}
+.mo-form {
+  margin-top: 1.5rem;
+}
+.mo-form-submit {
+  width: 100%;
+  margin-top: 0.5rem;
+  background: var(--mo-green);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 1rem 1.5rem;
+  font-family: Lato, sans-serif;
+  font-weight: 700;
+  font-size: 1.0625rem;
+  cursor: pointer;
+}
+.mo-form-submit:hover {
+  background: var(--mo-green-hover);
+}
+.mo-form-submit:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+.mo-form-note {
+  font-family: Lato, sans-serif;
+  font-size: 0.875rem;
+  color: #666;
+  margin-top: 0.875rem;
+  text-align: center;
+}
+.mo-form-fail {
+  background: #fdecea;
+  color: #8a1c13;
+  border-radius: 0.625rem;
+  padding: 0.75rem 1rem;
+  margin: 0.5rem 0;
+  font-family: Lato, sans-serif;
+}
+
+/* Thank-you page -------------------------------------------------------------*/
+.mo-thanks {
+  max-width: 40rem;
+  margin: 0 auto;
+  text-align: center;
+  padding: 5rem 1.25rem;
+}
+.mo-thanks-badge {
+  width: 3.5rem;
+  height: 3.5rem;
+  margin: 0 auto 1.25rem;
+  border-radius: 50%;
+  background: #e9f4e7;
+  color: #3c8636;
+  font-size: 1.75rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 30rem) {
+  .mo-h2 {
+    font-size: 1.5rem;
+  }
+  .mo-price-total {
+    font-size: 1.875rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mo-btn,
+  .mo-btn-ghost,
+  .mo-header-cta,
+  .mo-form-submit {
+    transition: none;
+  }
+}

@@ -17,7 +17,10 @@ const esc = (v: unknown) =>
 export async function POST(request: Request) {
   try {
     const data = await request.json().catch(() => ({}));
-    const { name, email, website, service, message, company, subject, turnstileToken } = data ?? {};
+    const { name, email, website, service, message, business, source, company, subject, turnstileToken } = data ?? {};
+    // March offer leads are routed to hello@ and tagged in the subject. `source`
+    // is a fixed string from the form, not a client-chosen recipient.
+    const isMarch = source === "march-offer";
 
     // Honeypot - pretend success, send nothing.
     if (company) return Response.json({ ok: true });
@@ -37,13 +40,14 @@ export async function POST(request: Request) {
     }
 
     const resend = new Resend(apiKey);
-    const to = process.env.CONTACT_TO_EMAIL || SITE.contactInbox;
+    const to = isMarch ? SITE.email : process.env.CONTACT_TO_EMAIL || SITE.contactInbox;
     const from = process.env.CONTACT_FROM_EMAIL || "website@jorvikweb.dev";
 
     const html = `
-      <h2>New website enquiry</h2>
+      <h2>${isMarch ? "New March offer enquiry" : "New website enquiry"}</h2>
       <table cellpadding="6" style="border-collapse:collapse;font-family:sans-serif">
         <tr><td><strong>Name</strong></td><td>${esc(name)}</td></tr>
+        ${business ? `<tr><td><strong>Business</strong></td><td>${esc(business)}</td></tr>` : ""}
         <tr><td><strong>Email</strong></td><td>${esc(email)}</td></tr>
         ${website ? `<tr><td><strong>Website</strong></td><td>${esc(website)}</td></tr>` : ""}
         ${service ? `<tr><td><strong>Interested in</strong></td><td>${esc(service)}</td></tr>` : ""}
@@ -55,7 +59,11 @@ export async function POST(request: Request) {
       from: `JWD Website <${from}>`,
       to,
       replyTo: String(email),
-      subject: subject ? String(subject) : `New contact enquiry from ${name}`,
+      subject: subject
+        ? String(subject)
+        : isMarch
+          ? `New March offer enquiry from ${name}`
+          : `New contact enquiry from ${name}`,
       html,
     });
     if (error) throw new Error(error.message);
