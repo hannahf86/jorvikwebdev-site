@@ -146,6 +146,30 @@ export function Services() {
                 </ul>
                 <a href="/services/keyword-research" className="btn-outline-ink svc-seo">Choose Keyword Research</a>
               </div>
+              <div className="price-card">
+                <h3 className="price-name"><a href="/services/search-console" className="price-name-link">Search Console Optimisation</a></h3>
+                <p className="price-blurb">See how Google sees your website.</p>
+                <div className="price-row"><span className="price-from">From</span><span className="price-value">£145</span></div>
+                <ul role="list" className="price-list">
+                  <li className="price-li"><span className="tick-1">✓</span>Setup &amp; verification</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Sitemap &amp; indexing checks</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Straightforward fixes</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Plain-English report</li>
+                </ul>
+                <a href="/services/search-console" className="btn-outline-ink svc-seo">Choose Search Console</a>
+              </div>
+              <div className="price-card">
+                <h3 className="price-name"><a href="/services/google-business-profile" className="price-name-link">Google Business Profile</a></h3>
+                <p className="price-blurb">Look your best on Google and Maps.</p>
+                <div className="price-row"><span className="price-from">From</span><span className="price-value">£145</span></div>
+                <ul role="list" className="price-list">
+                  <li className="price-li"><span className="tick-1">✓</span>Categories, services &amp; description</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Photos &amp; review link</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Profile check &amp; fixes</li>
+                  <li className="price-li"><span className="tick-1">✓</span>Simple handover</li>
+                </ul>
+                <a href="/services/google-business-profile" className="btn-outline-ink svc-seo">Choose Google Business Profile</a>
+              </div>
             </div>
           </div>
           <div className="tab-panel panel-maint">

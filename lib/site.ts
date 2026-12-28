@@ -62,6 +62,8 @@ export const FOOTER_LINKS_SERVICES = [
   { label: "UX Snapshot review", href: "/services/ux-snapshot" },
   { label: "UX Deep Dive research", href: "/services/ux-deep-dive" },
   { label: "SEO Repair", href: "/services/seo-repair" },
+  { label: "Search Console optimisation", href: "/services/search-console" },
+  { label: "Google Business Profile", href: "/services/google-business-profile" },
   { label: "Keyword Research", href: "/services/keyword-research" },
   { label: "Watch care plan", href: "/services/watch" },
   { label: "Maintain care plan", href: "/services/maintain" },

@@ -24,6 +24,8 @@ const PATHS = [
   "/services/ux-snapshot",
   "/services/ux-deep-dive",
   "/services/seo-repair",
+  "/services/search-console",
+  "/services/google-business-profile",
   "/services/keyword-research",
   "/services/watch",
   "/services/maintain",

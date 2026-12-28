@@ -1,17 +1,24 @@
 /* =============================================================================
    COMPONENT: ServicePage - shared layout for every /services/<slug> page.
-   Renders a hero (name, price, CTA), a grid of feature cards with icons, and a
-   closing call to action, all from a ServicePackage (see lib/services.ts).
+   Renders a hero, the longer intro, optional "Is this for you?" / bespoke /
+   "How it works" sections, a "What's included" feature grid, an optional
+   "Better together" bundle, FAQs, one real review and a closing CTA, all from a
+   ServicePackage (see lib/services.ts). Optional sections are skipped when a
+   package doesn't define them.
    ============================================================================= */
+
+import "@/styles/vendor/pages/service-sections.css";
 
 import Link from "next/link";
 import { SITE } from "@/lib/site";
-import { getPackage, RELATED_SERVICES, SERVICE_DETAILS, type ServicePackage } from "@/lib/services";
+import { getPackage, RELATED_SERVICES, SERVICE_DETAILS, type ServicePackage, type ServiceSection } from "@/lib/services";
 import { ServiceIcon } from "@/components/sections/services/ServiceIcon";
+import { BetterTogether } from "@/components/sections/services/BetterTogether";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbJsonLd, serviceJsonLd, faqJsonLd } from "@/lib/jsonLd";
 
 function ctaSub(pkg: ServicePackage): string {
+  if (pkg.closingText) return pkg.closingText;
   if (pkg.price === "Get in touch") {
     return "Tell me what you've got in mind and I'll scope it with you, no pressure and no jargon.";
   }
@@ -26,11 +33,36 @@ function ctaSub(pkg: ServicePackage): string {
   return `${pkg.name} ${phrase}. Book a free chat and I'll talk you through whether it's the right fit.`;
 }
 
+/** A bespoke "extras" section (e.g. "What I look at", "What fits into an hour?"). */
+function ExtraSection({ section }: { section: ServiceSection }) {
+  return (
+    <section className="blog-sec-02">
+      <div className="wrap">
+        <h2 className="sec-title">{section.heading}</h2>
+        {section.body ? <p className="sec-intro">{section.body}</p> : null}
+        {section.bullets?.length ? (
+          <ul className="svc-bullet-list">
+            {section.bullets.map((b) => (
+              <li key={b.label ?? b.text}>
+                {b.label ? <strong>{b.label}:</strong> : null} {b.text}
+              </li>
+            ))}
+          </ul>
+        ) : null}
+        {section.note ? <p className="svc-note">{section.note}</p> : null}
+      </div>
+    </section>
+  );
+}
+
 export function ServicePage({ pkg }: { pkg: ServicePackage }) {
   const related = (RELATED_SERVICES[pkg.slug] ?? [])
     .map((slug) => getPackage(slug))
     .filter((p): p is ServicePackage => Boolean(p));
   const price = pkg.price.match(/£([\d,]+)/)?.[1].replace(/,/g, "");
+  const details = SERVICE_DETAILS[pkg.slug] ?? [];
+  const extrasBefore = (pkg.extras ?? []).filter((s) => s.placement === "before");
+  const extrasAfter = (pkg.extras ?? []).filter((s) => s.placement !== "before");
   return (
     <>
       <JsonLd
@@ -52,7 +84,7 @@ export function ServicePage({ pkg }: { pkg: ServicePackage }) {
         <div className="tt-wrap">
           <div className="tt-eyebrow">{pkg.category} · Services</div>
           <h1 className="tt-hero-title">
-            <span className="tt-hw tt-hw-w">{pkg.name}</span>
+            <span className="tt-hw tt-hw-w">{pkg.name}</span>{" "}
             <span className="tt-hw tt-hw-g">{pkg.accent}</span>
           </h1>
           <p className="tt-hero-sub">{pkg.intro}</p>
@@ -72,13 +104,38 @@ export function ServicePage({ pkg }: { pkg: ServicePackage }) {
         </div>
       </section>
 
-      {SERVICE_DETAILS[pkg.slug] ? (
+      {details.length ? (
         <section className="blog-sec-01">
           <div className="wrap">
-            <p className="sec-intro">{SERVICE_DETAILS[pkg.slug]}</p>
+            {details.map((p, i) => (
+              <p className="sec-intro" key={i}>
+                {p}
+              </p>
+            ))}
           </div>
         </section>
       ) : null}
+
+      {pkg.forYou?.length ? (
+        <section className="blog-sec-02">
+          <div className="wrap">
+            <div className="eyebrow">Is this for you?</div>
+            <h2 className="sec-title">
+              This is for you <span className="hl-green">if…</span>
+            </h2>
+            <ul className="svc-check-list">
+              {pkg.forYou.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            {pkg.forYouNote ? <p className="svc-note">{pkg.forYouNote}</p> : null}
+          </div>
+        </section>
+      ) : null}
+
+      {extrasBefore.map((s) => (
+        <ExtraSection section={s} key={s.heading} />
+      ))}
 
       <section className="sec-pain">
         <div className="wrap">
@@ -136,6 +193,30 @@ export function ServicePage({ pkg }: { pkg: ServicePackage }) {
         </div>
       </section>
 
+      {extrasAfter.map((s) => (
+        <ExtraSection section={s} key={s.heading} />
+      ))}
+
+      {pkg.howItWorks?.length ? (
+        <section className="blog-sec-01">
+          <div className="wrap">
+            <div className="eyebrow">How it works</div>
+            <h2 className="sec-title">
+              From first chat <span className="hl-green">to done</span>
+            </h2>
+            <ol className="svc-steps">
+              {pkg.howItWorks.map((step) => (
+                <li key={step.title}>
+                  <strong>{step.title}.</strong> {step.desc}
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      ) : null}
+
+      {pkg.bundlePartner ? <BetterTogether partnerSlug={pkg.bundlePartner} /> : null}
+
       {pkg.faqs?.length ? (
         <section className="sec-faq">
           <JsonLd data={faqJsonLd(pkg.faqs)} />
@@ -158,11 +239,35 @@ export function ServicePage({ pkg }: { pkg: ServicePackage }) {
         </section>
       ) : null}
 
+      <section className="blog-sec-02">
+        <div className="wrap">
+          <div className="svc-review review-card">
+            <div className="review-stars">★★★★★</div>
+            <p className="review-quote">
+              &quot;Hannah is so lovely to work with and really knows what she is talking about. She goes
+              above and beyond with what you ask of her and I have definitely seen an improvement since
+              her services.&quot;
+            </p>
+            <div className="review-meta">
+              <div className="review-avatar-g">E</div>
+              <div>
+                <div className="review-name">Emily</div>
+                <div className="review-src">Google review</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="tt-cta">
         <div className="tt-wrap">
           <div className="tt-cta-inner">
             <h2 className="tt-cta-title">
-              Ready to <span className="tt-cta-hl">get started?</span>
+              {pkg.closingHeading ?? (
+                <>
+                  Ready to <span className="tt-cta-hl">get started?</span>
+                </>
+              )}
             </h2>
             <p className="tt-cta-sub">{ctaSub(pkg)}</p>
             <div className="tt-cta-row">
