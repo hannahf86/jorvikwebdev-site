@@ -50,7 +50,7 @@ export default function WebflowEditorChangesPage() {
           <div id="w-node-f5e4af8a-15f2-8948-82c0-fbf709dec889-948aa495" className="tt-eyebrow">News</div>
           <h1 id="w-node-f5e4af8a-15f2-8948-82c0-fbf709dec88d-948aa495" className="tt-hero-title"><span className="tt-hw tt-hw-w">Webflow&#x27;s</span><span className="tt-hw tt-hw-g">Editor</span><span className="tt-hw tt-hw-t">Changing </span></h1>
           <p id="w-node-f5e4af8a-15f2-8948-82c0-fbf709dec896-948aa495" className="tt-hero-sub">If your website is built on Webflow, you&#x27;ve probably received an email recently about &quot;legacy Editor deprecation,&quot; &quot;client seats,&quot; and something happening on August 4th. If your eyes glazed over at that sentence, you&#x27;re not alone. Platform update emails are usually written for developers, not for the people who actually run the businesses on those websites.</p>
-          <div id="w-node-f5e4af8a-15f2-8948-82c0-fbf709dec898-948aa495" className="tt-hero-visual"><img src="/images/webflow-logo.svg" alt="JWD illustrated computer" className="tt-computer" /></div>
+          <div id="w-node-f5e4af8a-15f2-8948-82c0-fbf709dec898-948aa495" className="tt-hero-visual"><img src="/images/webflow-logo.svg" alt="Webflow logo" className="tt-computer" /></div>
         </div>
       </section>
       <section id="services" className="blog-sec-02">

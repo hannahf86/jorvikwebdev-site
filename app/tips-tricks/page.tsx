@@ -29,7 +29,7 @@ export default function TipsTricksPage() {
             <a href="#" className="tt-cat tt-cat-ux">UX</a>
             <a href="#" className="tt-cat tt-cat-biz">Business</a>
           </div>
-          <div id="w-node-_1e16198f-97ec-a0dc-1253-5f45b64037cb-320dbded" className="tt-hero-visual"><img src="/images/JWD---Tips.svg" alt="JWD illustrated computer" className="tt-computer" /></div>
+          <div id="w-node-_1e16198f-97ec-a0dc-1253-5f45b64037cb-320dbded" className="tt-hero-visual"><img src="/images/JWD---Tips.svg" alt="Illustration representing Jorvik Web Dev tips and tricks" className="tt-computer" /></div>
         </div>
       </section>
       <section className="section-2">
