@@ -358,8 +358,8 @@ export default function WebsiteCostYorkPage() {
             quote you&apos;re given. A .co.uk domain is usually somewhere around £10 to £30 a year.
           </p>
           <p className="sec-intro">
-            If paying in one go would be a stretch, tell me. I don&apos;t ask for 50% up front, and you
-            can spread the cost over 2 to 6 months.
+            If paying in one go would be a stretch, tell me. Bigger projects can be spread over 2 to 6
+            months, and FastTrack is split simply: half to book and half at launch.
           </p>
           <p className="sec-intro">
             As for which to choose, go for the smallest site that does the job. If you&apos;re a sole

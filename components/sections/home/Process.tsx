@@ -10,7 +10,7 @@ export function Process() {
           <span className="pay-way-badge">Pay your way</span>
           <div className="pay-way-body">
             <h3 className="pay-way-h">No big deposit, no nasty surprises</h3>
-            <p className="pay-way-p">Spread the cost across 2-6 months depending on the size of the project. No 50% deposit up front, just a sensible plan you agree to before we start.</p>
+            <p className="pay-way-p">Spread the cost of your project across 2 to 6 months, or split my quick FastTrack site in two: half to book, half at launch. Either way, a clear plan you agree to before we start.</p>
           </div>
         </div>
         <div className="process-steps">

@@ -24,7 +24,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "What should I budget for a web designer?",
-    a: "For a small business website in the UK you'll often see quotes of around £1,500 to £5,000. Mine start lower and are listed clearly: FastTrack from £495 and a Brochure site from £795, with e-commerce, apps and bigger builds quoted per project after a free chat. Every price includes the SEO basics and training, and you can spread the cost over 2 to 6 months, so there's no big deposit up front and no surprise invoices.",
+    a: "For a small business website in the UK you'll often see quotes of around £1,500 to £5,000. Mine start lower and are listed clearly: FastTrack from £495 and a Brochure site from £795, with e-commerce, apps and bigger builds quoted per project after a free chat. Every price includes the SEO basics and training. FastTrack is split simply, half to book and half at launch, and bigger projects can be spread over 2 to 6 months, so there are no surprise invoices.",
   },
   {
     q: "How long does a website take to build?",
